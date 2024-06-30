@@ -1,6 +1,16 @@
 # C#
+
+## 型
+### 参照型
+#### string
+
+
+### 値型
+#### int
+
+## コード
+### enum / while / switch
 ~~~ enum / while / switch
-#enum / while / switch
 namespace Free
 {
     internal class Program
