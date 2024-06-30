@@ -60,7 +60,7 @@ namespace Free
 ### null
 ~~~
 // null
-string? s = null; // string? s; と同じ
+string? s = null; 　// string? s; と同じ
 string? s = "null"; // 文字列 null を代入
 
 // x が null ならば、y をチェックし、どちらも null なら 30 を代入
