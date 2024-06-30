@@ -74,7 +74,7 @@ int? y = null;
 int? z = x ?? y ?? 30;
 int? z = x != null ? x : y;
 
-// x が null の場合のみ、y が代入
-int? x;
+// x が null の場合のみ、x に y を代入
+int? x = null;
 x ??= y;
 ~~~
