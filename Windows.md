@@ -62,8 +62,7 @@ namespace Free
 // nullチェック
 
 // x が null ならば、y をチェックし、どちらも null なら 30 を代入
-int? x = null;
-int? y = null;
+int? x = null; int? y = null;
 int? z = x ?? y ?? 30;
 
 // 三項演算子に書き換え可能
