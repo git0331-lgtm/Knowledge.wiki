@@ -79,16 +79,16 @@ x ??= y;
 
 ### parse / TryParse
 ~~~
-            string s = "12345";
-            int n = int.Parse(s);
-            // s == "12345"  n == 12345
+// s == "12345"  n == 12345
+string s = "12345";
+int n = int.Parse(s);
 
+// 22345
+string z = "12345";
+int j = 0;
 
-            string z = "12345";
-            int j = 0;
-
-            if (int.TryParse(z, out j))
-            {
-                Console.WriteLine(j + 10000);
-            }
+if (int.TryParse(z, out j))
+    {
+        Console.WriteLine(j + 10000);
+    }
 ~~~
