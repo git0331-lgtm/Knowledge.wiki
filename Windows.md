@@ -1,6 +1,5 @@
 # C#
-
-namespace Free
+`namespace Free
 {
     internal class Program
     {
@@ -35,4 +34,4 @@ namespace Free
             }
         }
     }
-}
+}`
