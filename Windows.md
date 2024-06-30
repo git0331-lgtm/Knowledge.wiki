@@ -18,7 +18,7 @@ null である状況を明示的に扱う必要がある場合
 
 ## コード
 ### enum / while / switch
-~~~ enum / while / switch
+~~~
 namespace Free
 {
     internal class Program
@@ -56,3 +56,9 @@ namespace Free
     }
 }
 ~~~
+
+### null
+~~~
+int? value1 = null;
+int? value2 = null;
+int result = value1 ?? value2 ?? 30; // value1がnullならば、value2をチェックし、どちらもnullなら30が代入される
