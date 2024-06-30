@@ -1,37 +1,40 @@
 # C#
+~~~ enum / whilw / switch
+#enum / whilw / switch
 namespace Free
-`{`
-    `internal class Program`
-    `{`
-        `internal enum Sex { Man, Woman, Unkown };`
-        `static void Main(string[] args)`
-        `{`
-            `while (true)`
-            `{`
-                `Console.WriteLine("英語表記を知りたい性別を番号(半角数字)で選択してください");`
-                `Console.WriteLine("0:男　1:女　2:未回答");`
+{
+    internal class Program
+    {
+        internal enum Sex { Man, Woman, Unkown };
+        static void Main(string[] args)
+        {
+            while (true)
+            {
+                Console.WriteLine("英語表記を知りたい性別を番号(半角数字)で選択してください");
+                Console.WriteLine("0:男　1:女　2:未回答");
 
-                `string? input = Console.ReadLine();`
-                `Console.Clear();`
+                string? input = Console.ReadLine();
+                Console.Clear();
 
-                `if (int.TryParse(input, out int number))`
-                `{`
-                    `switch (number)`
-                    `{`
-                        `case (int)Sex.Man: Console.WriteLine(Sex.Man); break;`
-                        `case (int)Sex.Woman: Console.WriteLine(Sex.Woman); break;`
-                        `case (int)Sex.Unkown: Console.WriteLine(Sex.Unkown); break;`
-                        `default: Console.WriteLine("無効な値が入力されました\n" + "0 - 2の数値を入力してください\n"); continue;`
-                    `}`
+                if (int.TryParse(input, out int number))
+                {
+                    switch (number)
+                    {
+                        case (int)Sex.Man: Console.WriteLine(Sex.Man); break;
+                        case (int)Sex.Woman: Console.WriteLine(Sex.Woman); break;
+                        case (int)Sex.Unkown: Console.WriteLine(Sex.Unkown); break;
+                        default: Console.WriteLine("無効な値が入力されました\n" + "0 - 2の数値を入力してください\n"); continue;
+                    }
 
-                    `Console.ReadLine();`
-                    `break;`
-                `}`
-                `else`
-                `{`
-                   `Console.WriteLine("無効な値が入力されました" + "\n0 - 2の数値を入力してください\n");`
-                `}`
-            `}`
-        `}`
-    `}`
-`}`
+                    Console.ReadLine();
+                    break;
+                }
+                else
+                {
+                   Console.WriteLine("無効な値が入力されました" + "\n0 - 2の数値を入力してください\n");
+                }
+            }
+        }
+    }
+}
+~~~
