@@ -59,7 +59,6 @@ namespace Free
 
 ### null
 ~~~
-// null
 // string? s; と同じ
 // 文字列 null を代入
 string? s = null;
