@@ -1,6 +1,6 @@
 # C#
-~~~ enum / whilw / switch
-#enum / whilw / switch
+~~~ enum / while / switch
+#enum / while / switch
 namespace Free
 {
     internal class Program
