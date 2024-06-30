@@ -60,10 +60,11 @@ namespace Free
 ### null
 ~~~
 // x が null ならば、y をチェックし、どちらも null なら 30 を代入
-int? x = null; int? y = null;
-int? z = x ?? y ?? 30;
-
 // 三項演算子に書き換え可能
+int? x = null; 
+int? y = null;
+
+int? z = x ?? y ?? 30;
 int? z = x != null ? x : y;
 
 // x が null の場合のみ、y が代入
