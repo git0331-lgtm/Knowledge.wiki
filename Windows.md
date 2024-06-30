@@ -58,9 +58,6 @@ namespace Free
 ~~~
 
 ### null
-~~~
-// nullチェック
-
 // x が null ならば、y をチェックし、どちらも null なら 30 を代入
 int? x = null; int? y = null;
 int? z = x ?? y ?? 30;
