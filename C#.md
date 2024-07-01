@@ -77,7 +77,7 @@ int? x = null;
 x ??= y;
 ~~~
 
-### parse / TryParse
+### Parse / TryParse
 ~~~
 string s = "12345";
 int n = int.Parse(s);
