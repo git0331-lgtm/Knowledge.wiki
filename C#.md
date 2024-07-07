@@ -61,7 +61,7 @@ namespace Free
 // null
 // null を代入
 // 文字列 null を代入
-string  s;
+string s;
 string? s;
 string? s = null;
 string? s = "null";
