@@ -79,6 +79,12 @@ int? x = null;
 x ??= y;
 ~~~
 
+### ToString
+~~~
+long a;
+string s = a.ToString();
+~~~
+
 ### Parse / TryParse
 ~~~
 string s = "12345";
