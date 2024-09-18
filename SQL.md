@@ -1,9 +1,10 @@
 ### DML
 <pre>
-select 列名 or * from テーブル名;
-update テーブル名 set 列名1 = 値, 列名2 = 値;
-delete from テーブル名;
-insert into テーブル名 (列名1, 列名2, 列名3) values (値, 値, 値) // (列名1, 列名2, 列名3)は省略可能（全列選択時）
+select 列名 or * from テーブル名
+update テーブル名 set 列名1 = 値, 列名2 = 値
+delete from テーブル名
+insert into テーブル名 (列名1, 列名2, 列名3) values (値, 値, 値)
+※　(列名1, 列名2, 列名3)は省略可能（全列選択時）
 </pre>
 
 ### 修飾語 ・ 演算子
@@ -11,6 +12,12 @@ insert into テーブル名 (列名1, 列名2, 列名3) values (値, 値, 値) /
 where  ・・・ 対象行の絞り込み（ex, where 列名 = 1000）
 as     ・・・ 別名定義（ex, select 列名 as 別の列名 from テーブル名 as 別のテーブル名）
 escape ・・・ エスケープ宣言（ex, select 列名 from テーブル名 like 列名 '%100$%' escape '$'）
+
+and    ・・・ すべて真のときに真（ex, select 列名 from テーブル名 where 条件 and 条件）
+or     ・・・ いづれか真のときに真（ex, select 列名 from テーブル名 where 条件 or 条件）
+not    ・・・ 真偽値の逆転（ex, select 列名 from テーブル名 where not 条件式）
+※ （where not 列名 = 値）　と　（where 列名 <> 値）
+※　優先順位 : not → and → or  （）で括って変更可
 
 is null     ・・・ null判定（ex, select 列名 from テーブル名 where 列名 is null）
 is not null ・・・ null判定（ex, select 列名 from テーブル名 where 列名 is not null）
