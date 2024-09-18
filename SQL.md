@@ -18,8 +18,12 @@ is not null ・・・ null判定（ex, select 列名 from テーブル名 where 
 like        ・・・ パターンマッチング（ex, select 列名 from テーブル名 where 列名 like '%1月%'）
 between     ・・・ 以上～以下（ex, select 列名 from テーブル名 where 列名 between 値 and 値）
 
-in          ・・・ 一致判定（ex, select 列名 from テーブル名 where 列名 in (値, 値, 値・・・)）
-not in      ・・・ 不一致判定（ex, select 列名 from テーブル名 where 列名 not in(値, 値, 値・・・)）
+in          ・・・ 等値判定（ex, select 列名 from テーブル名 where 列名 in (値, 値, 値・・・)）
+not in      ・・・ 不等値判定（ex, select 列名 from テーブル名 where 列名 not in(値, 値, 値・・・)）
+any         ・・・ 大小一致判定（ex, select 列名 from テーブル名 where 列名 比較演算子 any (値, 値, 値)）
+all         ・・・ 大小不一致判定（ex, select 列名 from テーブル名 where 列名 比較演算子 all (値, 値, 値)）
+※ （列名 in  (値, 値, 値)） と　（列名 = any (値, 値, 値)）
+※ （列名 not in  (値, 値, 値)） と　（列名 <> all (値, 値, 値)）
 </pre>
 
 ### パターン文字
