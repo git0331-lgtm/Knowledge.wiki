@@ -6,10 +6,26 @@ delete from テーブル名;
 insert into テーブル名 (列名1, 列名2, 列名3) values (値, 値, 値) // (列名1, 列名2, 列名3)は省略可能（全列選択時）
 </pre>
 
-### 修飾語
+### 修飾語 ・ 演算子
 <pre>
-where ・・・ 対象行の絞り込み（ex, where 列名 = 1000）
-as    ・・・ 別名定義（ex, select 列名 as 別の列名 from テーブル名 as 別のテーブル名）
+where  ・・・ 対象行の絞り込み（ex, where 列名 = 1000）
+as     ・・・ 別名定義（ex, select 列名 as 別の列名 from テーブル名 as 別のテーブル名）
+escape ・・・ エスケープ宣言（ex, select 列名 from テーブル名 like 列名 '%100$%' escape '$'）
+
+is null     ・・・ null判定（ex, select 列名 from テーブル名 where 列名 is null）
+is not null ・・・ null判定（ex, select 列名 from テーブル名 where 列名 is not null）
+
+like        ・・・ パターンマッチング（ex, select 列名 from テーブル名 where 列名 like '%1月%'）
+between     ・・・ 以上～以下（ex, select 列名 from テーブル名 where 列名 between 値 and 値）
+
+in          ・・・ 一致判定（ex, select 列名 from テーブル名 where 列名 in (値, 値, 値・・・)）
+not in      ・・・ 不一致判定（ex, select 列名 from テーブル名 where 列名 not in(値, 値, 値・・・)）
+</pre>
+
+### パターン文字
+<pre>
+% ・・・ 任意の0文字
+_ ・・・ 任意の1文字
 </pre>
 
 ### コメント
