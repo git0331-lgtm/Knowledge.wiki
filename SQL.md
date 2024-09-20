@@ -1,9 +1,9 @@
 ### DML
 <pre>
-select 列名 or * from テーブル名
-update テーブル名 set 列名1 = 値, 列名2 = 値
-delete from テーブル名
-insert into テーブル名 (列名1, 列名2, 列名3) values (値, 値, 値)
+select ・・・ select 列名 or * from テーブル名
+update ・・・ update テーブル名 set 列名1 = 値, 列名2 = 値
+delete ・・・ delete from テーブル名
+insert ・・・ insert into テーブル名 (列名1, 列名2, 列名3) values (値, 値, 値)
 ※　(列名1, 列名2, 列名3)は省略可能（全列選択時）
 </pre>
 
