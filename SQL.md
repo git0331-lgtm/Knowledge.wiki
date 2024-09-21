@@ -34,6 +34,12 @@ all         ・・・ 大小不一致判定（ex, select 列名 from テーブ�
 ※　in演算子・not in演算子 は単一の列を対象に指定可（複数不可）
 </pre>
 
+### 修飾子（select専用）
+<pre>
+distinct ・・・ 重複行の削除（ex, select distinct 列名 from テーブル名 where ・・・）
+orderby  ・・・ 昇順・降順（ex, select 列名 from テーブル名 where 条件 orderby 列名 or 列番号 asc（昇順（初期値・省略可）） or desc（降順）, 列名 or 列番号・・・ 
+</pre>
+
 ### パターン文字
 <pre>
 % ・・・ 任意の0文字
