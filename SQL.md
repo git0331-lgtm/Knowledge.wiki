@@ -38,8 +38,7 @@ all         ・・・ 大小不一致判定（ex, select 列名 from テーブ�
 <pre>
 distinct       ・・・ 重複行の削除（ex, select distinct 列名 from テーブル名 where ・・・）
 
-orderby        ・・・ 
-昇順・降順（ex, select 列名 from テーブル名 where 条件 orderby 列名 or 列番号 asc（昇順（初期値・省略可）） or desc（降順）, 列名 or 列番号・・・ 
+orderby        ・・・ 昇順・降順（ex, select 列名 from テーブル名 where 条件 orderby 列名 or 列番号 asc（昇順（初期値・省略可）） or desc（降順）, 列名 or 列番号・・・ 
 
 offset - fetch ・・・ 行数限定（ex, select ・・・ orderby ・・・ offset 先頭から除外する行数 rows fetch next 取得行数 rows only
 ※　1件目から取得したい場合   : (offset 0 rows) と (省略可の場合あり)
