@@ -34,7 +34,7 @@ all         ・・・ 大小不一致判定（ex, select 列名 from テーブ�
 ※　in演算子・not in演算子 は単一の列を対象に指定可（複数不可）
 </pre>
 
-### 修飾子（select専用）
+### 修飾子・演算子（select専用）
 <pre>
 distinct       ・・・ 重複行の削除（ex, select distinct 列名 from テーブル名 where ・・・）
 
@@ -45,6 +45,9 @@ offset - fetch ・・・ 行数限定（ex, select ・・・ orderby ・・・ o
 ※　すべての行を取得         : 省略
 ※　SQL Server 以外         : orderby なしで offset - fetch のみでも使用可能
 ※　その他の方法             : limit（MySQL, MariaDB, PostgreSQL, SQLite, H2 Databae）, row()_number（SQLite以外）, rownum（Oracle DB）, top（SQL Server）
+
+union          ・・・ 和集合（ex, select 文1 union or union(all) select 文2）
+※　列数とデータ型  : 一致必須
 </pre>
 
 ### パターン文字
