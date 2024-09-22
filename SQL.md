@@ -46,8 +46,15 @@ offset - fetch ・・・ 行数限定（ex, select ・・・ orderby ・・・ o
 ※　SQL Server 以外         : orderby なしで offset - fetch のみでも使用可能
 ※　その他の方法             : limit（MySQL, MariaDB, PostgreSQL, SQLite, H2 Databae）, row()_number（SQLite以外）, rownum（Oracle DB）, top（SQL Server）
 
-union          ・・・ 和集合（ex, select 文1 union or union(all) select 文2）
-※　列数とデータ型  : 一致必須
+union                     ・・・ 和集合（ex, select 文1 union or union(all) select 文2）
+except / minus            ・・・ 差集合（ex, select 文1 except or except(all) select 文2）
+intersect                 ・・・ 積集合（ex, select 文1 intersect or intersect(all) select 文2）
+※　列数とデータ型                        : 一致必須
+※　orderby                              : 最後の select文 に記述
+※　列番号以外で並び替え（列名 or as別名）  : 最初の select文 に記述したものを指定
+※　列数不一致                            : null や　その他のリテラルを追加 
+（ex, select column1, column2 from table1 union select column1, null as column2 from table2;）
+（ex, select column1, column2 from table1 union select column1, 'default value' as column2 from table2;）
 </pre>
 
 ### パターン文字
