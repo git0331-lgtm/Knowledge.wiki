@@ -53,8 +53,8 @@ intersect                 ・・・ 積集合（ex, select 文1 intersect or int
 ※　orderby                              : 最後の select文 に記述
 ※　列番号以外で並び替え（列名 or as別名）  : 最初の select文 に記述したものを指定
 ※　列数不一致                            : null や　その他のリテラルを追加 
-（ex, select column1, column2 from table1 union select column1, null as column2 from table2;）
-（ex, select column1, column2 from table1 union select column1, 'default value' as column2 from table2;）
+（ex, select 列名1, 列名2 from テーブル名1 union select 列名1, null as 列名2 from テーブル名2;）
+（ex, select 列名1, 列名2 from テーブル名1 union select 列名1, 'default value' as 列名2 from テーブル名2;）
 </pre>
 
 ### パターン文字
