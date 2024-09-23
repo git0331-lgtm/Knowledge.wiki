@@ -57,6 +57,12 @@ intersect                 ・・・ 積集合（ex, select 文1 intersect or int
 ※　列数不一致                            : null や　その他のリテラルを追加 
 （ex, select 列名1, 列名2 from テーブル名1 union select 列名1, null as 列名2 from テーブル名2;）
 （ex, select 列名1, 列名2 from テーブル名1 union select 列名1, 'default value' as 列名2 from テーブル名2;）
+
++       ・・・ 数値同士の足し算, 日付を指定日数だけ進める
+-       ・・・ 数値同士の引き算, 日付を指定日数だけ戻す, 日付の差の日数を得る
+*       ・・・ 数値同士の掛け算
+/       ・・・ 数値同士の割り算
+|| or + ・・・ 文字列連結
 </pre>
 
 ### パターン文字
