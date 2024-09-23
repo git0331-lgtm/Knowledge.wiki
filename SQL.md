@@ -74,9 +74,6 @@ case    ・・・ 条件ごとに値変換
                            when 式2 then 返す値
                            else デフォルト値
                            end or end as 列名    　）
-
-
-
 </pre>
 
 ### パターン文字
