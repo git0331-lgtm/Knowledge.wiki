@@ -44,7 +44,7 @@ order by        ・・・ 昇順・降順（ex, select 列名 from テーブル�
 
 offset - fetch ・・・ 行数限定（ex, select ・・・ orderby ・・・ offset 先頭から除外する行数 rows fetch next 取得行数 rows only
 ※　1件目から取得したい場合   : (offset 0 rows) と (省略可の場合あり)
-※　すべての行を取得         : 省略
+※　すべての行を取得         : 省略可
 ※　SQL Server 以外         : orderby なしで offset - fetch のみでも使用可能
 ※　その他の方法             : limit（MySQL, MariaDB, PostgreSQL, SQLite, H2 Databae）, row()_number（SQLite以外）, rownum（Oracle DB）, top（SQL Server）
 
