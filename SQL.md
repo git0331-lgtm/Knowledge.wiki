@@ -78,12 +78,44 @@ intersect                 ・・・ 積集合（ex, select 文1 intersect or int
 
 ### 関数
 <pre>
-length or len ・・・ 文字列の長さ取得（ex, length(列名) as 結果列の列名）
+[文字列]
+length or len ・・・ 文字列の長さ取得（ex, length(文字列を表す列名) as 結果列の列名）=> 文字列の長さを表す数値
 
-trim          ・・・ 文字列の先頭・末尾の空白文字削除（ex, trim(列名) as 結果列の列名）
-ltrim         ・・・ 文字列の先頭の空白文字削除（ex, ltrim(列名) as 結果列の列名）
-rtrim         ・・・ 文字列の末尾の空白文字削除（ex, rtrim(列名) as 結果列の列名）
+trim          ・・・ 文字列の先頭・末尾の空白文字除去 （ex, trim(列名) as 結果列の列名）      => 先頭・末尾から空白を除去した文字列）
+ltrim         ・・・ 文字列の先頭の空白文字除去      （ex, ltrim(列名) as 結果列の列名）     => 先頭から空白を除去した文字列）
+rtrim         ・・・ 文字列の末尾の空白文字除去      （ex, rtrim(列名) as 結果列の列名）     => 末尾から空白を除去した文字列）
 ※　使用場面 ： char型の値
+
+replace ・・・ 文字列置換（ex, replace(列名, 置換前の部分文字列, 置換後の部分文字列) => 置換処理後の文字列）
+
+substring or substr ・・・ 文字列抽出（ex, substring or substr(列名, 抽出開始位置, 抽出終了位置) => 抽出処理後の文字列）
+※　抽出する文字数省略 ： 文字列の最後までを抽出対象とする場合あり
+
+concat ・・・ 文字列連結（ex, concat(列名 or 文字列, 文字列, <文字列>・・・) => 連結処理後の文字列）
+※　3つ以上連結可 : SQLServer と MySQL
+※　nullを含む場合 : 戻り値がnullとなるDBMSもある
+
+[数値]
+round ・・・ 四捨五入（ex, round(列名, 有効桁数) => 四捨五入した値）
+※　有効桁数が正 : 少数部の桁数
+※　有効桁数が負 : 整数部の桁数
+
+trunc ・・・ 切り捨て（ex, trunc(列名, 有効桁数) => 切り捨てた値）
+※　有効桁数が正 : 少数部の桁数
+※　有効桁数が負 : 整数部の桁数
+
+power ・・・ べき乗（ex, power(列名, 何乗するかを指定する数値）=> べき乗した結果
+
+[日付]
+current_timestamp : 現在日時（年, 月, 日, 時, 分, 秒）
+current_date      : 現在日付（年, 月, 日）
+current_time      : 現在時刻（時, 分, 秒）
+※ () は不要
+
+[変数]
+cast : （ex, cast(変換する値 as 変換する型) => 変換後の値）
+coalesce : （ex, coalesce(値1 or 式1 or null, 値2 or 式2 or null, 値3 or 式3 or null ・・・) => 引数の内、最初に現れたnullでない引数）
+           （ex, coalesce(列名, 値 ・・・) => 列名の値が出力 ただし null の場合は値になる）
 </pre>
 
 ### パターン文字
