@@ -74,6 +74,7 @@ intersect                 ・・・ 積集合（ex, select 文1 intersect or int
 ※　列数不一致                            : null や　その他のリテラルを追加 
 （ex, select 列名1, 列名2 from テーブル名1 union select 列名1, null as 列名2 from テーブル名2;）
 （ex, select 列名1, 列名2 from テーブル名1 union select 列名1, 'default value' as 列名2 from テーブル名2;）
+</pre>
 
 ### 関数
 <pre>
