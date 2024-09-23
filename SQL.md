@@ -2,10 +2,10 @@
 <pre>
 select ・・・ select 列名　or 計算式 or 固定値 or * from テーブル名
 
-update ・・・ update テーブル名 set 列名1 = 値, 列名2 = 値
+update ・・・ update テーブル名 set 列名1 = 値, 列名2 = 値 or 列名1 = 計算式, 列名2 = 計算式
 delete ・・・ delete from テーブル名
 
-insert ・・・ insert into テーブル名 (列名1, 列名2, 列名3) values (値, 値, 値)
+insert ・・・ insert into テーブル名 (列名1, 列名2, 列名3) values (値, 値, 値　or 計算式, 計算式, 計算式)
 ※　(列名1, 列名2, 列名3)は省略可能（全列選択時）
 </pre>
 
