@@ -34,6 +34,23 @@ all         ・・・ 大小不一致判定（ex, select 列名 from テーブ�
 ※ （列名 in  (値, 値, 値)） と　（列名 = any (値, 値, 値)）
 ※ （列名 not in  (値, 値, 値)） と　（列名 <> all (値, 値, 値)）
 ※　in演算子・not in演算子 は単一の列を対象に指定可（複数不可）
+
++       ・・・ 数値同士の足し算, 日付を指定日数だけ進める
+-       ・・・ 数値同士の引き算, 日付を指定日数だけ戻す, 日付の差の日数を得る
+*       ・・・ 数値同士の掛け算
+/       ・・・ 数値同士の割り算
+|| or + ・・・ 文字列連結
+
+case    ・・・ 条件ごとに値変換
+              （ex, case  列名  when 値1 then 返す値
+                                式 when 値2 then 返す値
+                                else デフォルト値
+                                end or end as 列名    　）
+
+              （ex, case　 when 式1 then 返す値
+                           when 式2 then 返す値
+                           else デフォルト値
+                           end or end as 列名    　）
 </pre>
 
 ### 修飾子・演算子（select専用）
@@ -57,23 +74,6 @@ intersect                 ・・・ 積集合（ex, select 文1 intersect or int
 ※　列数不一致                            : null や　その他のリテラルを追加 
 （ex, select 列名1, 列名2 from テーブル名1 union select 列名1, null as 列名2 from テーブル名2;）
 （ex, select 列名1, 列名2 from テーブル名1 union select 列名1, 'default value' as 列名2 from テーブル名2;）
-
-+       ・・・ 数値同士の足し算, 日付を指定日数だけ進める
--       ・・・ 数値同士の引き算, 日付を指定日数だけ戻す, 日付の差の日数を得る
-*       ・・・ 数値同士の掛け算
-/       ・・・ 数値同士の割り算
-|| or + ・・・ 文字列連結
-
-case    ・・・ 条件ごとに値変換
-              （ex, case  列名  when 値1 then 返す値
-                                式 when 値2 then 返す値
-                                else デフォルト値
-                                end or end as 列名    　）
-
-              （ex, case　 when 式1 then 返す値
-                           when 式2 then 返す値
-                           else デフォルト値
-                           end or end as 列名    　）
 </pre>
 
 ### パターン文字
