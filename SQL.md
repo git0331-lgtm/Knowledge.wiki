@@ -65,7 +65,18 @@ intersect                 ・・・ 積集合（ex, select 文1 intersect or int
 || or + ・・・ 文字列連結
 
 case    ・・・ 条件ごとに値変換
-              （ex, case 列名 or 式 when 値1 then 返す値
+              （ex, case  列名  when 値1 then 返す値
+                                式 when 値2 then 返す値
+                                else デフォルト値
+                                end or end as 列名    　）
+
+              （ex, case　 when 式1 then 返す値
+                           when 式2 then 返す値
+                           else デフォルト値
+                           end or end as 列名    　）
+
+
+
 </pre>
 
 ### パターン文字
