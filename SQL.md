@@ -24,6 +24,7 @@ insert ・・・ insert into テーブル名 (列名1, 列名2, 列名3) values 
 where  ・・・ 対象行の絞り込み（ex, where 列名 = 1000）
 
 as     ・・・ 別名定義（ex, select 列名 as 別の列名 from テーブル名 as 別のテーブル名）
+※　省略      : DBMSによって省略可能な場合がある
 ※　Oracle DB : テーブル名の as は付けない
 
 escape ・・・ エスケープ宣言（ex, select 列名 from テーブル名 like 列名 '%100$%' escape '$'）
