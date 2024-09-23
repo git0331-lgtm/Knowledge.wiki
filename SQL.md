@@ -63,6 +63,9 @@ intersect                 ・・・ 積集合（ex, select 文1 intersect or int
 *       ・・・ 数値同士の掛け算
 /       ・・・ 数値同士の割り算
 || or + ・・・ 文字列連結
+
+case    ・・・ 条件ごとに値変換
+              （ex, case 列名 or 式 when 値1 then 返す値
 </pre>
 
 ### パターン文字
