@@ -1,6 +1,6 @@
 ### DML
 <pre>
-select ・・・ select 列名 or * from テーブル名
+select ・・・ select 列名　or 計算式 or 固定値 or * from テーブル名
 
 update ・・・ update テーブル名 set 列名1 = 値, 列名2 = 値
 delete ・・・ delete from テーブル名
