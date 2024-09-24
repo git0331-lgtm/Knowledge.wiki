@@ -114,6 +114,7 @@ substring or substr ・・・ 文字列抽出（ex, substring or substr(列名, 
 concat ・・・ 文字列連結（ex, concat(列名 or 文字列, 文字列, <文字列>・・・) => 連結処理後の文字列）
 ※　3つ以上連結可 : SQLServer と MySQL
 ※　nullを含む場合 : 戻り値がnullとなるDBMSもある
+※　select concat(列名, ':' || 列名) as 新列名 from テーブル名
 
 [数値]
 round ・・・ 四捨五入（ex, round(列名, 有効桁数) => 四捨五入した値）
