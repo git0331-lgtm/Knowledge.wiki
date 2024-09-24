@@ -150,7 +150,7 @@ SELECT
         )
     ) AS 新しい日時;
 
-[変数]
+[変換]
 cast : （ex, cast(変換する値 as 変換する型) => 変換後の値）
 coalesce : （ex, coalesce(値1 or 式1 or null, 値2 or 式2 or null, 値3 or 式3 or null ・・・) => 引数の内、最初に現れたnullでない引数）
            （ex, coalesce(列名, 値 ・・・) => 列名の値が出力 ただし null の場合は値になる）
