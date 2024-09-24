@@ -1,3 +1,42 @@
+### コメント
+<pre>
+[単一行コメント]
+// コメント
+
+[単一行ドキュメントコメント・XMLドキュメントコメント]
+/// <summary>
+/// このメソッドは、指定された数値を2倍にします。
+/// </summary>
+/// <param name="number">2倍にする数値</param>
+/// <returns>2倍になった数値</returns>
+/// <remarks>詳細情報</remarks>
+public int Double(int number)
+{
+    return number * 2;
+}
+
+[区切り記号付きコメント]
+/*
+コメント1
+コメント2
+コメント3
+*/
+</pre>
+
+[区切りドキュメントコメント]
+/**
+    <summary>
+    このメソッドは、指定された数値を2倍にします。
+    </summary>
+    <param name="number">2倍にする数値<</param>
+    <returns>2倍になった数値</returns>
+    <remarks>詳細情報</remarks>
+*/
+    public int Double(int number)
+    {
+        return number * 2;
+    }              
+
 ### Tips
 <pre>
 [文字列]
