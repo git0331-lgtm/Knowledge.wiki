@@ -58,6 +58,122 @@ namespace Free
 }
 </pre>
 
+### キャスト
+<pre>
+<概要>
+型互換性を確認したうえで互換性がある場合のみ変換（型を直接操作）
+
+<キャスト演算子>
+()
+
+<戻り値>
+成功時 : 値
+失敗時 : 例外エラー 
+
+<使用例>
+// 暗黙的キャスト
+int a = 0;
+long b = a;
+
+// 明示的キャスト
+long a = 0;
+int b = (int)a;
+
+<注意点>
+まるめ誤差
+
+
+< as 演算子 >
+as
+
+<戻り値>
+成功時 : 値
+失敗時 : null 
+
+<使用例>
+object x = "abc";
+string s = x as string;
+
+<注意点>
+参照型にのみ使用可
+
+
+< is 演算子 >
+is
+
+<戻り値>
+成功時 : true（パラメータありの場合は値代入）
+失敗時 : null 
+
+<使用例>
+object o = 5;
+if( o is int i) { MessageBox.Show(i.ToString());
+
+<注意点>
+参照型にのみ使用可
+</pre>
+
+### 型変換
+<pre>
+<概要>
+キャストでは変換できない値を変換（型をメソッドなどで操作）
+
+< Parseメソッド >
+数値型.Parse(s)
+bool型.Parse(s)
+
+<戻り値>
+成功時 : 値
+失敗時 : 例外エラー 
+
+<使用例>
+string s = "12345";
+int i = int.Parse(s);
+
+<注意点>
+文字列型のみ変換対象
+文字列が数値変換できない場合は例外エラー
+
+
+< TryParseメソッド >
+数値型.TryParse(s, out _)
+bool型.TryParse(s, out _)
+
+<戻り値>
+成功時 : true（パラメータ変数への代入）
+失敗時 : false
+
+<使用例>
+string s = "12345";
+if(int.TryParse(s, out _) { /* 正常変換後の処理 */ };
+
+<注意点>
+文字列型のみ変換対象
+
+
+< ToStringメソッド >
+型.ToString()
+
+<戻り値>
+成功時 : 値
+失敗時 : 基本的に失敗しないが null の場合は NullReferenceException が発生
+
+<使用例>
+int number = 123;
+string numberStr = number.ToString(); // "123" が返される
+
+object obj = null;
+try {
+    string objStr = obj.ToString(); // NullReferenceException が発生
+} catch (NullReferenceException e) {
+    Console.WriteLine("オブジェクトがnullです: " + e.Message);
+}
+
+<注意点>
+全ての型に実装
+文字列として表現
+</pre>
+
 ### 型・サフィックス
 <pre>
 [値型]
