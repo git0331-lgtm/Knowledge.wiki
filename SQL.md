@@ -50,8 +50,8 @@ between     ・・・ 以上～以下（ex, select 列名 from テーブル名 w
 
 in          ・・・ 等値判定（ex, select 列名 from テーブル名 where 列名 in (値, 値, 値・・・)）
 not in      ・・・ 不等値判定（ex, select 列名 from テーブル名 where 列名 not in(値, 値, 値・・・)）
-any         ・・・ 大小一致判定（ex, select 列名 from テーブル名 where 列名 比較演算子 any (値, 値, 値)）
-all         ・・・ 大小不一致判定（ex, select 列名 from テーブル名 where 列名 比較演算子 all (値, 値, 値)）
+any         ・・・ 複数の値と大小一致判定（ex, select 列名 from テーブル名 where 列名 比較演算子 any (値, 値, 値)）
+all         ・・・ 複数の値と大小不一致判定（ex, select 列名 from テーブル名 where 列名 比較演算子 all (値, 値, 値)）
 ※ （列名 in  (値, 値, 値)） と　（列名 = any (値, 値, 値)）
 ※ （列名 not in  (値, 値, 値)） と　（列名 <> all (値, 値, 値)）
 ※　in演算子・not in演算子 は単一の列を対象に指定可（複数不可）
