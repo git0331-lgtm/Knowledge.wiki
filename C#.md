@@ -149,6 +149,10 @@ public int Double(int number)
 ### Tips
 <pre>
 [補完文字列]
+<概要>
+式の結果に対して To.string() を実行
+
+<使用例>
 ($"{this.x} + {this.y} の合計は・・・") // 演算しない
 ("{0} です", this.x + this.y)          // 演算する
 
