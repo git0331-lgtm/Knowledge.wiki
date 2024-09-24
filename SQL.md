@@ -48,10 +48,10 @@ is not null ・・・ null判定（ex, select 列名 from テーブル名 where 
 like        ・・・ パターンマッチング（ex, select 列名 from テーブル名 where 列名 like '%1月%'）
 between     ・・・ 以上～以下（ex, select 列名 from テーブル名 where 列名 between 値 and 値）
 
-in          ・・・ 等値判定（ex, select 列名 from テーブル名 where 列名 in (値, 値, 値・・・)）
-not in      ・・・ 不等値判定（ex, select 列名 from テーブル名 where 列名 not in(値, 値, 値・・・)）
-any         ・・・ 複数の値と大小該当判定（ex, select 列名 from テーブル名 where 列名 比較演算子 any (値, 値, 値)）
-all         ・・・ 複数の値と大小非該当判定（ex, select 列名 from テーブル名 where 列名 比較演算子 all (値, 値, 値)）
+in          ・・・ in 内のいずれかの値に等値か判定（ex, select 列名 from テーブル名 where 列名 in (値, 値, 値・・・)）
+not in      ・・・ not in 内のすべての値に不等値か判定（ex, select 列名 from テーブル名 where 列名 not in(値, 値, 値・・・)）
+any         ・・・ any 内の複数のいずれかと大小該当するか判定（ex, select 列名 from テーブル名 where 列名 比較演算子 any (値, 値, 値)）
+all         ・・・ all 内の複数の全ての値と大小該当するか判定（ex, select 列名 from テーブル名 where 列名 比較演算子 all (値, 値, 値)）
 ※ （列名 in  (値, 値, 値)） と　（列名 = any (値, 値, 値)）
 ※ （列名 not in  (値, 値, 値)） と　（列名 <> all (値, 値, 値)）
 ※　in演算子・not in演算子 は単一の列を対象に指定可（複数不可）
