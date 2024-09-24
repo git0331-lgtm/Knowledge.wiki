@@ -160,8 +160,8 @@ public int Double(int number)
 
 <使用例>
 var obj = new object(); // objはobject型
-object obj = 42; // int型の値をobject型に格納
-int num = (int)obj; // object型からint型に戻す際にはキャストが必要
+object obj = 42;        // int型の値をobject型に格納
+int num = (int)obj;     // object型からint型に戻す際にはキャストが必要
 
 <注意点>
 宣言時に初期化しなくても良い
