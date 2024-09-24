@@ -13,7 +13,7 @@ insert ・・・ insert into テーブル名 (列名1, 列名2, 列名3) values 
 ※　(列名1, 列名2, 列名3)は省略可能（全列データ挿入時）
 </pre>
 
-### 修飾語 ・ 演算子
+### 修飾子 ・ 演算子
 <pre>
 [対象行の絞り込み]
 where  ・・・ 対象行の絞り込み（ex, where 列名 = 1000）
@@ -72,7 +72,7 @@ case    ・・・ 条件ごとに値変換
                            end or end as 列名    　）
 </pre>
 
-### 修飾子・演算子（select専用）
+### 修飾子・演算子（select）
 <pre>
 [検索結果の加工]
 distinct       ・・・ 重複行の削除（ex, select distinct 列名 from テーブル名 where ・・・）
