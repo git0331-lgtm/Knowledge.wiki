@@ -1,3 +1,63 @@
+### enum
+<pre>
+namespace Free
+{
+    internal class Program
+    {
+        [Flags]
+        public enum MainOfficeAndSalesoffice {宮崎本社 = 1 /* 0001 */, 福岡営業所 = 2 /* 0010 */, 大分営業所 = 4 /* 0100 */, 鹿児島営業所 = 8 /* 1000 */};
+
+        public MainOfficeAndSalesoffice SalesOffices()
+        {
+            var salesOffices = MainOfficeAndSalesoffice.福岡営業所 | MainOfficeAndSalesoffice.大分営業所 | MainOfficeAndSalesoffice.鹿児島営業所;
+            return salesOffices;
+        }
+        static void Main(string[] args)
+        {
+            /*
+             * 宣言した enum型 で数値リテラルをキャスト
+             * 列挙値に対応した値を取得
+             * 宮崎本社
+             */
+            MessageBox.Show(((MainOfficeAndSalesoffice)1).ToString());
+
+            /*
+             * int型で enum型 のメンバを指定してキャスト
+             * 列挙値を取得
+             * 2
+             */
+            MessageBox.Show(((int)MainOfficeAndSalesoffice.福岡営業所).ToString());
+
+            /*
+             * [Flags] を使用し、フラグセット化
+             * セット化する場合はビットフラグを使用し、フラグを立てる
+             * 福岡営業所, 大分営業所, 鹿児島営業所
+             */
+            var s = new Program().SalesOffices();
+            MessageBox.Show(s.ToString());
+
+            /*
+             * 特定のフラグが設定されているか確認
+             * true
+             */
+
+            if((s & MainOfficeAndSalesoffice.大分営業所) == MainOfficeAndSalesoffice.大分営業所)
+            {
+                MessageBox.Show("大分営業所はセットに入っています");
+            }
+        }
+
+        public static Action<string> wr = s =>
+        {
+            Console.WriteLine(s);
+            Console.ReadLine();
+        };
+        public static Action<string> w = s => Console.WriteLine(s);
+        public static Action r = () => Console.ReadLine();
+    }
+}
+</pre>
+
 ### 型
 <pre>
 [値型]
