@@ -152,3 +152,24 @@ public int Double(int number)
 ($"{this.x} + {this.y} の合計は・・・") // 演算しない
 ("{0} です", this.x + this.y)          // 演算する
 </pre>
+
+[nameof]
+[概要]
+nameof 演算子は、指定した変数、プロパティ、メソッド、型の名前を文字列として取得するために使用。
+コンパイル時に名前を解決し、指定された要素が存在する場合には、その名前を文字列として返す。
+
+[使用例]
+1. エラーメッセージやログ（引数の検証を行う際に、どの引数が不正であるかを明示的にするため）
+public void ValidateInput<T>(T input)
+{
+    if (input == null)
+    {
+        throw new ArgumentNullException(nameof(input), "Argument cannot be null");
+    }
+
+    // もしTが文字列であれば、特に空白の確認をする
+    if (input is string strInput && string.IsNullOrWhiteSpace(strInput))
+    {
+        throw new ArgumentException($"Argument cannot be empty or whitespace: {nameof(input)}");
+    }
+}
