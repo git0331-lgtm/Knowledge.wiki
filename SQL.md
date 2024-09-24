@@ -132,6 +132,21 @@ current_date      : 現在日付（年, 月, 日）
 current_time      : 現在時刻（時, 分, 秒）
 ※ () は不要
 
+※ SQLServer以外の場合
+SELECT CURRENT_DATE + INTERVAL '1 DAY';  -- 1日を加算
+SELECT NOW() - INTERVAL '2 HOURS';  -- 2時間を減算
+SELECT CURRENT_TIMESTAMP + INTERVAL '1 DAY 2 HOURS 30 MINUTES';  -- 1日、2時間、30分を加算
+
+※ SQLServerの場合
+SELECT DATEADD(DAY, 1, GETDATE());  -- 1日を加算
+SELECT DATEADD(HOUR, -2, GETDATE());  -- 2時間を減算
+SELECT 
+    DATEADD(MINUTE, 30, 
+        DATEADD(HOUR, 2, 
+            DATEADD(DAY, 1, GETDATE())
+        )
+    ) AS 新しい日時;
+
 [変数]
 cast : （ex, cast(変換する値 as 変換する型) => 変換後の値）
 coalesce : （ex, coalesce(値1 or 式1 or null, 値2 or 式2 or null, 値3 or 式3 or null ・・・) => 引数の内、最初に現れたnullでない引数）
