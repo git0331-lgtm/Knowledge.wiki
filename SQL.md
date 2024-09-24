@@ -36,8 +36,8 @@ as     ・・・ 別名定義（ex, select 列名 as 別の列名 from テーブ
 
 escape ・・・ エスケープ宣言（ex, select 列名 from テーブル名 like 列名 '%100$%' escape '$'）
 
-and    ・・・ すべて真のときに真（ex, select 列名 from テーブル名 where 条件 and 条件）
-or     ・・・ いずれか真のときに真（ex, select 列名 from テーブル名 where 条件 or 条件）
+and    ・・・ すべて真のときに真（ex, select 列名 from テーブル名 where 条件式 and 条件式）
+or     ・・・ いずれか真のときに真（ex, select 列名 from テーブル名 where 条件式 or 条件式）
 not    ・・・ 真偽値の逆転（ex, select 列名 from テーブル名 where not 条件式）
 ※ （where not 列名 = 値）　と　（where 列名 <> 値）
 ※　優先順位 : not → and → or  （）で括って変更可
