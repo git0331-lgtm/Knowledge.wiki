@@ -157,7 +157,7 @@ except / minus            ・・・ 差集合（ex, select 文1 except or except
 intersect                 ・・・ 積集合（ex, select 文1 intersect or intersect(all) select 文2）
 ※　列数とデータ型                        : 一致必須
 ※　orderby                              : 最後の select文 に記述
-※　列番号以外で並び替え（列名 or as 別名）  : 最初の select文 に記述したものを指定
+※　列番号以外で並び替え（列名 or as 別名） : 最初の select文 に記述したものを指定
 ※　列数不一致                            : null や　その他のリテラルを追加 
 （ex, select 列名1, 列名2 from テーブル名1 union select 列名1, null as 列名2 from テーブル名2;）
 （ex, select 列名1, 列名2 from テーブル名1 union select 列名1, 'default value' as 列名2 from テーブル名2;）
