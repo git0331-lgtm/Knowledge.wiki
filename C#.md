@@ -46,14 +46,6 @@ namespace Free
                 MessageBox.Show("大分営業所はセットに入っています");
             }
         }
-
-        public static Action< string > wr = s =>
-        {
-            Console.WriteLine(s);
-            Console.ReadLine();
-        };
-        public static Action< string > w = s => Console.WriteLine(s);
-        public static Action r = () => Console.ReadLine();
     }
 }
 </pre>
