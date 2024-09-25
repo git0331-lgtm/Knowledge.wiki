@@ -47,12 +47,12 @@ namespace Free
             }
         }
 
-        public static Action<string> wr = s =>
+        public static Action< string > wr = s =>
         {
             Console.WriteLine(s);
             Console.ReadLine();
         };
-        public static Action<string> w = s => Console.WriteLine(s);
+        public static Action< string > w = s => Console.WriteLine(s);
         public static Action r = () => Console.ReadLine();
     }
 }
