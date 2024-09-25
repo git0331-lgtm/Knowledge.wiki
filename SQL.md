@@ -238,7 +238,7 @@ ex, select グループ化の基準列, 集計関数 from テーブル名 (where
 5. having がある場合は表4に対して絞り込み（having句）
 
 8. order by, offset- fetch がある場合は並び替え
-9. distinct で重複削除
+9. distinct がある場合は重複削除
 select直後         :  最終的な表に対して行う
 select関数内       :  表2に対して行う
 group by がある場合 : 無視される（集計関数で集計される為）
