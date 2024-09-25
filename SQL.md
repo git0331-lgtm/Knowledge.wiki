@@ -185,14 +185,14 @@ count   ・・・ 全てのデータ
 
 [null の取り扱い]
 集計時
-sum・avg・max・min : null を含まず集計
-count(列名)        : null を含まずカウント
-count(*)           : null を含んでカウント
+sum・avg・max・min  : null を含まず集計
+count(列名)          : null を含まずカウント
+count(*)              : null を含んでカウント
 
 全行が null の場合
-sum・avg・max・min : null
-count(列名)        : 0
-count(*)           : 全行数
+sum・avg・max・min   : null
+count(列名)          : 0
+count(*)             : 全行数
 
 [グループ化]
 ex, select グループ化の基準列, 集計関数 from テーブル名 (where 条件式）group by グループ化の基準列名1, グループ化の基準列名2
