@@ -112,12 +112,13 @@ if( o is int i) { MessageBox.Show(i.ToString());
 キャストでは変換できない値を変換（型をメソッドなどで操作）
 ---------------------------------------------------------------------------------------------
 [Parseメソッド]
-数値型.Parse(s)
-bool型.Parse(s)
+int.Parse(s)
+bool.Parse(s)
 
 <戻り値>
 成功時 : 値
-失敗時 : 例外エラー 
+失敗時 : FormatException
+null : ArgumentNullException
 
 <使用例>
 string s = "12345";
@@ -126,13 +127,29 @@ int i = int.Parse(s);
 <注意点>
 文字列型のみ変換対象
 ---------------------------------------------------------------------------------------------
+[Convert.ToInt32メソッド]
+Convert.ToInt32(obj)
+
+<戻り値>
+成功時 : 値
+失敗時 : FormatException
+null : 0
+
+<使用例>
+string s = "12345";
+int i = int.Parse(s);
+
+<注意点>
+object型が変換対象
+---------------------------------------------------------------------------------------------
 [TryParseメソッド]
-数値型.TryParse(s, out _)
-bool型.TryParse(s, out _)
+int.TryParse(s, out _)
+bool.TryParse(s, out _)
 
 <戻り値>
 成功時 : true（パラメータ変数への代入）
 失敗時 : false
+null : false
 
 <使用例>
 string s = "12345";
