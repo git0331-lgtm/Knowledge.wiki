@@ -204,9 +204,9 @@ count   ・・・ 全てのデータ
 
 [null の取り扱い]
 集計時
-sum・avg・max・min : 無視（集計結果に影響を与えない）
-count(列名)        : 無視（集計結果に影響を与えない）
-count(*)           : 全行数（null を含んでカウント）
+sum・avg・max・min : null を含まず集計
+count(列名)        : null を含まずカウント
+count(*)           : null を含んでカウント
 
 全行が nullの場合
 sum・avg・max・min : null
