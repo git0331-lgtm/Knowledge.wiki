@@ -61,16 +61,16 @@ namespace Free
 
 <戻り値>
 成功時 : 値
-失敗時 : 例外エラー 
+失敗時 : InvalidCastException
 
 <使用例>
 // 暗黙的キャスト
-int a = 0;
-long b = a;
+float f = 1.5f;
+long a = f; // 1にまるめられる
 
 // 明示的キャスト
-long a = 0;
-int b = (int)a;
+long b = 0;
+int i = (int)b; // まるめられる可能性がある
 
 <注意点>
 まるめ誤差
@@ -93,8 +93,8 @@ string s = x as string;
 is
 
 <戻り値>
-成功時 : true（パラメータありの場合は値代入）
-失敗時 : null 
+成功時 : true（パラメータありの場合は元値をキャストして代入）
+失敗時 : false 
 
 <使用例>
 object o = 5;
