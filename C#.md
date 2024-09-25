@@ -7,7 +7,7 @@ namespace Free
         [Flags]
         public enum MainOfficeAndSalesoffice {宮崎本社 = 1 /* 0001 */, 福岡営業所 = 2 /* 0010 */, 大分営業所 = 4 /* 0100 */, 鹿児島営業所 = 8 /* 1000 */};
 
-        public MainOfficeAndSalesoffice SalesOffices()
+        public MainOfficeAndSalesoffice GetSalesOffices()
         {
             var salesOffices = MainOfficeAndSalesoffice.福岡営業所 | MainOfficeAndSalesoffice.大分営業所 | MainOfficeAndSalesoffice.鹿児島営業所;
             return salesOffices;
@@ -33,7 +33,7 @@ namespace Free
              * セット化する場合はビットフラグを使用し、フラグを立てる
              * 福岡営業所, 大分営業所, 鹿児島営業所
              */
-            var s = new Program().SalesOffices();
+            var s = new Program().GetSalesOffices();
             MessageBox.Show(s.ToString());
 
             /*
