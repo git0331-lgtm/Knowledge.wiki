@@ -190,6 +190,59 @@ int secondValue = j[1, 1][1]; // 15
 ----------------------------------------------------------------------------------------------
 </pre>
 
+### コレクション
+<pre>
+----------------------------------------------------------------------------------------------
+[List<T>]
+list.Add()
+list.Addrange()
+list.Insert()
+list.Remove()
+List.RemoveAt()
+List.Count
+
+[LinkedList]
+list.AddFirst()
+list.AddLast()
+list.AddBefore()
+list.AddAfter()
+list.Remove()
+list.First.value
+list.Last.value
+
+[Dictionary]
+d.Add()
+d.Remove()
+d.ContainsKey()
+d.TryGetValue()
+d.keys
+d.values
+
+[SortedList]
+d.Add()
+d.Remove()
+d.Containskey()
+d.Getkey()
+d.GetByIndex()
+d.keys
+d.values
+
+[SortedDictionary]
+
+[Queue]
+q.Enqueue()
+q.Dequeue()
+
+[Stack]
+s.push()
+s.pop()
+
+[BitArray]
+BitArray b = new BitArry(5); // 初期値 : false
+a[4] = true; // a[4] : true それ以外 : false
+----------------------------------------------------------------------------------------------
+<pre>
+
 ### 型・サフィックス
 <pre>
 ---------------------------------------------------------------------------------------------
