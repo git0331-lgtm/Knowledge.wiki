@@ -364,7 +364,7 @@ string ss = s ?? "Nullです"; // sがNullじゃなければs sがNullなら右�
 // メンバアクセス・インデックス操作時に null 評価を行う
 string s = null;
 string ss = s.ToString(); // コンパイルエラー
-string sss = s?.Tostring; // Null
+string sss = s?.Tostring; // null
 string ssss = s?.Tostring ?? "Nullです"; // Nullです
 ---------------------------------------------------------------------------------------------
 [連結演算子]
