@@ -150,7 +150,7 @@ offset - fetch ・・・ 行数限定（ex, select ・・・ orderby ・・・ o
 ※　除外したい行がない場合   : offset句 省略可の場合あり（同義 : offset 0 rows)
 ※　除外後すべての行を取得   : fetch句 省略可の場合あり
 ※　SQL Server 以外         : orderby なしで offset - fetch のみでも使用可能
-※　その他の方法             : limit（MySQL, MariaDB, PostgreSQL, SQLite, H2 Databae）, row()_number（SQLite以外）, rownum（Oracle DB）, top（SQL Server）
+※　その他の方法             : top（SQL Server）, limit（MySQL, MariaDB, PostgreSQL, SQLite, H2 Databae）, row()_number（SQLite以外）, rownum（Oracle DB）
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------
 union                     ・・・ 和集合（ex, select 文1 union or union(all) select 文2）
 except / minus            ・・・ 差集合（ex, select 文1 except or except(all) select 文2）
