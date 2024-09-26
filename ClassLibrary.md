@@ -1,5 +1,5 @@
 ### ValueChecker
-<pre>
+<code>
     public class ValueChecker
     {
         public enum CheckResult
@@ -209,4 +209,4 @@
                         .Replace('９', '9');
         }
     }
-</pre>
+</code>
