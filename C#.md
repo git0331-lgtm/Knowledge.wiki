@@ -818,13 +818,6 @@ namespace Free
 
 ### List
 <pre>
-using System;
-using System.Collections.Generic;
-using System.Globalization;
-using System.Linq;
-using System.Text.RegularExpressions;
-using System.Windows.Forms;
-
 namespace Free
 {
     internal class Program
@@ -871,4 +864,59 @@ namespace Free
         }
     }
 }
+</pre>
+
+### List
+<pre>
+using System;
+using System.Collections.Generic;
+using System.Windows.Forms;
+
+namespace Free
+{
+    internal class Program
+    {
+        public static void Main()
+        {
+            // 最上位のリスト: 会社名
+            var 会社 = new List<List<List<string>>>(); 
+
+            // 福岡営業所
+            var 福岡営業所 = new List<List<string>>();
+            var 福岡部署名 = new List<string> { "営業部" };
+            var 福岡従業員名 = new List<string> { "佐藤", "鈴木" };
+            var 福岡売上平均 = new List<string> { "500万円" };
+            福岡営業所.Add(福岡部署名);
+            福岡営業所.Add(福岡従業員名);
+            福岡営業所.Add(福岡売上平均);
+            会社.Add(福岡営業所);
+
+            // 大分営業所
+            var 大分営業所 = new List<List<string>>();
+            var 大分部署名 = new List<string> { "開発部" };
+            var 大分従業員名 = new List<string> { "田中", "山田" };
+            var 大分売上平均 = new List<string> { "600万円" };
+            大分営業所.Add(大分部署名);
+            大分営業所.Add(大分従業員名);
+            大分営業所.Add(大分売上平均);
+            会社.Add(大分営業所);
+
+            // 鹿児島営業所
+            var 鹿児島営業所 = new List<List<string>>();
+            var 鹿児島部署名 = new List<string> { "マーケティング部" };
+            var 鹿児島従業員名 = new List<string> { "中村", "高橋" };
+            var 鹿児島売上平均 = new List<string> { "700万円" };
+            鹿児島営業所.Add(鹿児島部署名);
+            鹿児島営業所.Add(鹿児島従業員名);
+            鹿児島営業所.Add(鹿児島売上平均);
+            会社.Add(鹿児島営業所);
+
+            // 各営業所のデータを表示
+            MessageBox.Show($"福岡営業所 - 部署名: {会社[0][0][0]}, 従業員: {string.Join(", ", 会社[0][1])}, 売上平均: {会社[0][2][0]}");
+            MessageBox.Show($"大分営業所 - 部署名: {会社[1][0][0]}, 従業員: {string.Join(", ", 会社[1][1])}, 売上平均: {会社[1][2][0]}");
+            MessageBox.Show($"鹿児島営業所 - 部署名: {会社[2][0][0]}, 従業員: {string.Join(", ", 会社[2][1])}, 売上平均: {会社[2][2][0]}");
+        }
+    }
+}
+
 </pre>
