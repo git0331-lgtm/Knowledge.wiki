@@ -815,3 +815,60 @@ namespace Free
     }
 }
 </pre>
+
+### List
+<pre>
+using System;
+using System.Collections.Generic;
+using System.Globalization;
+using System.Linq;
+using System.Text.RegularExpressions;
+using System.Windows.Forms;
+
+namespace Free
+{
+    internal class Program
+    {
+        public static void Main()
+        {
+            var firstList  = new List<List<List<string>>>();　 // 最上位のリスト
+
+            // 0番目の要素
+            var secondList = new List<List<string>>();         
+            var lastList   = new List<string>();               
+
+            firstList.Add(secondList);                        // firstList   0番目の要素 // [0]
+            secondList.Add(lastList);                         // secondtList 0番目の要素 // [0][0]
+            lastList.Add("あいうえお");                        // lastlist    0番目の要素 // [0][0][0]
+
+            MessageBox.Show(firstList[0][0][0]);
+
+            // 1番目の要素
+            var secondList1 = new List<List<string>>();       
+            var lastList1 = new List<string>();                
+
+            firstList.Add(secondList1);                       // firstList   1番目の要素 // [1]
+            secondList1.Add(lastList1);                       // secondList1 1番目の要素 // [1][0]
+            lastList1.Add("かきくけこ");                       // lastlist1   1番目の要素 // [1][0][0]
+
+            MessageBox.Show(firstList[1][0][0]);
+
+            // 無名リスト
+            // 後から要素の追加は不可
+
+            // 3番目の要素
+            var noName = new List<string>();                   
+            noName.Add("名無し");
+            firstList.Add(new List<List<string>> { noName });
+
+            MessageBox.Show(firstList[2][0][0]);
+
+
+            // 4番目の要素
+            firstList.Add(new List<List<string>> { new List<string> { "さしすせそ" } });
+
+            MessageBox.Show(firstList[3][0][0]);
+        }
+    }
+}
+</pre>
