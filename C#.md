@@ -868,10 +868,6 @@ namespace Free
 
 ### List
 <pre>
-using System;
-using System.Collections.Generic;
-using System.Windows.Forms;
-
 namespace Free
 {
     internal class Program
@@ -919,4 +915,141 @@ namespace Free
     }
 }
 
+</pre>
+
+### Dictionary
+<pre>
+namespace Free
+{
+    internal class Program
+    {
+        [STAThread]
+        public static void Main()
+        {
+            // 会社の情報を管理する Dictionary
+            var 会社 = new Dictionary<string,
+                Dictionary<string,
+                Dictionary<string, List<string>>>>();
+
+            // 福岡営業所のデータ追加
+            var 福岡営業所 = new Dictionary<string,
+                Dictionary<string, List<string>>>
+            {
+                { "基本情報", new Dictionary<string, List<string>>
+                    {
+                        { "部署名", new List<string>
+                            {
+                                "営業部",
+                                "ヘルスケア事業部",
+                                "栄養システム部",
+                                "総務部"
+                            }
+                        },
+                        { "従業員名", new List<string>
+                            {
+                                "Aさん",
+                                "Bさん",
+                                "Cさん"
+                            }
+                        }
+                    }
+                },
+                { "営業部", new Dictionary<string, List<string>>
+                    {
+                        { "売上", new List<string> { "100" } },
+                        { "利益", new List<string> { "100" } }
+                    }
+                },
+                { "ヘルスケア事業部", new Dictionary<string, List<string>>
+                    {
+                        { "売上", new List<string> { "200" } },
+                        { "利益", new List<string> { "100" } }
+                    }
+                }
+            };
+
+            // 大分営業所のデータ追加
+            var 大分営業所 = new Dictionary<string,
+                Dictionary<string, List<string>>>
+            {
+                { "基本情報", new Dictionary<string, List<string>>
+                    {
+                        { "部署名", new List<string>
+                            {
+                                "営業部",
+                                "マーケティング部"
+                            }
+                        },
+                        { "従業員名", new List<string>
+                            {
+                                "Dさん",
+                                "Eさん"
+                            }
+                        }
+                    }
+                },
+                { "営業部", new Dictionary<string, List<string>>
+                    {
+                        { "売上", new List<string> { "150" } },
+                        { "利益", new List<string> { "70" } }
+                    }
+                }
+            };
+
+            // 鹿児島営業所のデータ追加
+            var 鹿児島営業所 = new Dictionary<string,
+                Dictionary<string, List<string>>>
+            {
+                { "基本情報", new Dictionary<string, List<string>>
+                    {
+                        { "部署名", new List<string> { "営業部" } },
+                        { "従業員名", new List<string> { "Fさん" } }
+                    }
+                },
+                { "営業部", new Dictionary<string, List<string>>
+                    {
+                        { "売上", new List<string> { "300" } },
+                        { "利益", new List<string> { "150" } }
+                    }
+                }
+            };
+
+            // 会社に営業所を追加
+            会社.Add("福岡営業所", 福岡営業所);
+            会社.Add("大分営業所", 大分営業所);
+            会社.Add("鹿児島営業所", 鹿児島営業所);
+
+            // データアクセス
+            var 福岡営業所営業部売上 = 会社["福岡営業所"]["営業部"]["売上"];
+
+            // TryGetValue
+            string s  = "福岡営業所";
+            string s1 = "基本情報";
+            string s2 = "従業員名";
+            if(会社.TryGetValue(s, out var 階層1))
+            {
+                if(階層1.TryGetValue(s1, out var 階層2 ))
+                {
+                    if(階層2.TryGetValue(s2, out var 目的データ))
+                    {
+                        string s3 = string.Join(",", 目的データ);
+                        MessageBox.Show(s3);
+                    }
+                    else
+                    {
+                        MessageBox.Show($"{s}の{s1}の中には{s2}は存在しません");
+                    }
+                }
+                else
+                {
+                    MessageBox.Show($"{s}の中には{s1}は存在しません");
+                }
+            }
+            else
+            {
+                MessageBox.Show($"{s}は存在しません");
+            }
+        }
+    }
+}
 </pre>
