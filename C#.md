@@ -1222,8 +1222,8 @@ Variable2 b = s => ・・・;
 // 引数2つ戻り値なしステートメント1つ
 Variable3 c = (string s1, string s2) => ・・・; 
 Variable3 c = (string s1, string s2) => { ・・・ }; 
-Variable3 c = (s1, s2) => ・・・; 
 Variable3 c = (s1, s2) => { ・・・ }; 
+Variable3 c = (s1, s2) => ・・・; 
 
 // 引数2つ戻り値ありステートメント1つ
 Variable3 c = (string s1, string s2) => return ・・・; 
@@ -1239,7 +1239,7 @@ public Constructor(int a){} => Value = a; // コンストラクタの実装
 
 [delegate追加・削除]
 // case1
-// 匿名メソッド・ラムダ式は特定出来ないため削除不可能
+// 匿名メソッド・ラムダ式メソッドは削除不可能
 変数名 += メソッド名;
 変数名 -= メソッド名;
 
