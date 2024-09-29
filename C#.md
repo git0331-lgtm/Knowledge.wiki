@@ -823,13 +823,26 @@ var a = (x:1, y:2);
 a.x // 1
 a.y // 2
 
-// case 3
+// case3
 // 値ごと変数タプル
 (int a, int b) = (1, 2);
 var (a, b) = (1, 2);
 
 a // 1
 b // 2
+
+// case4
+// オブジェクトタプル
+static ValueTuple<int, string> CreateTuple()
+{
+var tuple = new ValueTuple<int, string>(1, "あいうえお");
+            
+// setアクセサがないのでエラー
+// tuple.Item1 = 1;
+// tuple.Item2 = "あいうえお";
+
+return tuple;
+}
 ----------------------------------------------------------------------------------------------
 </pre>
 
