@@ -413,6 +413,84 @@ interface 新しい型を定義
 ---------------------------------------------------------------------------------------------
 </pre>
 
+### ジェネリック
+<pre>
+---------------------------------------------------------------------------------------------
+<概要>
+型パラーメータという抽象的なデータ型で宣言
+使用時に型を指定
+---------------------------------------------------------------------------------------------
+[クラス]
+// case1
+class ValueKeeper<T>
+{
+public T Value { get; set; }
+
+// case2
+class Tuple<T1, T2>
+{
+public T1 Value1 { get; set; }
+public T2 Value2 { get; set; }
+}
+
+[継承]
+ジェネリッククラスからジェネリッククラスを継承
+同じ型パラメータ名の時は継承クラスで指定した型が基本クラスに適用
+class InheritsClass<T> : BaseClass<T>
+---------------------------------------------------------------------------------------------
+[メソッド]
+namespace Free
+{
+    public class Program
+    {
+        
+
+        static void Main()
+        {
+            Method<int, int>(1, 10); // 型パラメータリスト記述
+            Method(true, false);     // 型パラメータリスト省略
+        }
+
+        // 型パラメータ名を全ての引数に使用
+        // 呼び出し時にパラメータリストで型名省略可能
+        static void Method<T1, T2>(T1 v1, T2 v2)　
+        {
+            object[] values = { v1, v2 };
+
+            for (int i = 0; i < values.Length; i++)
+            {
+                switch (values[i])
+                {
+                    case string s1 : MessageBox.Show("string型です");
+                    break;
+
+                    case int j: MessageBox.Show("int型です");
+                    break;
+
+                    default: MessageBox.Show("string型・int型ではありません");
+                    break;
+                }
+            }
+        }
+    }
+}
+---------------------------------------------------------------------------------------------
+[インターフェイス]
+// case1
+class MyClass : IInterface<string, int>
+{
+public string Value1{ get; set; }
+public int Value2{ get; set; }
+}
+
+interface Interface<T1, T2>
+{
+T1 Value1 { get; set; }
+T2 Value2 { get; set; }
+}
+---------------------------------------------------------------------------------------------
+</pre>
+
 ### 演算子
 <pre>
 ----------------------------------------------------------------------------------------------
