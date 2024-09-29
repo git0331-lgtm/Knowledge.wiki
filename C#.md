@@ -748,6 +748,11 @@ static void Method(bool b, params int[] value) {}
 呼び出し元引数・メソッド定義引数の両方を修飾
 呼び出し元引数は事前に初期化必須
 
+// case1
+int i = 10;
+Method(ref i);
+static void Method(ref int value) => value = 5;
+
 [out]
 引数で呼び出し元に値を返す
 呼び出し元引数・メソッド定義引数の両方を修飾
