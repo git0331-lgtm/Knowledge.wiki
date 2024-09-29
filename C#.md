@@ -936,37 +936,6 @@ namespace Free
 {
     internal class Program
     {
-        [STAThread]
-        public static void Main()
-        {
-            var obj = new Sample();
-            obj[0] = "あいうえお";
-            MessageBox.Show(obj[0]);
-        }
-    }
-
-    class Sample
-    {
-        private string[] a = new string[100];
-        public string this[int i]
-        {
-            get
-            {
-                return a[i];
-            }
-            set
-            {
-                a[i] = value;
-            }
-        }
-    }
-}
-
-// case2
-namespace Free
-{
-    internal class Program
-    {
         var myClass = new MyClass();
         
         // int型のインデクサの使用
@@ -1377,6 +1346,63 @@ namespace Free
             {
                 MessageBox.Show($"{s}は存在しません");
             }
+        }
+    }
+}
+</pre>
+
+### Dispose
+<pre>
+// case1
+namespace Free
+{
+    internal class Program
+    {
+        [STAThread]
+        public static void Main() 
+        {
+            var obj = new Sample();
+            obj.Dispose(); // 呼び出しを記述する必要がある
+        }
+    }
+
+    class Sample : IDisposable
+    {
+        public int Value { get; set; }
+        public Sample() { }
+
+        public void Dispose()
+        {
+            MessageBox.Show("解放されました");
+        }
+    }
+}
+
+// case2
+namespace Free
+{
+    internal class Program
+    {
+        [STAThread]
+        public static void Main() 
+        {
+            using (var obj = new Sample())
+            {
+                obj.Value = 10;
+                MessageBox.Show("値が代入されました");
+            }
+            // 暗にDisposeメソッドが実行される
+        }
+    }
+
+    class Sample : IDisposable
+    {
+        public int Value { get; set; }
+        public Sample() { }
+
+        public void Dispose()
+        {
+            MessageBox.Show("解放されました");
         }
     }
 }
