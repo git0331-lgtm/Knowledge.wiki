@@ -1231,6 +1231,60 @@ Variable3 c = (string s1, string s2) => { return ・・・ };
 Variable3 c = (s1, s2) => return ・・・; 
 Variable3 c = (s1, s2) => { return ・・・ }; 
 Variable3 c = (s1, s2) => ・・・ ; 　// {} 省略時は return を省略可能
+
+[ラムダ式によるメンバ実装]
+// case1
+public string Name => "名前"; // getアクセサ の値を設定
+public Constructor(int a){} => Value = a; // コンストラクタの実装
+
+[delegate追加・削除]
+// case1
+// 匿名メソッド・ラムダ式は特定出来ないため削除不可能
+変数名 += メソッド名;
+変数名 -= メソッド名;
+
+[Action<T>]
+戻り値を持たないメソッドへの参照を格納できる変数の型
+実行時は格納されているすべてのメソッドを実行
+Tは引数の型を指定する
+
+// case1
+public delegate void delName();
+delName v = () => MessageBox.Show("UserDefined");
+v();
+
+Action a = () => MessageBox.Show("Aciton");
+a();
+
+// case2
+public delegate void delName(string s);
+delName v = (s) =>  MessageBox.Show(s);
+v("UserDefined");
+
+Action<string> a = s => MessageBox.Show(s);
+a("Action");
+
+[Function<T>]
+戻り値を持つメソッドへの参照を格納できる変数の型
+実行時は最後に追加されたメソッドを実行
+Tは引数と戻り値の型を指定する
+最後に指定したTは戻り値の型
+
+// case1
+public delegate int delName();
+delName d = () => 1;
+int value = d();
+
+Func<int> f = () => 1;
+int value = f();
+
+// case2
+public delegate int delName(int i, int j);
+var v = (i, j) => i + j;
+int value = v(1, 2);
+
+Function<int, int, int> f = (i, j) => i + j;
+int value = f(1, 2);
 ---------------------------------------------------------------------------------------------
 </pre>
 
