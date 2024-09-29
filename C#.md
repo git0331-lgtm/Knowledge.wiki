@@ -1168,6 +1168,72 @@ override キーワードは必要ない
 ---------------------------------------------------------------------------------------------
 </pre>
 
+### デリゲート
+<pre>
+---------------------------------------------------------------------------------------------
+[delegate]
+メソッドへの参照を格納できる変数の型を定義
+参照できるメソッド : 戻り値の型・引数の数と型が同一
+
+// case1
+public delegate void Variable1();
+public delegate void Variable2(string s);
+public delegate string Variable3(string s);
+
+[delegateオブジェクト]
+// case1
+Variable1 a = new Variable1(Method);
+a.Invoke;
+
+void Method(){・・・};
+
+// case2
+Variable1 a = Method;
+a();
+
+void Method(){・・・};
+
+[匿名delegateオブジェクト]
+// case1
+// 引数がない場合は（）の省略可能
+Variable1 a = delegate {・・・}; 
+Variable2 b = delegate(string s) {・・・}; 
+Variable3 c = delegate(string s1, string s2) { return ・・・ }; 
+
+[ラムダ式]
+// case1
+// ステートメントが1つの場合は {} 省略可能
+// {} 省略時は return も省略可能
+// 引数が1つの場合 （）は省略可能
+// 引数の型は省略可能
+
+// 引数なし戻り値なしステートメント1つ
+Variable1 a = () => ・・・; 
+Variable1 a = () => {・・・}; 
+
+// 引数1つ戻り値なしステートメント1つ
+Variable2 b = (string s) => ・・・; 
+Variable2 b = (string s) => {・・・}; 
+Variable2 b = (s) => {・・・}; 
+Variable2 b = (s) => ・・・; 
+Variable2 b = s => {・・・}; 
+Variable2 b = s => ・・・; 
+
+// 引数2つ戻り値なしステートメント1つ
+Variable3 c = (string s1, string s2) => ・・・; 
+Variable3 c = (string s1, string s2) => { ・・・ }; 
+Variable3 c = (s1, s2) => ・・・; 
+Variable3 c = (s1, s2) => { ・・・ }; 
+
+// 引数2つ戻り値ありステートメント1つ
+Variable3 c = (string s1, string s2) => return ・・・; 
+Variable3 c = (string s1, string s2) => { return ・・・ }; 
+Variable3 c = (s1, s2) => return ・・・; 
+Variable3 c = (s1, s2) => { return ・・・ }; 
+Variable3 c = (s1, s2) => ・・・ ; 　// {} 省略時は return を省略可能
+---------------------------------------------------------------------------------------------
+</pre>
+
 ### Tips（コーディング）
 <pre>
 ---------------------------------------------------------------------------------------------
