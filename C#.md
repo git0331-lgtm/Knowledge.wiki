@@ -859,6 +859,56 @@ return tuple;
 ### クラス
 <pre>
 ----------------------------------------------------------------------------------------------
+[アクセス修飾子]
+クラス（省略すると internal）
+public
+internal
+private（内部クラス）
+
+メンバ（省略すると private）
+public
+internal protected
+internal
+protected
+private
+
+// case1
+// コンストラクタ隠蔽化
+namespace Free
+{
+    internal class Program
+    {
+        [STAThread]
+        public static void Main() 
+        {
+            Sample.Create();
+            Sample.Create();
+
+        }
+    }
+
+    class Sample
+    {
+        private static int CreateNumber { get; set; } = 0;
+        private Sample() { }
+
+        internal static Sample Create()
+        {
+            if (CreateNumber != 0)
+            {
+                MessageBox.Show("生成数上限に達しています");
+                return null;
+            }
+
+            var obj = new Sample();
+            CreateNumber += 1;
+            MessageBox.Show("生成しました");
+            
+            return obj;
+        }
+    }
+}
+----------------------------------------------------------------------------------------------
 [フィールド]
 クラス全体からアクセス可能
 ----------------------------------------------------------------------------------------------
@@ -886,6 +936,9 @@ class Class
     public int Value { get; set; } = 1 // 直接初期化
     void class => Value = 2;  // コンストラクタで初期化
 }
+
+// case3
+public int Value { get; private set; }
 ----------------------------------------------------------------------------------------------
 [コンストラクタ]
 インスタンス生成時、最初に実行するメソッド
@@ -1003,12 +1056,71 @@ var obj = new class(コンストラクタ定義に準じた引数);
 // case1
 var obj = new class(コンストラクタ定義に準じた引数){プロパティ名 = 値};
 ----------------------------------------------------------------------------------------------
-[静的クラス]
+[staticクラス]
 インスタンス生成不可
 特にプロパティを持たずメソッド実装のクラスに使用
 
 public static class（メンバはすべて静的）
 piblic class（メンバはいろいろ）
+----------------------------------------------------------------------------------------------
+[partialクラス]
+1つのクラスを複数に分けて記述する機能
+1つのクラスを複数ファイルに分割可能
+アクセス修飾子を統一 または どれか1つにのみアクセス修飾子を付ける必要がある
+----------------------------------------------------------------------------------------------
+[構造体]
+値型
+引数のない構造体は定義出来ない
+他のクラスや構造体から継承出来ない
+
+// case1
+namespace Free
+{
+    // ウィンドウの位置とサイズを表す構造体
+    public struct Window
+    {
+        public int X { get; set; }       // ウィンドウのX座標
+        public int Y { get; set; }       // ウィンドウのY座標
+        public int Width { get; set; }   // ウィンドウの幅
+        public int Height { get; set; }  // ウィンドウの高さ
+
+        // コンストラクタ
+        public Window(int x, int y, int width, int height)
+        {
+            X = x;
+            Y = y;
+            Width = width;
+            Height = height;
+        }
+
+        // ウィンドウ情報を表示するメソッド
+        public void DisplayInfo()
+        {
+            MessageBox.Show($"Position: ({X}, {Y}), Size: ({Width} x {Height})");
+        }
+    }
+
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            // ウィンドウのインスタンスを作成
+            Window myWindow = new Window(x:100, y:200, width:800, height:600);
+
+            // ウィンドウ情報を表示
+            myWindow.DisplayInfo();
+
+            // ウィンドウの位置とサイズを変更
+            myWindow.X = 150;
+            myWindow.Y = 250;
+            myWindow.Width = 1024;
+            myWindow.Height = 768;
+
+            // 変更後のウィンドウ情報を表示
+            myWindow.DisplayInfo();
+        }
+    }
+}
 ----------------------------------------------------------------------------------------------
 </pre>
 
