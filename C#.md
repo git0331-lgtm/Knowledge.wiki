@@ -985,50 +985,15 @@ class Myclass
 インデクサのオーバーロード可能
 
 // case1
-namespace Free
-{
-    internal class Program
-    {
-        var myClass = new MyClass();
-        
-        // int型のインデクサの使用
-        myClass[0] = 10; // インデックス0に10を保存
-        Console.WriteLine(myClass[0]); // 出力: 10
-
-        // string型のインデクサの使用
-        myClass["hello"] = 20; // インデックス5に20を保存
-        Console.WriteLine(myClass["hello"]); // 出力: 20
-
-        // 他のキーでも確認
-        myClass["test"] = 30; // インデックス4に30を保存
-        Console.WriteLine(myClass["test"]); // 出力: 0（最初の状態）
-    }
-}
-
 class MyClass
 {
-    private int[] _numbers = new int[10]; // 10個のint型の配列
+    private int[] _numbers = new int[10]; // int型の配列
 
     // int型のインデクサ
     public int this[int index]
     {
         get => _numbers[index]; // 配列から値を取得
         set => _numbers[index] = value; // 配列に値を設定
-    }
-
-    // string型のインデクサ
-    public int this[string key]
-    {
-        get
-        {
-            // キーの長さを元にインデックスを計算し、配列から値を取得
-            return _numbers[key.Length % _numbers.Length];
-        }
-        set
-        {
-            // キーの長さを元にインデックスを計算し、配列に値を設定
-            _numbers[key.Length % _numbers.Length] = value;
-        }
     }
 }
 ----------------------------------------------------------------------------------------------
