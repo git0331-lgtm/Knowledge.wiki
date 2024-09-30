@@ -1,3 +1,6 @@
+1 068 396 334
+https://11.gigafile.nu/1006-c2b15ed7db9ba633c3e358a83afa18af1
+
 スクショ
 @echo off
 start /WAIT "Snipping Tool" "C:\Windows\System32\SnippingTool.exe" /clip
@@ -6,6 +9,13 @@ start mspaint.exe
 SSH
 @echo off
 "C:\Program Files (x86)\teraterm\ttermpro.exe" 10.0.139.0 /auth=publickey /user=or-mainte /passwd=orca /keyfile="C:\MNW\id_rsa"
+
+cron
+cd /etc/cron.d/
+sudo vi program-update && sudo chmod 644 program-update
+
+10 1 * * * orca bash /home/orca/auto-program-update.sh
+(毎日、深夜1時10分に実行)
 
 その他
 powershell -windowstyle hidden -command start cmd -verb runas
