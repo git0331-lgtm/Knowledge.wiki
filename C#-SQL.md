@@ -26,13 +26,13 @@ string connectionString = builder.ConnectionString;
 ### DB接続
 <pre>
 // case1
-        using (SqlConnection connection = new SqlConnection(connectionString))
-        {
-            connection.Open(); // DB接続
+using (SqlConnection connection = new SqlConnection(connectionString))
+{
+connection.Open(); // DB接続
             
-            // DBに対する処理
+// DBに対する処理
 
-            connection.Close(); // DB接続解除
+connection.Close(); // DB接続解除
 
-        }
+}
 </pre>
