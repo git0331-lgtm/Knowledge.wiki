@@ -16,9 +16,7 @@
             NotNullAndEmptyAndWhiteSpace,
 
             Contains,
-            NotCont
-[Free.zip](https://github.com/user-attachments/files/17255941/Free.zip)
-ain,
+            NotContain,
             NotAllContain,
 
             ValidFormat,
