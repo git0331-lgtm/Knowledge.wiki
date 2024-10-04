@@ -262,6 +262,32 @@ full join は left outer join union right outer join に置き換え可能
 ※5　サブクエリ結果との結合
 ※6　自己結合 / 再帰結合
 </pre>
+
+### トランゼクション
+<pre>
+[構文]
+BEGIN TRANSECTION; -- 自動コミット解除
+
+-- 処理１
+-- 処理２
+
+COMMIT; -- トランザクションの成功時
+
+
+ROLLBACK; -- エラー発生時のロールバック
+
+[副作用名称]
+ダーティーリード ・・・ コミット前の情報を他の人が読めてしまう問題
+反復不能読み取り ・・・ 複数のselect文の間でupdate文が入ると問題
+ファントムリード ・・・ 複数のselect文の間でinsert文が入ると取得行数が変わってしまう問題
+
+[トランゼクション分離レベル]
+READ UNCOMMITTED ・・・ 報告や分析など未コミットデータが許容される場合など（使用場面なし）
+READ COMMITED    ・・・ update文・insert文が行われない場合など（デフォルトの分離レベル）
+REPEATABLE READ  ・・・ insert文が行われない場合など（使用場面あり）
+SELIALIZABLE     ・・・ 最もデータの整合性が重要な場合など（使用場面あり）
+</pre>
+
 ### パターン文字
 <pre>
 % ・・・ 任意の0文字
