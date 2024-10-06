@@ -257,9 +257,6 @@ count(*)             : 全行数
 
 （ex, with 値リスト as (select 値1 as 列1, 値2 as 列2 union(all) select 値3, 値4)
           select t.* from テーブル名 as t where exists(t.列1 = v.列1 and t.列2 = v.列2)）
-
-
-EXISTS関数 ・・・ 
 </pre>
 
 ### テーブル結合
