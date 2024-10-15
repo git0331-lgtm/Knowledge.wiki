@@ -249,13 +249,13 @@ count(*)             : 全行数
 （ex, select 列名 from テーブル名 where (列名1, 列名2) in ((値1, 値2), (値3, 値4) ))）
 （ex, select 列名 from テーブル名 where (列名1 = 値1 and 列名2 = 値2) or (列名1 = 値3 and 列名2 = 値4)）
 
-（ex, with 値リスト as (select 値1 as 列1, 値2 as 列2 union(all) select 値3, 値4) 
-          select from テーブル名 as t join 値リスト as v on t.列1 = v.列1 and t.列2 = v列2）
+（ex, with CTE名 as (select 値1 as 列1, 値2 as 列2 union(all) select 値3, 値4) 
+          select from テーブル名 as t join CTE名 as v on t.列1 = v.列1 and t.列2 = v列2）
 
 （ex, select t.* from テーブル名 as t 
         join (select '値1a' as 列1, '値2a' as 列2 union(all) select '値1b', '値2b') as v on t.列1 = v.列1 and t.列2 = v.列2）
 
-（ex, with 値リスト as (select 値1 as 列1, 値2 as 列2 union(all) select 値3, 値4)
+（ex, with CTE名 as (select 値1 as 列1, 値2 as 列2 union(all) select 値3, 値4)
           select t.* from テーブル名 as t where exists(t.列1 = v.列1 and t.列2 = v.列2)）
 </pre>
 
