@@ -285,7 +285,7 @@ full join は left outer join union right outer join に置き換え可能
 ※6　自己結合 / 再帰結合
 </pre>
 
-### トランゼクション
+### トランザクション
 <pre>
 [構文]
 BEGIN TRANSECTION; -- 自動コミット解除
