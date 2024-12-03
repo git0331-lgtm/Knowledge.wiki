@@ -1,38 +1,245 @@
-### クラス
+### DBアクセスモジュール（SQLServer・IBM・Access・ODBC 対応）
 <pre>
+/*
+ * モジュール名 : 共通モジュール
+ * 作成日       : 2024/12 -
+ */
+
+// システム
+using System;
+using System.Data;
+using System.Windows.Forms;
+
+// DB関連
 using Microsoft.Data.SqlClient;
-</pre>
+using System.Data.OleDb;
+using System.Data.Odbc;
 
-### 接続文字列作成
-<pre>
-// case1
-// ハードコーディング
-string connectionString = "Server=YOUR_SERVER_NAME;Database=YOUR_DATABASE_NAME;User Id=YOUR_USERNAME;Password=YOUR_PASSWORD;";
-
-// case2
-// sqlConnectionStringBuilder を使用
-var builder = new SqlConnectionStringBuilder
+namespace Global
 {
-DataSource = "YOUR_SERVER_NAME",
-InitialCatalog = "YOUR_DATABASE_NAME",
-UserID = "YOUR_USERNAME",
-Password = "YOUR_PASSWORD"
-};
+    public class GlobalModules
+    {
+        /// <summary>
+        /// エラーメッセージ
+        /// </summary>
+        public class ErrorMessage
+        {
+            /// <summary>
+            /// 認証方法が無効
+            /// </summary>
+            public const string InvalidAuthenticationMethodMessage = "認証方法が無効です。";
 
-// 接続文字列を取得
-string connectionString = builder.ConnectionString;
-</pre>
+            /// <summary>
+            /// 接続方法が無効
+            /// </summary>
+            public const string InvalidConnectionMethodMessage = "接続方法が無効です。";
 
-### DB接続
-<pre>
-// case1
-using (SqlConnection connection = new SqlConnection(connectionString))
-{
-connection.Open(); // DB接続
-            
-// DBに対する処理
+            /// <summary>
+            /// サポートされていない接続タイプ
+            /// </summary>
+            public const string UnsupportedConnectionTypeMessage = "サポートされていない接続タイプです。";
 
-connection.Close(); // DB接続解除
+            /// <summary>
+            /// 値がnull
+            /// </summary>
+            public const string NullTypeMessage = "値が null です。";
+        }
 
+
+        /// <summary>
+        /// DB接続パラメータ
+        /// </summary>
+        public class ConnectionParameters
+        {
+            /// <summary>
+            /// 認証方法
+            /// 0 : Windows認証
+            /// 1 : SQLServer認証
+            /// 2 : Access認証なし
+            /// 3 : IBMDA400
+            /// 4 : Client_Access ODBC Driver(32bit)
+            /// </summary>
+
+            public byte AuthenticationMethod { get; set; }
+
+            /// <summary>
+            /// 接続方法
+            /// 0 : DSNなし
+            /// 1 : DSNあり
+            /// </summary>
+
+            public byte ConnectionMethod { get; set; }
+
+            /// <summary>
+            /// サーバ名またはアドレス (DSNありの場合は空欄)
+            /// 例 : SQLSV01
+            /// </summary>
+
+            public string Server { get; set; }
+
+            /// <summary>
+            /// データベース名またはファイルパス (DSNありの場合は空欄)
+            /// 例 : KLCM00
+            /// 例 : C:\Program Files\Data\Database.mdb
+            /// </summary>
+
+            public string Database { get; set; }
+
+            /// <summary>
+            /// データソース名 (DSN) (DSNなしの場合またはAccessの場合は空欄)
+            /// 例 : 顧客リスト管理システム
+            /// </summary>
+
+            public string Dsn { get; set; }
+
+            /// <summary>
+            /// 接続ユーザID (Windows認証またはAccessの場合は空欄)
+            /// </summary>
+
+            public string Uid { get; set; }
+
+            /// <summary>
+            /// 接続パスワード (Windows認証またはAccessの場合は空欄)
+            /// </summary>
+
+            public string Pwd { get; set; }
+
+            /// <summary>
+            /// SSL証明書の検証（SQLServer認証以外の場合は空欄）
+            /// 検証スキップ : true
+            /// 検証実行     : false
+            /// </summary>
+
+            public string SSLAuthenction { get; set; }
+
+            /// <summary>
+            /// 接続失敗時のメッセージ表示設定
+            /// 0 : 接続失敗時、メッセージ表示あり
+            /// 1 : 接続失敗時、メッセージ表示なし
+            /// </summary>
+            /// 
+            public byte ShowErrorMessage { get; set; }
+        }
+
+
+        /// <summary>
+        /// DB接続（接続文字列生成 + DBオブジェクト生成）
+        /// </summary>
+        /// <param name="parameters">接続パラメータ</param>
+        /// <returns>DBオブジェクト</returns>
+        public IDbConnection DBOpen(ConnectionParameters parameters)
+        {
+            IDbConnection connection = null;
+
+            try
+            {
+                // 接続文字列生成
+                string connectionString = GenerateConnectionString(parameters);
+
+                // DB接続
+                connection = CreateConnection(parameters);
+                connection.ConnectionString = connectionString;
+                connection.Open();
+            }
+            catch (Exception ex)
+            {
+                if (parameters.ShowErrorMessage == 0)
+                {
+                    MessageBox.Show($"接続エラー: {ex.Message}", "エラー", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
+            }
+
+            if (connection != null)
+            {
+                return connection;
+            }
+            else
+            {
+                return null;
+            }
+        }
+
+
+        /// <summary>
+        /// 接続文字列生成
+        /// </summary>
+        /// <param name="parameters">接続パラメータ</param>
+        /// <returns>接続文字列</returns>
+        private string GenerateConnectionString(ConnectionParameters parameters)
+        {
+            return parameters.ConnectionMethod switch
+            {
+                // DSNなし
+                0 => parameters.AuthenticationMethod switch
+                {
+                    // Windows認証
+                    0 => $"Server={parameters.Server};Database={parameters.Database};Integrated Security=True;",
+
+                    // SQLServer認証
+                    1 => $"Server={parameters.Server};Database={parameters.Database};User ID={parameters.Uid};Password={parameters.Pwd};TrustServerCertificate={parameters.SSLAuthenction};",
+
+                    // Access認証なし
+                    2 => $"Provider=Microsoft.ACE.OLEDB.12.0;Data Source={parameters.Database};",
+
+                    // IBM DA400
+                    3 => $"Provider=IBMDA400;Data Source={parameters.Server};User ID={parameters.Uid};Password={parameters.Pwd};Default Collection={parameters.Database};",
+
+                    // Client Access ODBC Driver
+                    4 => $"DRIVER=Client Access ODBC Driver (32-bit);DBQ={parameters.Database};SYSTEM={parameters.Server};UID={parameters.Uid};PWD={parameters.Pwd};",
+
+                    // 例外エラー処理
+                    _ => throw new ArgumentException(ErrorMessage.InvalidAuthenticationMethodMessage)
+                },
+
+                // DSNあり
+                1 => $"DSN={parameters.Dsn};UID={parameters.Uid};PWD={parameters.Pwd};",
+
+                // 例外エラー
+                _ => throw new ArgumentException(ErrorMessage.InvalidConnectionMethodMessage)
+            };
+        }
+
+
+        /// <summary>
+        /// DBオブジェクト生成
+        /// </summary>
+        /// <param name="parameters">接続パラメータ</param>
+        /// <returns>DBオブジェクト</returns>
+        private IDbConnection CreateConnection(ConnectionParameters parameters)
+        {
+            switch (parameters.AuthenticationMethod)
+            {
+                /*
+                 * Windows認証
+                 * SQLServer認証
+                 */
+                case 0:
+                case 1:
+                    return new SqlConnection();
+
+                /*
+                 * Access
+                 */
+                case 2:
+                    return new OleDbConnection();
+
+                /*
+                 * IBM DA400
+                 * Client Access ODBC Driver
+                 */
+                case 3:
+                case 4:
+                    return new OdbcConnection();
+
+                /*
+                 * 例外エラー
+                 */
+                default:
+                    throw new ArgumentException(ErrorMessage.InvalidAuthenticationMethodMessage);
+            }
+        }
+
+    }
 }
 </pre>
+
