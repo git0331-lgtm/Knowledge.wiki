@@ -1,4 +1,5 @@
 ### DBアクセスモジュール（SQLServer・IBM・Access・ODBC 対応）
+```csharp
 <pre>
 /*
  * モジュール名 : 共通モジュール
