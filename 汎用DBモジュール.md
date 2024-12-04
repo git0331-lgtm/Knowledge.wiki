@@ -383,16 +383,6 @@ namespace IK口座振替依頼書印刷
             var dataTable = globalModulesObj.ExecuteQuery(dbObj, parameters, query);
             if (dataTable == null) return;
             */
-
-            // プリンタ取得
-            privateModulesObj.SetPrinterToComboBox(Cmd_Printer);
-
-            // 手差し RICOH MP C4504
-            bool isRicohPrinter = Cmd_Printer.Items.Contains("手差し RICOH MP C4504");
-            if (isRicohPrinter)
-            {
-                Cmd_Printer.SelectedItem = "手差し RICOH MP C4504";
-            }
         }
 </pre>
 
