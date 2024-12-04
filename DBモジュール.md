@@ -1,5 +1,5 @@
 ```csharp
-### DBアクセスモジュール（SQLServer・IBM・Access・ODBC 対応）
+### 汎用DBアクセスモジュール（SQLServer・IBM・Access・ODBC 対応）
 <pre>
 /*
  * モジュール名 : 共通モジュール
@@ -41,6 +41,16 @@ namespace Global
             public const string UnsupportedConnectionTypeMessage = "サポートされていない接続タイプです。";
 
             /// <summary>
+            /// DB接続が確立されていない
+            /// </summary>
+            public const string DbConnectionNotEstablishedMessage = "DB接続が確立されていません。";
+
+            /// <summary>
+            /// クエリ実行中にエラーが発生
+            /// </summary>
+            public const string QueryExecutionErrorMessage = "クエリ実行中にエラーが発生しました。";
+
+            /// <summary>
             /// 値がnull
             /// </summary>
             public const string NullTypeMessage = "値が null です。";
@@ -60,7 +70,7 @@ namespace Global
             /// 3 : IBMDA400
             /// 4 : Client_Access ODBC Driver(32bit)
             /// </summary>
-
+            /// 
             public byte AuthenticationMethod { get; set; }
 
             /// <summary>
@@ -127,10 +137,10 @@ namespace Global
         /// DB接続（接続文字列生成 + DBオブジェクト生成）
         /// </summary>
         /// <param name="parameters">接続パラメータ</param>
-        /// <returns>DBオブジェクト</returns>
+        /// <returns>DBオブジェクト または null</returns>
         public IDbConnection DBOpen(ConnectionParameters parameters)
         {
-            IDbConnection connection = null;
+            IDbConnection dbObj = null;
 
             try
             {
@@ -138,24 +148,30 @@ namespace Global
                 string connectionString = GenerateConnectionString(parameters);
 
                 // DB接続
-                connection = CreateConnection(parameters);
-                connection.ConnectionString = connectionString;
-                connection.Open();
+                dbObj = CreateConnection(parameters);
+                dbObj.ConnectionString = connectionString;
+                dbObj.Open();
             }
             catch (Exception ex)
             {
                 if (parameters.ShowErrorMessage == 0)
                 {
-                    MessageBox.Show($"接続エラー: {ex.Message}", "エラー", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show($"{ex.Message}",
+                        "エラー", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
 
-            if (connection != null)
+            if (dbObj != null)
             {
-                return connection;
+                // オープンしたDBオブジェクト
+                return dbObj;
             }
             else
             {
+                MessageBox.Show($"{Global.GlobalModules.ErrorMessage.NullTypeMessage}",
+                    "エラー", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
+                // 呼び出し元でプログラム中断処理を行う
                 return null;
             }
         }
@@ -240,7 +256,142 @@ namespace Global
             }
         }
 
+
+        /// <summary>
+        /// クエリ実行
+        /// </summary>
+        /// <param name="parameters">接続パラメータ</param>
+        /// <param name="query">クエリ</param>
+        /// <param name="dbObj">DBオブジェクト または null</param>
+        /// <returns>DataTable</returns>
+        public DataTable ExecuteQuery(IDbConnection dbObj, ConnectionParameters parameters, string query)
+        {
+            // DB接続確立を確認
+            if (dbObj == null || dbObj.State != ConnectionState.Open)
+            {
+                MessageBox.Show(Global.GlobalModules.ErrorMessage.DbConnectionNotEstablishedMessage,
+                    "エラー",MessageBoxButtons.OK,MessageBoxIcon.Error);
+
+                Environment.Exit(1);
+            }
+
+            DataTable dataTable = new DataTable();
+
+            try
+            {
+                using (IDbCommand command = dbObj.CreateCommand())
+                {
+                    command.CommandText = query;
+
+                    using (IDataReader reader = command.ExecuteReader())
+                    {
+                        dataTable.Load(reader);
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                //
+                // エラーメッセージ作成(↓出力時の表示)
+                //
+                
+                /*
+                 * クエリ実行中にエラーが発生しました。
+                 * 
+                 * 対象サーバ :
+                 * サーバ
+                 * 
+                 * 対象データベース :
+                 * データベース
+                 * 
+                 * 実行クエリ :
+                 * クエリ
+                 * 
+                 * エラー内容 :
+                 * 内容
+                 */
+
+                string errorMessage = $"{Global.GlobalModules.ErrorMessage.QueryExecutionErrorMessage}\n\n" +
+                                      $"対象サーバー :\n{parameters.Server}\n\n" +
+                                      $"対象データベース :\n{parameters.Database}\n\n" +
+                                      $"実行クエリ :\n{query}\n\n" +
+                                      $"エラー内容 :\n{ex.Message}";
+
+                // エラーメッセージ表示
+                MessageBox.Show(errorMessage, "エラー", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
+                // 呼び出し元でプログラム中断処理を行う
+                return null ;
+            }
+
+            // 取得結果
+            return dataTable;
+        }
     }
 }
+
+/*
+ * 使用例（呼び出し元）
+ */
+// システム
+using System;
+using System.Data;
+
+// 標準モジュール
+using Global;
+using Private;
+using static Global.GlobalModules;
+
+namespace IK口座振替依頼書印刷
+{
+    public partial class Form1 : Form
+    {
+        // DBオブジェクト
+        private IDbConnection dbObj;
+
+        // 標準モジュールオブジェクト
+        private GlobalModules globalModulesObj = new();
+        private PrivateModules privateModulesObj = new();
+
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+            // パラメータ指定
+            ConnectionParameters parameters = new()
+            {
+                AuthenticationMethod = 1,  // SQLServer認証
+                ConnectionMethod = 0,      // DSNなし
+                Server = "XXX.XXX.XXX.XXX",  // サーバ名
+                Database = "XXX",           // データベース名
+                Uid = "XXXXX",          // ユーザーID
+                Pwd = "XXXXX",         // パスワード
+                SSLAuthenction = "true",   // SSL検証（true : 検証しない）
+                ShowErrorMessage = 0       // 接続失敗時、エラーメッセージ表示
+            };
+
+            // DBオープンし、そのDBオブジェクトをフィールド変数に格納
+            dbObj = globalModulesObj.DBOpen(parameters);
+            if (dbObj == null) return;
+
+            /* デバック用
+            string query = $"select * from XXX";
+            var dataTable = globalModulesObj.ExecuteQuery(dbObj, parameters, query);
+            if (dataTable == null) return;
+            */
+
+            // プリンタ取得
+            privateModulesObj.SetPrinterToComboBox(Cmd_Printer);
+
+            // 手差し RICOH MP C4504
+            bool isRicohPrinter = Cmd_Printer.Items.Contains("手差し RICOH MP C4504");
+            if (isRicohPrinter)
+            {
+                Cmd_Printer.SelectedItem = "手差し RICOH MP C4504";
+            }
+        }
 </pre>
 
