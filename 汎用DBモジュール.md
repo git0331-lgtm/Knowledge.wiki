@@ -260,10 +260,10 @@ namespace Global
         /// <summary>
         /// クエリ実行
         /// </summary>
+        /// <param name="dbObj">DBオブジェクト</param>
         /// <param name="parameters">接続パラメータ</param>
         /// <param name="query">クエリ</param>
-        /// <param name="dbObj">DBオブジェクト または null</param>
-        /// <returns>DataTable</returns>
+        /// <returns>データテーブル</returns>
         public DataTable ExecuteQuery(IDbConnection dbObj, ConnectionParameters parameters, string query)
         {
             // DB接続確立を確認
