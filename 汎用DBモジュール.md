@@ -364,14 +364,14 @@ namespace IK口座振替依頼書印刷
             // パラメータ指定
             ConnectionParameters parameters = new()
             {
-                AuthenticationMethod = 1,  // SQLServer認証
-                ConnectionMethod = 0,      // DSNなし
+                AuthenticationMethod = 1,    // SQLServer認証
+                ConnectionMethod = 0,        // DSNなし
                 Server = "XXX.XXX.XXX.XXX",  // サーバ名
-                Database = "XXX",           // データベース名
-                Uid = "XXXXX",          // ユーザーID
-                Pwd = "XXXXX",         // パスワード
-                SSLAuthenction = "true",   // SSL検証（true : 検証しない）
-                ShowErrorMessage = 0       // 接続失敗時、エラーメッセージ表示
+                Database = "XXX",            // データベース名
+                Uid = "XXXXX",               // ユーザーID
+                Pwd = "XXXXX",               // パスワード
+                SSLAuthenction = "true",     // SSL検証（true : 検証しない）
+                ShowErrorMessage = 0         // 接続失敗時、エラーメッセージ表示
             };
 
             // DBオープンし、そのDBオブジェクトをフィールド変数に格納
