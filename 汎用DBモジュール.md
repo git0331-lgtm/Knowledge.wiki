@@ -1,5 +1,5 @@
 ```csharp
-### 汎用DBアクセスモジュール（SQLServer・IBM・Access・ODBC 対応）
+### 汎用DBモジュール（SQLServer・IBM・Access・ODBC 対応）
 <pre>
 /*
  * モジュール名 : 共通モジュール
