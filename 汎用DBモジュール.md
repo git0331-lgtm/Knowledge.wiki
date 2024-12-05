@@ -57,7 +57,7 @@ namespace Global
 
 
         /// <summary>
-        /// DB接続パラメータ
+        /// 接続パラメータ
         /// </summary>
         public class ConnectionParameters
         {
@@ -127,52 +127,8 @@ namespace Global
             /// 0 : 接続失敗時、メッセージ表示あり
             /// 1 : 接続失敗時、メッセージ表示なし
             /// </summary>
-
+            /// 
             public byte ShowErrorMessage { get; set; }
-        }
-
-
-        /// <summary>
-        /// DB接続（接続文字列生成 + DBオブジェクト生成）
-        /// </summary>
-        /// <param name="parameters">接続パラメータ</param>
-        /// <returns>DBオブジェクト または null</returns>
-        public IDbConnection DBOpen(ConnectionParameters parameters)
-        {
-            IDbConnection dbObj = null;
-
-            try
-            {
-                // 接続文字列生成
-                string connectionString = GenerateConnectionString(parameters);
-
-                // DB接続
-                dbObj = CreateDbObj(parameters);
-                dbObj.ConnectionString = connectionString;
-                dbObj.Open();
-            }
-            catch (Exception ex)
-            {
-                if (parameters.ShowErrorMessage == 0)
-                {
-                    MessageBox.Show($"{ex.Message}",
-                        "エラー", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                }
-            }
-
-            if (dbObj != null)
-            {
-                // オープンしたDBオブジェクト
-                return dbObj;
-            }
-            else
-            {
-                MessageBox.Show($"{Global.GlobalModules.ErrorMessage.NullTypeMessage}",
-                    "エラー", MessageBoxButtons.OK, MessageBoxIcon.Error);
-
-                // 呼び出し元でプログラム中断処理を行う
-                return null;
-            }
         }
 
 
@@ -257,6 +213,50 @@ namespace Global
 
 
         /// <summary>
+        /// DB接続（使用メソッド : GenerateConnectionString + CreateDbObj）
+        /// </summary>
+        /// <param name="parameters">接続パラメータ</param>
+        /// <returns>DBオブジェクト または null</returns>
+        public IDbConnection DBOpen(ConnectionParameters parameters)
+        {
+            IDbConnection dbObj = null;
+
+            try
+            {
+                // 接続文字列生成
+                string connectionString = GenerateConnectionString(parameters);
+
+                // DB接続
+                dbObj = CreateDbObj(parameters);
+                dbObj.ConnectionString = connectionString;
+                dbObj.Open();
+            }
+            catch (Exception ex)
+            {
+                if (parameters.ShowErrorMessage == 0)
+                {
+                    MessageBox.Show($"{ex.Message}",
+                        "エラー", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
+            }
+
+            if (dbObj != null)
+            {
+                // オープンしたDBオブジェクト
+                return dbObj;
+            }
+            else
+            {
+                MessageBox.Show($"{Global.GlobalModules.ErrorMessage.NullTypeMessage}",
+                    "エラー", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
+                // 呼び出し元でプログラム中断処理を行う
+                return null;
+            }
+        }
+
+
+        /// <summary>
         /// クエリ実行
         /// </summary>
         /// <param name="dbObj">DBオブジェクト</param>
@@ -328,62 +328,3 @@ namespace Global
         }
     }
 }
-
-
-/*
- * 使用例（呼び出し元）
- */
-// システム
-using System;
-using System.Data;
-
-// 標準モジュール
-using Global;
-using Private;
-
-namespace XXX
-{
-    public partial class Form1 : Form
-    {
-        // 標準モジュールオブジェクト
-        private GlobalModules globalModulesObj = new Global.GlobalModules();
-        private PrivateModules privateModulesObj = new Private.PrivateModules();
-
-        // 接続パラメータ
-        private GlobalModules.ConnectionParameters sqlServerConnectionParameters;
-
-        // DBオブジェクト
-        private IDbConnection dbObj;
-
-        public Form1()
-        {
-            InitializeComponent();
-        }
-
-        private void Form1_Load(object sender, EventArgs e)
-        {
-            // パラメータ指定
-            sqlServerConnectionParameters = new()
-            {
-                AuthenticationMethod = 1,   // SQLServer認証
-                ConnectionMethod = 0,       // DSNなし
-                Server = "XXX.XXX.XXX.XXX",   // サーバ名
-                Database = "XXX",            // データベース名
-                Uid = "XXX",           // ユーザーID
-                Pwd = "XXX",          // パスワード
-                SSLAuthentication = "true", // SSL検証（true : 検証しない）
-                ShowErrorMessage = 0        // 接続失敗時、エラーメッセージ表示
-            };
-
-            // DBオープンし、そのDBオブジェクトをフィールド変数に格納
-            dbObj = globalModulesObj.DBOpen(sqlServerConnectionParameters);
-            if (dbObj == null) return;
-
-            /* デバック用
-            string query = $"select * from BL_SYS.dbo.SY口座振替依頼書印刷データ;";
-            var dataTable = globalModulesObj.ExecuteQuery(dbObj, sqlServerConnectionParameters, query);
-            if (dataTable == null) return;
-            */
-       }
-}
-
