@@ -335,3 +335,62 @@ namespace Global
         }
     }
 }
+
+
+/*
+ * 使用例
+ */
+// システム
+using System;
+using System.Data;
+
+// 標準モジュール
+using Global;
+using Private;
+
+namespace XXX
+{
+    public partial class Form1 : Form
+    {
+        // 標準モジュールオブジェクト
+        private GlobalModules globalModulesObj = new GlobalModules();
+        private PrivateModules privateModulesObj = new PrivateModules();
+
+        // 接続パラメータ
+        private GlobalModules.ConnectionParameters sqlServerConnectionParameters;
+
+        // DBオブジェクト
+        private IDbConnection dbObj;
+
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+            // パラメータ指定
+            // フィールド変数に格納
+            sqlServerConnectionParameters = new GlobalModules.ConnectionParameters()
+            {
+                AuthenticationMethod = 1,   // SQLServer認証
+                ConnectionMethod = 0,       // DSNなし
+                Server = "XXX.XXX.XXX.XXX",   // サーバ名
+                Database = "XXX",            // データベース名
+                Uid = "XXX",           // ユーザーID
+                Pwd = "XXX",          // パスワード
+                SSLAuthentication = "true", // SSL検証（true : 検証しない）
+                ShowErrorMessage = 0        // 接続失敗時、エラーメッセージ表示
+            };
+
+            // DBオープン
+            // フィールド変数に格納
+            dbObj = globalModulesObj.DBOpen(sqlServerConnectionParameters);
+            if (dbObj == null) return;
+
+            /* デバック用
+            string query = $"select * from XXX;";
+            var dataTable = globalModulesObj.ExecuteQuery(dbObj, sqlServerConnectionParameters, query);
+            if (dataTable == null) return;
+        }
+}
