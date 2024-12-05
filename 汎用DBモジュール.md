@@ -224,7 +224,7 @@ namespace Global
         /// </summary>
         /// <param name="parameters">接続パラメータ</param>
         /// <returns>DBオブジェクト または null</returns>
-        public IDbConnection DBOpen(ConnectionParameters parameters)
+        public IDbConnection OpenDb(ConnectionParameters parameters)
         {
             IDbConnection dbObj = null;
 
@@ -385,7 +385,7 @@ namespace XXX
 
             // DBオープン
             // フィールド変数に格納
-            dbObj = globalModulesObj.DBOpen(sqlServerConnectionParameters);
+            dbObj = globalModulesObj.OpenDb(sqlServerConnectionParameters);
             if (dbObj == null) return;
 
             /* デバック用
