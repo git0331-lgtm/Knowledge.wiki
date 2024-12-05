@@ -121,7 +121,7 @@ namespace Global
             /// 検証実行     : false
             /// </summary>
 
-            public string SSLAuthenction { get; set; }
+            public string SSLAuthentication { get; set; }
 
             /// <summary>
             /// 接続失敗時のメッセージ表示設定
@@ -148,7 +148,7 @@ namespace Global
                 string connectionString = GenerateConnectionString(parameters);
 
                 // DB接続
-                dbObj = CreateConnection(parameters);
+                dbObj = CreateDbObj(parameters);
                 dbObj.ConnectionString = connectionString;
                 dbObj.Open();
             }
@@ -193,7 +193,7 @@ namespace Global
                     0 => $"Server={parameters.Server};Database={parameters.Database};Integrated Security=True;",
 
                     // SQLServer認証
-                    1 => $"Server={parameters.Server};Database={parameters.Database};User ID={parameters.Uid};Password={parameters.Pwd};TrustServerCertificate={parameters.SSLAuthenction};",
+                    1 => $"Server={parameters.Server};Database={parameters.Database};User ID={parameters.Uid};Password={parameters.Pwd};TrustServerCertificate={parameters.SSLAuthentication};",
 
                     // Access認証なし
                     2 => $"Provider=Microsoft.ACE.OLEDB.12.0;Data Source={parameters.Database};",
@@ -222,7 +222,7 @@ namespace Global
         /// </summary>
         /// <param name="parameters">接続パラメータ</param>
         /// <returns>DBオブジェクト</returns>
-        private IDbConnection CreateConnection(ConnectionParameters parameters)
+        private IDbConnection CreateDbObj(ConnectionParameters parameters)
         {
             switch (parameters.AuthenticationMethod)
             {
@@ -343,7 +343,7 @@ using Global;
 using Private;
 using static Global.GlobalModules;
 
-namespace IK口座振替依頼書印刷
+namespace XXX
 {
     public partial class Form1 : Form
     {
@@ -351,8 +351,11 @@ namespace IK口座振替依頼書印刷
         private IDbConnection dbObj;
 
         // 標準モジュールオブジェクト
-        private GlobalModules globalModulesObj = new();
-        private PrivateModules privateModulesObj = new();
+        private GlobalModules globalModulesObj = new Global.GlobalModules();
+        private PrivateModules privateModulesObj = new Private.PrivateModules();
+
+        // 接続パラメータ
+        private GlobalModules.ConnectionParameters sqlServerConnectionParameters;
 
         public Form1()
         {
@@ -362,27 +365,28 @@ namespace IK口座振替依頼書印刷
         private void Form1_Load(object sender, EventArgs e)
         {
             // パラメータ指定
-            ConnectionParameters parameters = new()
+            sqlServerConnectionParameters = new()
             {
-                AuthenticationMethod = 1,    // SQLServer認証
-                ConnectionMethod = 0,        // DSNなし
-                Server = "XXX.XXX.XXX.XXX",  // サーバ名
+                AuthenticationMethod = 1,   // SQLServer認証
+                ConnectionMethod = 0,       // DSNなし
+                Server = "XXX.XXX.XXX.XXX",   // サーバ名
                 Database = "XXX",            // データベース名
-                Uid = "XXXXX",               // ユーザーID
-                Pwd = "XXXXX",               // パスワード
-                SSLAuthenction = "true",     // SSL検証（true : 検証しない）
-                ShowErrorMessage = 0         // 接続失敗時、エラーメッセージ表示
+                Uid = "XXX",           // ユーザーID
+                Pwd = "XXX",          // パスワード
+                SSLAuthentication = "true", // SSL検証（true : 検証しない）
+                ShowErrorMessage = 0        // 接続失敗時、エラーメッセージ表示
             };
 
             // DBオープンし、そのDBオブジェクトをフィールド変数に格納
-            dbObj = globalModulesObj.DBOpen(parameters);
+            dbObj = globalModulesObj.DBOpen(sqlServerConnectionParameters);
             if (dbObj == null) return;
 
             /* デバック用
-            string query = $"select * from XXX";
-            var dataTable = globalModulesObj.ExecuteQuery(dbObj, parameters, query);
+            string query = $"select * from BL_SYS.dbo.SY口座振替依頼書印刷データ;";
+            var dataTable = globalModulesObj.ExecuteQuery(dbObj, sqlServerConnectionParameters, query);
             if (dataTable == null) return;
             */
-        }
+       }
+}
 </pre>
 
