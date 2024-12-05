@@ -346,15 +346,15 @@ namespace XXX
 {
     public partial class Form1 : Form
     {
-        // DBオブジェクト
-        private IDbConnection dbObj;
-
         // 標準モジュールオブジェクト
         private GlobalModules globalModulesObj = new Global.GlobalModules();
         private PrivateModules privateModulesObj = new Private.PrivateModules();
 
         // 接続パラメータ
         private GlobalModules.ConnectionParameters sqlServerConnectionParameters;
+
+        // DBオブジェクト
+        private IDbConnection dbObj;
 
         public Form1()
         {
