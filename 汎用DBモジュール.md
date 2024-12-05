@@ -128,7 +128,7 @@ namespace Global
             /// 0 : 接続失敗時、メッセージ表示あり
             /// 1 : 接続失敗時、メッセージ表示なし
             /// </summary>
-            /// 
+
             public byte ShowErrorMessage { get; set; }
         }
 
