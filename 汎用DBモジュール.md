@@ -27,31 +27,37 @@ namespace Global
             /// <summary>
             /// 認証方法が無効
             /// </summary>
+            
             public const string InvalidAuthenticationMethodMessage = "認証方法が無効です。";
 
             /// <summary>
             /// 接続方法が無効
             /// </summary>
+            
             public const string InvalidConnectionMethodMessage = "接続方法が無効です。";
 
             /// <summary>
             /// サポートされていない接続タイプ
             /// </summary>
+            
             public const string UnsupportedConnectionTypeMessage = "サポートされていない接続タイプです。";
 
             /// <summary>
             /// DB接続が確立されていない
             /// </summary>
+            
             public const string DbConnectionNotEstablishedMessage = "DB接続が確立されていません。";
 
             /// <summary>
             /// クエリ実行中にエラーが発生
             /// </summary>
+            
             public const string QueryExecutionErrorMessage = "クエリ実行中にエラーが発生しました。";
 
             /// <summary>
             /// 値がnull
             /// </summary>
+            
             public const string NullTypeMessage = "値が null です。";
         }
 
@@ -70,6 +76,7 @@ namespace Global
             /// 4 : Client_Access ODBC Driver(32bit)
             /// </summary>
             /// 
+
             public byte AuthenticationMethod { get; set; }
 
             /// <summary>
