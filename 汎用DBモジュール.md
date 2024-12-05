@@ -375,10 +375,10 @@ namespace XXX
             {
                 AuthenticationMethod = 1,   // SQLServer認証
                 ConnectionMethod = 0,       // DSNなし
-                Server = "XXX.XXX.XXX.XXX",   // サーバ名
-                Database = "XXX",            // データベース名
-                Uid = "XXX",           // ユーザーID
-                Pwd = "XXX",          // パスワード
+                Server = "XXX.XXX.XXX.XXX", // サーバ名
+                Database = "XXX",           // データベース名
+                Uid = "XXX",                // ユーザーID
+                Pwd = "XXX",                // パスワード
                 SSLAuthentication = "true", // SSL検証（true : 検証しない）
                 ShowErrorMessage = 0        // 接続失敗時、エラーメッセージ表示
             };
