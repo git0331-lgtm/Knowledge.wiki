@@ -1,6 +1,5 @@
 ```csharp
 ### 汎用DBモジュール（SQLServer・IBM・Access・ODBC 対応）
-<pre>
 /*
  * モジュール名 : 共通モジュール
  * 作成日       : 2024/12 -
@@ -388,5 +387,4 @@ namespace XXX
             */
        }
 }
-</pre>
 
