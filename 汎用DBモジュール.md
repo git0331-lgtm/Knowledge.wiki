@@ -340,7 +340,6 @@ using System.Data;
 // 標準モジュール
 using Global;
 using Private;
-using static Global.GlobalModules;
 
 namespace XXX
 {
