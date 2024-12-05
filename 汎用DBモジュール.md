@@ -393,4 +393,5 @@ namespace XXX
             var dataTable = globalModulesObj.ExecuteQuery(dbObj, sqlServerConnectionParameters, query);
             if (dataTable == null) return;
         }
+    }
 }
