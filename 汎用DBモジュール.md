@@ -466,7 +466,7 @@ namespace Global
 
 
         /// <summary>
-        /// INSERT・UPDATE・DELETE文（パラメータなし）
+        /// INSERT・UPDATE・DELETE文（パラメータあり）
         /// </summary>
         /// <param name="dbObj">DBオブジェクト</param>
         /// <param name="parameters">接続パラメータ</param>
