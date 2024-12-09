@@ -264,13 +264,13 @@ namespace Global
 
 
         /// <summary>
-        /// クエリ実行
+        /// SELECT文（パラメータなし）
         /// </summary>
         /// <param name="dbObj">DBオブジェクト</param>
         /// <param name="parameters">接続パラメータ</param>
         /// <param name="query">クエリ</param>
         /// <returns>データテーブル</returns>
-        public DataTable ExecuteQuery(IDbConnection dbObj, ConnectionParameters parameters, string query)
+        public DataTable ExecuteQuery(IDbConnection dbObj, ConnectionParameters parameters, string sqlQuery)
         {
             // DB接続確立を確認
             if (dbObj == null || dbObj.State != ConnectionState.Open)
@@ -278,7 +278,7 @@ namespace Global
                 MessageBox.Show(Global.GlobalModules.ErrorMessage.DbConnectionNotEstablishedMessage,
                     "エラー",MessageBoxButtons.OK,MessageBoxIcon.Error);
 
-                Environment.Exit(1);
+                return null;
             }
 
             DataTable dataTable = new DataTable();
@@ -287,7 +287,7 @@ namespace Global
             {
                 using (IDbCommand command = dbObj.CreateCommand())
                 {
-                    command.CommandText = query;
+                    command.CommandText = sqlQuery;
 
                     using (IDataReader reader = command.ExecuteReader())
                     {
@@ -320,7 +320,7 @@ namespace Global
                 string errorMessage = $"{Global.GlobalModules.ErrorMessage.QueryExecutionErrorMessage}\n\n" +
                                       $"対象サーバー :\n{parameters.Server}\n\n" +
                                       $"対象データベース :\n{parameters.Database}\n\n" +
-                                      $"実行クエリ :\n{query}\n\n" +
+                                      $"実行クエリ :\n{sqlQuery}\n\n" +
                                       $"エラー内容 :\n{ex.Message}";
 
                 // エラーメッセージ表示
@@ -332,6 +332,213 @@ namespace Global
 
             // 取得結果
             return dataTable;
+        }
+
+
+        /// <summary>
+        /// SELECT文（パラメータあり）
+        /// </summary>
+        /// <param name="dbObj">DBオブジェクト</param>
+        /// <param name="parameters">接続パラメータ</param>
+        /// <param name="query">クエリ</param>
+        /// <param name="parametersDict">クエリパラメータ</param>
+        /// <returns>データテーブル</returns>
+        public DataTable ExecuteQuery(IDbConnection dbObj, ConnectionParameters parameters, string sqlQuery, Dictionary<string, object> parametersDict)
+        {
+            // DB接続確立を確認
+            if (dbObj == null || dbObj.State != ConnectionState.Open)
+            {
+                MessageBox.Show(Global.GlobalModules.ErrorMessage.DbConnectionNotEstablishedMessage,
+                    "エラー", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
+                return null;
+            }
+
+            DataTable dataTable = new DataTable();
+
+            try
+            {
+                using (IDbCommand command = dbObj.CreateCommand())
+                {
+                    command.CommandText = sqlQuery;
+
+                    // パラメータをバインド
+                    foreach (var param in parametersDict)
+                    {
+                        var dbParam = command.CreateParameter();
+                        dbParam.ParameterName = param.Key;
+                        dbParam.Value = param.Value;
+                        command.Parameters.Add(dbParam);
+                    }
+
+                    using (IDataReader reader = command.ExecuteReader())
+                    {
+                        dataTable.Load(reader);
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                // エラーメッセージ作成
+                string errorMessage = $"{Global.GlobalModules.ErrorMessage.QueryExecutionErrorMessage}\n\n" +
+                                      $"対象サーバー :\n{parameters.Server}\n\n" +
+                                      $"対象データベース :\n{parameters.Database}\n\n" +
+                                      $"実行クエリ :\n{sqlQuery}\n\n" +
+                                      $"エラー内容 :\n{ex.Message}";
+
+                // エラーメッセージ表示
+                MessageBox.Show(errorMessage, "エラー", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
+                // 呼び出し元でプログラム中断処理を行う
+                return null;
+            }
+
+            return dataTable;
+        }
+
+
+        /// <summary>
+        /// INSERT・UPDATE・DELETE文（パラメータなし）
+        /// </summary>
+        /// <param name="dbObj">DBオブジェクト</param>
+        /// <param name="parameters">接続パラメータ</param>
+        /// <param name="query">クエリ</param>
+        /// <returns>実行結果(行数)</returns>
+        public int ExecuteNonQuery(IDbConnection dbObj, ConnectionParameters parameters, string sqlQuery)
+        {
+            int errorCode = -1;
+
+            // DB接続確立を確認
+            if (dbObj == null || dbObj.State != ConnectionState.Open)
+            {
+                MessageBox.Show(Global.GlobalModules.ErrorMessage.DbConnectionNotEstablishedMessage,
+                    "エラー", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
+                return errorCode;
+            }
+
+            try
+            {
+                using (IDbCommand command = dbObj.CreateCommand())
+                {
+                    command.CommandText = sqlQuery;
+
+                    // 実行結果(影響を受けた行数)取得
+                    int affectedRows = command.ExecuteNonQuery();
+                    return affectedRows;
+                }
+            }
+            catch (Exception ex)
+            {
+                //
+                // エラーメッセージ作成(↓出力時の表示)
+                //
+
+                /*
+                 * クエリ実行中にエラーが発生しました。
+                 * 
+                 * 対象サーバ :
+                 * サーバ
+                 * 
+                 * 対象データベース :
+                 * データベース
+                 * 
+                 * 実行クエリ :
+                 * クエリ
+                 * 
+                 * エラー内容 :
+                 * 内容
+                 */
+
+                string errorMessage = $"{Global.GlobalModules.ErrorMessage.QueryExecutionErrorMessage}\n\n" +
+                                      $"対象サーバー :\n{parameters.Server}\n\n" +
+                                      $"対象データベース :\n{parameters.Database}\n\n" +
+                                      $"実行クエリ :\n{sqlQuery}\n\n" +
+                                      $"エラー内容 :\n{ex.Message}";
+
+                // エラーメッセージ表示
+                MessageBox.Show(errorMessage, "エラー", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
+                // 呼び出し元でプログラム中断処理を行う
+                return errorCode;
+            }
+        }
+
+
+        /// <summary>
+        /// INSERT・UPDATE・DELETE文（パラメータなし）
+        /// </summary>
+        /// <param name="dbObj">DBオブジェクト</param>
+        /// <param name="parameters">接続パラメータ</param>
+        /// <param name="query">クエリ</param>
+        /// <returns>実行結果(行数)</returns>
+        public int ExecuteNonQuery(IDbConnection dbObj, ConnectionParameters parameters, string sqlQuery, Dictionary<string, object> parametersDict)
+        {
+            int errorCode = -1;
+
+            // DB接続確立を確認
+            if (dbObj == null || dbObj.State != ConnectionState.Open)
+            {
+                MessageBox.Show(Global.GlobalModules.ErrorMessage.DbConnectionNotEstablishedMessage,
+                    "エラー", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
+                return errorCode;
+            }
+
+            try
+            {
+                using (IDbCommand command = dbObj.CreateCommand())
+                {
+                    command.CommandText = sqlQuery;
+
+                    // パラメータをバインド
+                    foreach (var param in parametersDict)
+                    {
+                        var dbParam = command.CreateParameter();
+                        dbParam.ParameterName = param.Key;
+                        dbParam.Value = param.Value;
+                        command.Parameters.Add(dbParam);
+                    }
+
+                    // 実行結果(影響を受けた行数)取得
+                    int affectedRows = command.ExecuteNonQuery();
+                    return affectedRows;
+                }
+            }
+            catch (Exception ex)
+            {
+                //
+                // エラーメッセージ作成(↓出力時の表示)
+                //
+
+                /*
+                 * クエリ実行中にエラーが発生しました。
+                 * 
+                 * 対象サーバ :
+                 * サーバ
+                 * 
+                 * 対象データベース :
+                 * データベース
+                 * 
+                 * 実行クエリ :
+                 * クエリ
+                 * 
+                 * エラー内容 :
+                 * 内容
+                 */
+
+                string errorMessage = $"{Global.GlobalModules.ErrorMessage.QueryExecutionErrorMessage}\n\n" +
+                                      $"対象サーバー :\n{parameters.Server}\n\n" +
+                                      $"対象データベース :\n{parameters.Database}\n\n" +
+                                      $"実行クエリ :\n{sqlQuery}\n\n" +
+                                      $"エラー内容 :\n{ex.Message}";
+
+                // エラーメッセージ表示
+                MessageBox.Show(errorMessage, "エラー", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
+                // 呼び出し元でプログラム中断処理を行う
+                return errorCode;
+            }
         }
     }
 }
@@ -392,6 +599,7 @@ namespace XXX
             string query = $"select * from XXX;";
             var dataTable = globalModulesObj.ExecuteQuery(dbObj, sqlServerConnectionParameters, query);
             if (dataTable == null) return;
+            */
         }
     }
 }
