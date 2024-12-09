@@ -471,6 +471,7 @@ namespace Global
         /// <param name="dbObj">DBオブジェクト</param>
         /// <param name="parameters">接続パラメータ</param>
         /// <param name="query">クエリ</param>
+        /// <param name="parametersDict">クエリパラメータ</param>
         /// <returns>実行結果(行数)</returns>
         public int ExecuteNonQuery(IDbConnection dbObj, ConnectionParameters parameters, string sqlQuery, Dictionary<string, object> parametersDict)
         {
