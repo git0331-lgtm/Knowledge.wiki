@@ -31,7 +31,7 @@
 /// [/summary]
 /// [param name="number"]2倍にする数値[/param]
 /// [returns>2倍になった数値[/returns]
-/// [remarks>詳細情報[/remarks]
+/// [remarks]詳細情報[/remarks]
 public int Double(int number)
 {
     return number * 2;
