@@ -26,9 +26,21 @@ $ sudo vi /etc/default/grub
 $ sudo update-grub
 
 
-
 ipv6を無効化（下記記事を参考）
-[knowledge - ipv6を無効化する](https://grapps.medicalnetwork.co.jp/knowledge/document/view/1197/)
+・/etc/default/grub を編集
+
+＄ vi /etc/default/grub
+以下の変数の値に、次の文言を追加する。
+GRUB_CMDLINE_LINUX_DEFAULT="ipv6.disable=1"
+GRUB_CMDLINE_LINUX="ipv6.disable=1"
+
+保存してgrub を更新する
+$ sudo update-grub
+
+その後OSを再起動。
+
+※　GRUB_CMDLINE_LINUX_DEFAULTに、既に他の値が入っている場合、スペース区切りでつなげてよい。
+ex.　GRUB_CMDLINE_LINUX_DEFAULT="quiet splash ipv6.disable=1"
 
  
 vncを利用できるようにvino serverの暗号化をオフ
