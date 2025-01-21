@@ -18,6 +18,7 @@
 ＜push-exchangerインストール＞
 [push-exchanger-installer-0.0.27.exe](https://ftp.orca.med.or.jp/pub/data/receipt/download/windows/ginbee/push-exchanger-installer-0.0.27.exe) をダウンロードし、インストール。
 最新版は https://www.orca.med.or.jp/weborca/ を確認。
+
 ＜config.yml編集＞
 config.yml には【電子証明書のパス】や【APIキー】等を記載する。
 ORCA公式資料 : [WebORCA push-exchanger設定サンプル](https://ftp.orca.med.or.jp/pub/data/weborca/weborca-pushexchangersettingsample-20220309.pdf)
