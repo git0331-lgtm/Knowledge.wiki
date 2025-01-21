@@ -1,5 +1,4 @@
 ```charps
-
 VPN接続は正常なのにreqフォルダ内のxmlが処理されない状態になることがある。
 C:\program data\OQS\OqsComApp\work　内に　running　という空ファイルがあるとComAppが起動しない。
 
