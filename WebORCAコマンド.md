@@ -1,3 +1,4 @@
+```csharp
 【WebORCAサービス】
 停止
 sudo systemctl stop jma-receipt-weborca
@@ -59,13 +60,16 @@ sudo systemctl restart postgresql.service
 sudo vi /etc/postgresql/バージョン番号/main/postgresql.conf
 sudo systemctl restart postgresql.service
 (編集箇所を元に戻し、postgresqlを再起動)
+
 【データベースのセットアップ】
 sudo /opt/jma/weborca/app/bin/jma-setup
+
 【プログラム更新】
 更新
 sudo weborca-install
 バージョン確認
 sudo weborca-install -l
+
 【claimサービス】
 停止
 sudo systemctl stop claim.service
@@ -75,6 +79,7 @@ sudo systemctl start claim.service
 sudo systemctl restart claim.service
 起動状況確認
 sudo systemctl status claim.service
+
 【jma-receipt-pusher】
 pusher機能はWebORCAサービスに内包(※1)
 push-exchngerの接続先 : ws://サーバIP:8000/ws
