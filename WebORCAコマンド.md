@@ -9,6 +9,7 @@ sudo systemctl restart jma-receipt-weborca
 起動状況確認
 sudo systemctl status jma-receipt-weborca
 
+
 【claimサービス】
 停止
 sudo systemctl stop claim.service
@@ -19,6 +20,7 @@ sudo systemctl restart claim.service
 起動状況確認
 sudo systemctl status claim.service
 
+
 【jma-receipt-pusher】
 pusher機能はWebORCAサービスに内包(※1)
 push-exchngerの接続先 : ws://サーバIP:8000/ws
@@ -26,8 +28,10 @@ push-exchngerの接続先 : ws://サーバIP:8000/ws
 注意１
 WebORCAサービスが起動していれば起動しており、停止していれば停止している
 
+
 【バックアップ - dump形式】
 sudo -u orca pg_dump -Fc orca > (バックアップファイル名).dump
+
 
 【バックアップ - back形式】
 pg_dump -O orca > XXX.back
@@ -48,6 +52,7 @@ WebORCAサービスが停止していることを確認
 不正文字があった場合はスクリプトは中断され、修正を促されるのでスクリプトを完遂出来ない
 
 リストアの時間が無駄になる為、事前に UTF-8 にするのが良い
+
 
 【リストア】
 sudo cp -p XXX.dump /tmp/
@@ -78,8 +83,10 @@ sudo vi /etc/postgresql/バージョン番号/main/postgresql.conf
 sudo systemctl restart postgresql.service
 (編集箇所を元に戻し、postgresqlを再起動)
 
+
 【データベースのセットアップ】
 sudo /opt/jma/weborca/app/bin/jma-setup
+
 
 【プログラム更新】
 更新
