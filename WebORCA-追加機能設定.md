@@ -5,6 +5,9 @@
 非連動型POSレジ等の為に領収書に金額をバーコードとして印字したいときに使用
 WebORCAでも設定変更で対応が可能
 
+<設定方法>
+https://www.orca.med.or.jp/receipt/update/package_5/middleware-20210218.html
+
 <バーコード仕様>
 FF CCCC PPPPPP C/D ＝JAN13 桁（金額情報が入ったNON-PLU バーコード）
 F＝フラグ C＝商品コード P＝プライス C/D＝チェックデジット
