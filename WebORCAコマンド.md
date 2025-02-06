@@ -9,6 +9,7 @@ sudo systemctl restart jma-receipt-weborca
 起動状況確認
 sudo systemctl status jma-receipt-weborca
 
+
 【バックアップ - dump形式】
 sudo -u orca pg_dump -Fc orca > (バックアップファイル名).dump
 
@@ -69,20 +70,3 @@ sudo /opt/jma/weborca/app/bin/jma-setup
 sudo weborca-install
 バージョン確認
 sudo weborca-install -l
-
-【claimサービス】
-停止
-sudo systemctl stop claim.service
-起動
-sudo systemctl start claim.service
-再起動
-sudo systemctl restart claim.service
-起動状況確認
-sudo systemctl status claim.service
-
-【jma-receipt-pusher】
-pusher機能はWebORCAサービスに内包(※1)
-push-exchngerの接続先 : ws://サーバIP:8000/ws
-
-注意１
-WebORCAサービスが起動していれば起動しており、停止していれば停止している
