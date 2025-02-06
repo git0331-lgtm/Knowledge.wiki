@@ -8,8 +8,13 @@ sudo systemctl start jma-receipt-weborca
 sudo systemctl restart jma-receipt-weborca
 起動状況確認
 sudo systemctl status jma-receipt-weborca
-【バックアップ】
+
+【バックアップ - dump形式】
 sudo -u orca pg_dump -Fc orca > (バックアップファイル名).dump
+
+【バックアップ - back形式】
+pg_dump -O orca > XXX.back
+tar -zcf XXX.tgz XXX.back
 
 注意１
 WebORCAサービスが停止していることを確認
@@ -21,30 +26,25 @@ WebORCAサービスが停止していることを確認
 (※1)
 "EUC-JP"の文字コードでバックアップファイルを作成しても構わない
 ただし、リストア前 または リストアスクリプトで変換を行う必要がある
-リストアスクリプトではリストア処理後に変換処理の一環として不正文字チェックが実施される
+
+スクリプトでは、リストア処理後に変換処理の一環として不正文字チェックが実施される
 不正文字があった場合はスクリプトは中断され、修正を促されるのでスクリプトを完遂出来ない
-【バックアップファイル配置(コピー)】
-sudo cp -p (バックアップファイル名).dump /tmp/
+
+リストアの時間が無駄になる為、事前に UTF-8 にするのが良い
+
+【リストア】
+sudo cp -p XXX.dump /tmp/
+/opt/jma/weborca/app/bin/onpre_db_import.sh /tmp/(バックアップファイル名).dump
 
 注意１
 必ず/tmp/配下にバックアップファイルを配置(コピー)
 /home/orca/配下ではリストア不可
-【リストア】
-/opt/jma/weborca/app/bin/onpre_db_import.sh /tmp/(バックアップファイル名).dump
-
-注意１
-WebORCAサービスが停止していることを確認
 
 注意２
-リストア対象のバックアップファイルは絶対パスで指定
+WebORCAサービスが停止していることを確認
 
 注意３
-"UTF-8"のバックアップファイルリストアを推奨(※1)
-
-(※1)
-"EUC-JP"のデータをリストアすることも可能
-リストアスクリプトでリストア処理後に変換処理の一環として不正文字チェックが実施される
-不正文字があった場合はスクリプトは中断され、修正を促されるのでスクリプトを完遂出来ない
+リストア対象のバックアップファイルは絶対パスで指定
 
 注意４
 "ERROR: データベース orca に接続しているアプリケーションを終了してから実行してください。"が表示された場合
@@ -84,5 +84,5 @@ sudo systemctl status claim.service
 pusher機能はWebORCAサービスに内包(※1)
 push-exchngerの接続先 : ws://サーバIP:8000/ws
 
-(※1)
+注意１
 WebORCAサービスが起動していれば起動しており、停止していれば停止している
