@@ -36,6 +36,7 @@
      * [Ubuntu22.04](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu22.04)
    * [コマンド]
    * [スクリプト]
+     * [メール通知](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%A1%E3%83%BC%E3%83%AB%E9%80%9A%E7%9F%A5)
    * [その他]
 
 * [[Windows]]
