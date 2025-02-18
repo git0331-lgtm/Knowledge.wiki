@@ -21,8 +21,8 @@
   * [その他]
     * [MPKIクライアントエラー](https://github.com/git0331-lgtm/Knowledge/wiki/MPKI%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E3%82%A8%E3%83%A9%E3%83%BC)
 
-* [[Linux]]
-  * [Ubuntuインストール]
+* [[Ubuntu]]
+  * [インストール]
   * [コマンド]
   * [シェルスクリプト]
   * [その他]
