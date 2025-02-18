@@ -7,6 +7,7 @@
     * [障害対応]
       * [マスタ更新エラー](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%83%9E%E3%82%B9%E3%82%BF%E6%9B%B4%E6%96%B0%E3%82%A8%E3%83%A9%E3%83%BC)
   * [医事]
+      * [労災 転医先医療機関の初月レセプト](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E5%8A%B4%E7%81%BD-%E8%BB%A2%E5%8C%BB%E5%85%88%E5%8C%BB%E7%99%82%E6%A9%9F%E9%96%A2%E3%81%AE%E5%88%9D%E6%9C%88%E3%83%AC%E3%82%BB%E3%83%97%E3%83%88)
   * [手続き]
     * [WebORCAクラウド 病院見積り](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-WebORCA%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89-%E7%97%85%E9%99%A2%E8%A6%8B%E7%A9%8D%E3%82%8A)
   * [その他]
