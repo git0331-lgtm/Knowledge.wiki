@@ -13,7 +13,7 @@
     * [障害]
       * [カードリーダ]
       * [ネットワーク]
-        * [カードリーダ接続待ち](https://github.com/git0331-lgtm/Knowledge/wiki/IP%E2%80%90VPN%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB)
+        * [IPv6通信障害 : カードリーダ接続待ち](https://github.com/git0331-lgtm/Knowledge/wiki/IP%E2%80%90VPN%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB)
   * [電子処方箋]
   * [医療扶助]
   * [PMH]
