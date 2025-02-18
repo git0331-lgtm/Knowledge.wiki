@@ -9,9 +9,9 @@ LAN側　192.168.100.1 DHCPあり
 IPv6での通信に原因があると想定
 
 実施したこと
-１．ルータの再起動　→　改善するケースとしないケースがある
-２．PPPoEとIPoE設定の共存が良くないのかもしれないのでPPPoEを消してIPoEのみにした → 改善せず
-３．資格確認端末にて ipconfig /renew を実行 → 改善（意味不明）
+1．ルータの再起動　→　改善するケースとしないケースがある
+2．PPPoEとIPoE設定の共存が良くないのかもしれないのでPPPoEを消してIPoEのみにした → 改善せず
+3．資格確認端末にて ipconfig /renew を実行 → 改善（意味不明）
 
 ※ RTX830がTCPフォールバックに未対応、かつオン資格のDNSがedns0に対応しているという資料あり → ルータに以下を設定してみる
 dns server select 1 2001:a7ff:5f01::a edns=on 2001:a7ff:5f01:1::a edns=on any flets-west.jp
