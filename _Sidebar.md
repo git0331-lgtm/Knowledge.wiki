@@ -43,3 +43,9 @@
     * [IP重複](https://github.com/git0331-lgtm/Knowledge/wiki/IP%E9%87%8D%E8%A4%87)
   * [未定2]
   * [未定3]
+
+* [[プログラム]]
+  * [C#]
+    * [まとめ](https://github.com/git0331-lgtm/Knowledge/wiki/C%23)
+  * [SQL]
+    * [まとめ](https://github.com/git0331-lgtm/Knowledge/wiki/SQL)
