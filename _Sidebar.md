@@ -8,7 +8,7 @@
   * [医事]
   * [手続き]
   * [その他]
-    * [Push‐Exchanger Claim-Pluguin](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-push%E2%80%90exchanger-Claim%E2%80%90Pluguin)
+    * [Push‐Exchanger Claim-Pluguin](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-Push%E2%80%90Exchanger-Claim%E2%80%90Pluguin)
     * [領収書バーコード](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%A0%98%E5%8F%8E%E6%9B%B8%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89)
 
 * [[医療DX]]
