@@ -10,6 +10,7 @@
 * [[医療DX]]
   * [オンライン資格確認]
     * [障害]
+      * [カードリーダ]
       * [ネットワーク]
         * [カードリーダ接続待ち](https://github.com/git0331-lgtm/Knowledge/wiki/IP%E2%80%90VPN%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB)
   * [電子処方箋]
@@ -17,6 +18,7 @@
   * [PMH]
   * [手続き]
   * [その他]
+    * [MPKIクライアントエラー](https://github.com/git0331-lgtm/Knowledge/wiki/MPKI%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E3%82%A8%E3%83%A9%E3%83%BC)
 
 * [[Linux]]
   * [Ubuntuインストール]
