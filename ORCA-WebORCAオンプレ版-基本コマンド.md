@@ -83,6 +83,14 @@ sudo systemctl restart postgresql.service
 (編集箇所を元に戻し、postgresqlを再起動)
 
 
+【文字コード変換のみ】
+/opt/jma/weborca/app/bin/onpre_db_convert.sh
+
+注意１
+monbatch_clogはテーブル内を全削除　
+sudo -u orca psql orca -c "delete from monbatch_clog ;"
+
+
 【データベースのセットアップ】
 sudo /opt/jma/weborca/app/bin/jma-setup
 
