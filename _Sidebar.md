@@ -10,10 +10,13 @@
 
 * [[医療DX]]
   * [オンライン資格確認]
-    * [障害]
+    * [障害対応]
       * [カードリーダ]
       * [ネットワーク]
         * [IPv6通信障害 : カードリーダ接続待ち](https://github.com/git0331-lgtm/Knowledge/wiki/IP%E2%80%90VPN%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB)
+  * [オンライン請求]
+    * [障害対応]
+      * [まとめ](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%AB%8B%E6%B1%82-%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E9%9B%86)
   * [電子処方箋]
   * [医療扶助]
   * [PMH]
@@ -40,7 +43,7 @@
 
 
 * [[ネットワーク]]
-  * [障害]
+  * [障害対応]
     * [IP重複](https://github.com/git0331-lgtm/Knowledge/wiki/IP%E9%87%8D%E8%A4%87)
   * [未定2]
   * [未定3]
