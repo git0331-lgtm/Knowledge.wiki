@@ -65,5 +65,5 @@ OS再起動
 vncを利用できるようにvino serverの暗号化をオフ
 $ gsettings set org.gnome.Vino require-encryption false
 
-あとは、jma-receiptの手順書通りにインストール進める
+あとは、手順書通りにWebORCAインストール進める
 プリンタ設定や画面のロック等、適宜必要に応じて
