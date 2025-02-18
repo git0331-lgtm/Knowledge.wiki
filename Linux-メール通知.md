@@ -4,6 +4,7 @@
 1. msmtpパッケージを使用
 2. メール送信時の認証(SMTPサーバ)にGoogleのAPIを使用
 
+
 <前提条件>
 1. Windows機能でSMB1.0/CIFSファイル共有のサポートを追加済み
 2. Windows端末のパスワード保護共有OFF(※1)
@@ -18,6 +19,7 @@ NAS上のアクセス制限が有効なフォルダ等、フォルダアクセ�
 (※2)
 cd /cifs を実行してエラーにならなければ存在しています
 sudo mkdir /cifs を実行して作成できます
+
 
 ＜追加機能＞
 1. バックアップ異常終了をメール通知
@@ -52,6 +54,7 @@ sudo mkdir /cifs を実行して作成できます
 (※1) 指定フォルダマウント時のmountコマンドの戻り値が0以外の時 
 (※2) 指定フォルダマウント時のmountコマンドの戻り値が0の時
 
+
 ＜サーバ設定＞
 1. パッケージインストール
 sudo apt update && sudo apt -y upgrade && sudo apt -y autoremove
@@ -81,6 +84,7 @@ account default : gmail
 3. 権限変更
 sudo chown orca.orca /etc/msmtprc
 sudo chmod 600 /etc/msmtprc
+
 
 <スクリプト設定箇所>
 1. pg_dumpメール監視(3-16行)
@@ -166,6 +170,7 @@ elif [ "$MEDIA" = "2" ] ; then
  COMENT_01="共有フォルダ"
 fi
 
+
 ＜メール送信テスト方法(例)＞
 1. 想定されるパターンの洗い出し
 
@@ -201,9 +206,11 @@ declare -A WINDOWS=(
  #Ubuntuローカルフォルダは指定不可
  ["DEVICES"]="-t cifs //192.168.5.40/AAABBBCCC"
 
+
 ＜動作確認＞
 Ubuntu20.04 確認済み
 Ubuntu22.04 確認済み
+
 
 <更新履歴>
 廣海 2024/02/28 バックアック媒体にローカル選択時、cifsディレクトリの所有者が自動でorcaになるようコード追加(91-93行目)
