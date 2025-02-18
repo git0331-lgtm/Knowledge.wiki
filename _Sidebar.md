@@ -25,6 +25,7 @@
   * [その他]
 
 * [[ネットワーク]]
-  * [未定1]
+  * [障害]
+    * [IP重複](https://github.com/git0331-lgtm/Knowledge/wiki/IP%E9%87%8D%E8%A4%87)
   * [未定2]
   * [未定3]
