@@ -1,13 +1,11 @@
 ```charps
 ＜概　要＞
-  CLAIMプラグインの大まかな動作は以下の通り。
-  1. 日レセ PUSH サーバから受付や診療行為登録などのタイミングで発行される CLAIM の PUSH 通知を受信
-  2. CLAIM PUSH 通知の内容を元に CLAIM 情報取得 API にアクセスして日レセ CLAIM 情報を取得
-  3. CLAIM 情報を CLAIM XML テンプレートに埋め込み CLAIM XML を作成
-  4. CLAIM XML を CLAIM 受信サーバ(電子カルテなどの連携機器)に送信
+CLAIMプラグインの大まかな動作は以下の通り
 
-  ※[日レセPUSH通知駆動フレームワークpush-exchanger仕様書]
-  https://ftp.orca.med.or.jp/pub/data/receipt/tec/push-api/7-1.cloudorca-push-exchanger-vendor_20171107.pdf
+1. 日レセ PUSH サーバから受付や診療行為登録などのタイミングで発行される CLAIM の PUSH 通知を受信
+2. CLAIM PUSH 通知の内容を元に CLAIM 情報取得 API にアクセスして日レセ CLAIM 情報を取得
+3. CLAIM 情報を CLAIM XML テンプレートに埋め込み CLAIM XML を作成
+4. CLAIM XML を CLAIM 受信サーバ(電子カルテなどの連携機器)に送信
 
   必要なプログラム）
   　・push-exchanger(Ver 0.0.27)
@@ -17,8 +15,6 @@
   　・push-exchanger/plugin/claim.yml
 
 ＜push-exchangerインストール＞
-[push-exchanger-installer-0.0.27.exe]
-https://ftp.orca.med.or.jp/pub/data/receipt/download/windows/ginbee/push-exchanger-installer-0.0.27.exe
 最新版は https://www.orca.med.or.jp/weborca/ を確認
 
 ＜config.yml編集＞
@@ -33,10 +29,10 @@ pusherよりイベント通知を受信できるようになり、CLAIM 情報�
       パスは " / " で区切る
 
 ＜claim.yml編集＞
-   claim.yml には【claimデータ送信先情報】を記載
+claim.yml には【claimデータ送信先情報】を記載
 
-   編集後、システム管理マスタ(9000 CLAIM接続情報)でCLAIM接続を「1 する」と 設定されている状態で患者登録等を行うと、
-   XMLファイルが作成され、指定した端末にclaimデータが送信される
+編集後、システム管理マスタ(9000 CLAIM接続情報)でCLAIM接続を「1 する」と 設定されている状態で患者登録等を行うと、
+XMLファイルが作成され、指定した端末にclaimデータが送信される
 
    各項目の設定事項 :
    --- 
@@ -69,14 +65,14 @@ pusherよりイベント通知を受信できるようになり、CLAIM 情報�
       :event: [accept,account]
 
 ＜claimデータ送信検証＞
-　　XMLファイルが作成されたとしても、指定端末にclaimデータが送信されているとは限らない
-　　相手業者と動作確認をする前などにデータ送信の有無を確認する場合はポートを監視するなどの手段を用いる
+XMLファイルが作成されたとしても、指定端末にclaimデータが送信されているとは限らない
+相手業者と動作確認をする前などにデータ送信の有無を確認する場合はポートを監視するなどの手段を用いる
 
- 　ex.検証端末OSがlinuxの場合(Ubuntu,Redhat等)
-　　$ sudo tcpdump -nn -i eth0(NIC名) host IPアドレス(push-exchangerインストール端末) and tcp port 9999
+ex.検証端末OSがlinuxの場合(Ubuntu,Redhat等)
+$ sudo tcpdump -nn -i eth0(NIC名) host IPアドレス(push-exchangerインストール端末) and tcp port 9999
     
-    または
+  または
 　　
-    $ sudo nc -lp 9999
+$ sudo nc -lp 9999
 
-　　※ファイアウォールが設定されている場合は特定のポートを開放するか、ファイアウォールをOFFにする
+※ファイアウォールが設定されている場合は特定のポートを開放するか、ファイアウォールをOFFにする
