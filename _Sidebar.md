@@ -33,7 +33,7 @@
 * [[Linux]]
   * [Ubuntu]
    * [インストール]
-     * [22.04](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu22.04)
+     * [Ubuntu22.04](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu22.04)
    * [コマンド]
    * [スクリプト]
    * [その他]
