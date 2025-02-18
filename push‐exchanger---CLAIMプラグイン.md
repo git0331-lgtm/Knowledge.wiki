@@ -16,8 +16,6 @@
   　・push-excahnger/config.yml
   　・push-exchanger/plugin/claim.yml
 
-　　　　　　　↓ インストール・設定手順
-
 ＜push-exchangerインストール＞
 [push-exchanger-installer-0.0.27.exe]
 https://ftp.orca.med.or.jp/pub/data/receipt/download/windows/ginbee/push-exchanger-installer-0.0.27.exe
@@ -69,8 +67,6 @@ pusherよりイベント通知を受信できるようになり、CLAIM 情報�
       :port: 9999
       :encoding: UTF-8
       :event: [accept,account]
-
-　　　　　　　↓ 検証手順
 
 ＜claimデータ送信検証＞
 　　XMLファイルが作成されたとしても、指定端末にclaimデータが送信されているとは限らない
