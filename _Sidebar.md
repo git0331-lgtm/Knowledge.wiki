@@ -1,7 +1,10 @@
 * [[ORCA]]
   * [システム]
     * [WebORCA 基本コマンド](https://github.com/git0331-lgtm/Knowledge/wiki/WebORCA-%E5%9F%BA%E6%9C%AC%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)
-    * [データベース](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9)
+    * [データベース]
+      * [点数マスタ・入力コード・セット移行](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9)
+    * [障害対応]
+      * [マスタ更新エラー](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%83%9E%E3%82%B9%E3%82%BF%E6%9B%B4%E6%96%B0%E3%82%A8%E3%83%A9%E3%83%BC)
   * [医事]
   * [手続き]
   * [その他]
