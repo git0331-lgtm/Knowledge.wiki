@@ -57,4 +57,4 @@
   * [C#]
     * [まとめ](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-C%23)
   * [SQL]
-    * [まとめ](https://github.com/git0331-lgtm/Knowledge/wiki/SQL)
+    * [まとめ](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-SQL)
