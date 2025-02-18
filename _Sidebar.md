@@ -6,7 +6,7 @@
   * [医事]
   * [手続き]
   * [その他]
-    * [WebORCAクラウド push‐exchanger CLAIMプラグイン](https://github.com/git0331-lgtm/Knowledge/wiki/WebORCA%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89-push%E2%80%90exchanger---CLAIM%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3)
+    * [push‐exchanger CLAIMプラグイン](https://github.com/git0331-lgtm/Knowledge/wiki/WebORCA%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89-push%E2%80%90exchanger---CLAIM%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3)
 
 * [[医療DX]]
   * [オンライン資格確認]
