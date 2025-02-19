@@ -1,3 +1,4 @@
+```csharp
 【スクリーンショット】
 @echo off
 start /WAIT "Snipping Tool" "C:\Windows\System32\SnippingTool.exe" /clip
