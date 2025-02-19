@@ -29,34 +29,20 @@ push-exchngerの接続先 : ws://サーバIP:8000/ws
 【バックアップ - dump形式】
 sudo -u orca pg_dump -Fc orca > XXX.dump
 
+
 【リストア】
 sudo cp -p XXX.dump /tmp/
 /opt/jma/weborca/app/bin/onpre_db_import.sh /tmp/XXX.dump
 
-※※※ "ERROR: データベース orca に接続しているアプリケーションを終了してから実行してください。"が表示された場合 ※※※
-
-1.
+※ "ERROR: データベース orca に接続しているアプリケーションを終了してから実行してください。"が表示された場合
 sudo vi /etc/postgresql/バージョン番号/main/postgresql.conf
 ("#autovacuum = on" を "autovacuum = off"に変更)
-
-2.
-sudo systemctl restart postgresql.service
-
-3.
-リストア再実行
-
-4.
-sudo vi /etc/postgresql/バージョン番号/main/postgresql.conf
-("#autovacuum = off" を "autovacuum = on"に変更)
-
-5.
-sudo systemctl restart postgresql.service
 
 
 【文字コード変換のみ】
 /opt/jma/weborca/app/bin/onpre_db_convert.sh
 
-※ monbatch_clogはテーブル内を全削除　
+※ monbatch_clogは全削除　
 sudo -u orca psql orca -c "delete from monbatch_clog ;"
 
 
@@ -65,10 +51,11 @@ sudo /opt/jma/weborca/app/bin/jma-setup
 
 
 【プログラム更新】
-更新
 sudo weborca-install
-バージョン確認
-sudo weborca-install -l
 
-※※※ weborca-installをcronで定期実行 ※※※
+※ weborca-installをcronで定期実行 
 サポート回答 → 問題ない
+
+
+【バージョン確認】
+sudo weborca-install -l
