@@ -27,11 +27,11 @@ sudo systemctl status jma-receipt-weborca
 ps aux | grep pusher
 
 
-【バックアップ - dump形式】
-sudo -u orca pg_dump -Fc orca > XXX.dump
-
 【バックアップ - back形式】
 pg_dump -O orca > XXX.back
+
+【バックアップ - dump形式】
+sudo -u orca pg_dump -Fc orca > XXX.dump
 
 
 【圧縮】
@@ -48,6 +48,9 @@ dropdb orca
 sudo jma-setup -n
 
 
+【リストア - back形式】
+psql -e orca < XXX.back
+
 【リストア - dump形式】
 sudo -u orca pg_restore -x -O -d orca XXX.dump
 
@@ -59,12 +62,16 @@ pg_restore: [archiver (db)] could not execute query: ERROR:  must be owner of ex
 
 WARNING: errors ignored on restore: 1
 
-【リストア - back形式】
-psql -e orca < XXX.back
-
 
 【DBセットアップ】
 sudo jma-setup
+
+
+【スキーマチェック】
+cd /tmp && rm -f jma-receipt-dbscmchk.tgz && rm -rf jma-receipt-dbscmchk
+wget https://ftp.orca.med.or.jp/pub/etc/jma-receipt-dbscmchk.tgz
+tar xvzf jma-receipt-dbscmchk.tgz && cd jma-receipt-dbscmchk
+sudo bash jma-receipt-dbscmchk.sh
 
 
 【主従同期】
