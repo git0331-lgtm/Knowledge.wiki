@@ -30,6 +30,9 @@ ps aux | grep pusher
 【バックアップ - dump形式】
 sudo -u orca pg_dump -Fc orca > (バックアップファイル名).dump
 
+注意１
+ORCAサービスが停止していることを確認
+
 【バックアップ - back形式】
 pg_dump -O orca > XXX.back
 tar -zcf XXX.tgz XXX.back
