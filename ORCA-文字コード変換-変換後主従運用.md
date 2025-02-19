@@ -5,7 +5,7 @@
 当月 : 
 
 ・バックアップ
-pg_dump -O orca > XXXX.back
+pg_dump -O orca > XXX.back
 
 ＊＊＊従サーバ＊＊＊
 ・同期解除
