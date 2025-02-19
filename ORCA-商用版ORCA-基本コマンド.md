@@ -35,20 +35,27 @@ ORCAサービスが停止していることを確認
 
 【バックアップ - back形式】
 pg_dump -O orca > XXX.back
-tar -zcf XXX.tgz XXX.back
 
 注意１
 ORCAサービスが停止していることを確認
 
 
-【リストア - dump形式】
-既存DB削除
+【圧縮】
+tar -zcf XXX.tgz XXX.back
+
+【解凍】
+tar -zvxf XXX.tgz
+
+
+【DB削除】
 dropdb orca
 
-空DB作成
-sudo jma-setup --noinstall
 
-リストア
+【空DB作成】
+sudo jma-setup -n
+
+
+【リストア - dump形式】
 sudo -u orca pg_restore -x -O -d orca XXX.dump
 
 注意１
@@ -65,16 +72,6 @@ pg_restore: [archiver (db)] could not execute query: ERROR:  must be owner of ex
 WARNING: errors ignored on restore: 1
 
 【リストア - back形式】
-既存DB削除
-dropdb orca
-
-空DB作成
-sudo jma-setup --noinstall
-
-DB圧縮ファイル解凍
-tar -zvxf XXX.tgz
-
-リストア
 psql -e orca < XXX.back
 
 注意１
