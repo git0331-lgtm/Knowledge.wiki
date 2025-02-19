@@ -5,7 +5,7 @@
 当月 : 
 
 ・バックアップ
-pg_dump -O orca > MNW_2024XXXX-1.back
+pg_dump -O orca > XXX-1.back
 
 ＊＊＊従サーバ＊＊＊
 ・同期解除
@@ -86,7 +86,7 @@ sudo service postgresql restart
 ・ORCAサービス状況確認
 sudo systemctl status jma-receipt.service
 
-・REMORA4などORCADBにアクセスがあるサービスを終了
+・ORCADBにアクセスがあるサービスを終了
 ・ORCADBにアクセスが無いことを確認
 psql postgres
 select * from pg_stat_activity where datname = 'orca';
@@ -125,5 +125,5 @@ cd /tmp && rm -f jma-receipt-dbscmchk.tgz && rm -rf jma-receipt-dbscmchk && wget
 当月 : 
 
 ・バックアップ
-pg_dump -O orca > MNW_2024XXXX-2.back
-sudo -u orca pg_dump -Fc orca > MNW_2024XXXX.dump
+pg_dump -O orca > XXX-2.back
+sudo -u orca pg_dump -Fc orca > XXX.dump
