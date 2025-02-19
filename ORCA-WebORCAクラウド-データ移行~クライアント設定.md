@@ -52,13 +52,13 @@ p12（個人）
 ・Chromeインストール
 https://www.google.com/chrome/
 
-拡張OS ネイティブモジュールをインストールする
+・拡張OSネイティブモジュールをインストールする
 https://www.orcamo.co.jp/products/extensions.html
 
-Chrome 拡張機能をインストールする
+・Chrome拡張機能
 https://chrome.google.com/webstore/detail/orcamo%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E6%8B%A1%E5%BC%B5/glokdofbfejoahcgamdejipijoecnlgf?hl=ja
 
-・追加設定
+・Chrome追加設定
 chrome://settings/downloads
 Windows：C:\Users\ユーザ名\Downloads
 ダウンロード前に各ファイルの保存先を確認する：OFF
