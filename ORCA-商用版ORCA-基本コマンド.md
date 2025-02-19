@@ -16,6 +16,15 @@ sudo dpkg-reconfigure jma-receipt
 
 
 【jma-receipt-pusher】
+停止
+sudo systemctl stop jma-receipt-pusher
+起動
+sudo systemctl start jma-receipt-pusher
+再起動
+sudo systemctl restart jma-receipt-pusher
+起動状況確認
+sudo systemctl status jma-receipt-weborca
+ps aux | grep pusher
 
 
 【バックアップ - dump形式】
