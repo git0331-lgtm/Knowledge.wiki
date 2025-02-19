@@ -126,7 +126,7 @@ pg_dump -O orca > XXX_UTF-8.back
 tar -zcf XXX_UTF-8.tgz XXX_UTF-8.back
 
 ・コピー
-scp -p /home/orca/MNW.dump orca@192.168.5.50:/home/orca
+scp -p /home/orca/XXX_UTF-8.tgz orca@192.168.5.50:/home/orca
 
 ＊＊＊従サーバ＊＊＊
 ・ORCA停止
