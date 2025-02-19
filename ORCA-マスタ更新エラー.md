@@ -16,5 +16,5 @@ orca=> delete from master.tbl_tensu_master ;
 psql -e orca < master.tbl_tensu_master.dump
 
 注意 : 
-masterスキーマの tbl_tensu_master を drop しようとすると view依存で不可
+masterスキーマの tbl_tensu_master を drop しようとすると view依存 で不可
 delete でレコードをすべて削除し、回避
