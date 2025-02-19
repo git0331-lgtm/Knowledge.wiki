@@ -30,7 +30,7 @@ WebORCAサービスが起動していれば起動しており、停止してい�
 
 
 【バックアップ - dump形式】
-sudo -u orca pg_dump -Fc orca > (バックアップファイル名).dump
+sudo -u orca pg_dump -Fc orca > XXX.dump
 
 注意１
 WebORCAサービスが停止していることを確認
