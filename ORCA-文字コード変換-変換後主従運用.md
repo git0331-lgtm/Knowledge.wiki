@@ -85,7 +85,7 @@ sudo service postgresql restart
 ・ORCAサービス状況確認
 sudo systemctl status jma-receipt.service
 
-・REMORA4などORCADBにアクセスがあるサービスを終了
+・ORCADBにアクセスがあるサービスを終了
 ・ORCADBにアクセスが無いことを確認
 psql postgres
 select * from pg_stat_activity where datname = 'orca';
@@ -122,8 +122,8 @@ cd /tmp && rm -f jma-receipt-dbscmchk.tgz && rm -rf jma-receipt-dbscmchk && wget
 ・患者数確認
 
 ・バックアップ
-pg_dump -O orca > MNW_UTF-8.back
-tar -zcf MNW_UTF-8.tgz MNW_UTF-8.back
+pg_dump -O orca > XXX_UTF-8.back
+tar -zcf XXX_UTF-8.tgz XXX_UTF-8.back
 
 ・コピー
 scp -p /home/orca/MNW.dump orca@192.168.5.50:/home/orca
@@ -145,8 +145,8 @@ DBENCODING="UTF-8"
 sudo jma-setup -n
 
 ・リストア
-tar -zvxf MNW_UTF-8.tgz
-psql -e orca < MNW_UTF-8.back
+tar -zvxf XXX_UTF-8.tgz
+psql -e orca < XXX_UTF-8.back
 sudo jma-setup
 
 ・ORCA起動
