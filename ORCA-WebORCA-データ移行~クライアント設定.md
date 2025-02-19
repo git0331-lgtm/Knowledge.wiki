@@ -1,3 +1,4 @@
+```csharp
 【バックアップ】
 sudo -u orca pg_dump -Fc orca > MNW_2024XXXX.dump
 
