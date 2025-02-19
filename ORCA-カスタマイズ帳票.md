@@ -1,3 +1,4 @@
+```csharp
 ソース配置場所
 /usr/local/site-jma-receipt/
 
