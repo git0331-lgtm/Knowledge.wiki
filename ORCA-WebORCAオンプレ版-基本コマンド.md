@@ -31,7 +31,7 @@ sudo -u orca pg_dump -Fc orca > XXX.dump
 
 【リストア】
 sudo cp -p XXX.dump /tmp/
-/opt/jma/weborca/app/bin/onpre_db_import.sh /tmp/(バックアップファイル名).dump
+/opt/jma/weborca/app/bin/onpre_db_import.sh /tmp/XXX.dump
 
 ※※※ "ERROR: データベース orca に接続しているアプリケーションを終了してから実行してください。"が表示された場合 ※※※
 
