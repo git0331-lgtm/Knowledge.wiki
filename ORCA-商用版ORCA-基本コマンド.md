@@ -77,7 +77,7 @@ psql -e orca < XXX.back
 ORCAサービスが停止していることを確認
 
 
-【データベースのセットアップ】
+【DBセットアップ】
 sudo jma-setup
 
 
@@ -92,14 +92,3 @@ sudo dpkg-reconfigure jma-receipt
 
 【主従不整合】
 bash /usr/lib/jma-receipt/bin/jma-dbsync.sh -v -allsync
-
-
-【個別カルテやカスタマイズ帳票、ラベルプリンタプログラム】
-ソース配置場所
-/usr/local/site-jma-receipt/
-
-実行モジュール配置場所
-/opt/jma/weborca/site-lib/
-
-リコンパイルコマンド
-sudo -u orca /opt/jma/weborca/app/scripts/allways/site-upgrade.sh
