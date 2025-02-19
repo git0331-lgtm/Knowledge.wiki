@@ -6,7 +6,6 @@
     * [データベース]
       * [点数マスタ・入力コード・セット移行](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E7%82%B9%E6%95%B0%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BB%E5%85%A5%E5%8A%9B%E3%82%B3%E3%83%BC%E3%83%89%E3%83%BB%E3%82%BB%E3%83%83%E3%83%88%E7%A7%BB%E8%A1%8C)
     * [障害対応]
-      * [マスタ更新エラー](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%83%9E%E3%82%B9%E3%82%BF%E6%9B%B4%E6%96%B0%E3%82%A8%E3%83%A9%E3%83%BC)
       * [JPNコード更新不可 医事業務押せない](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-JPN%E3%82%B3%E3%83%BC%E3%83%89%E6%9B%B4%E6%96%B0%E4%B8%8D%E5%8F%AF-%E5%8C%BB%E4%BA%8B%E6%A5%AD%E5%8B%99%E6%8A%BC%E3%81%9B%E3%81%AA%E3%81%84)
       * [ORCAMOクライアント プレビュー不可](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-ORCAMO%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88-%E3%83%97%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E4%B8%8D%E5%8F%AF)
     * [作業コピペ用]
