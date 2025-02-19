@@ -1,4 +1,5 @@
-【WebORCAサービス】
+```csharp
+【ORCAサービス】
 停止
 sudo systemctl stop jma-receipt
 起動
@@ -10,19 +11,12 @@ sudo systemctl status jma-receipt
 
 
 【claimサービス】
-停止
-sudo systemctl stop claim.service
-起動
-sudo systemctl start claim.service
-再起動
-sudo systemctl restart claim.service
-起動状況確認
-sudo systemctl status claim.service
+再設定
+sudo dpkg-reconfigure jma-receipt
 
 
 【jma-receipt-pusher】
-pusher機能はWebORCAサービスに内包(※1)
-push-exchngerの接続先 : ws://サーバIP:8000/ws
+
 
 【バックアップ - dump形式】
 sudo -u orca pg_dump -Fc orca > (バックアップファイル名).dump
@@ -32,72 +26,36 @@ pg_dump -O orca > XXX.back
 tar -zcf XXX.tgz XXX.back
 
 注意１
-WebORCAサービスが停止していることを確認
-
-注意２
-"UTF-8"のバックアップファイル作成を推奨(※1)
-→ [変換作業(ORCA管理機構公式サイト)](https://www.orca.med.or.jp/receipt/use/jisx0213/encode.html)
-
-(※1)
-"EUC-JP"の文字コードでバックアップファイルを作成しても構わない
-ただし、リストア前 または リストアスクリプトで変換を行う必要がある
-
-スクリプトでは、リストア処理後に変換処理の一環として不正文字チェックが実施される
-不正文字があった場合はスクリプトは中断され、修正を促されるのでスクリプトを完遂出来ない
-
-リストアの時間が無駄になる為、事前に UTF-8 にした方が良い
+ORCAサービスが停止していることを確認
 
 
-【リストア】
+【リストア - dump形式】
 sudo cp -p XXX.dump /tmp/
 /opt/jma/weborca/app/bin/onpre_db_import.sh /tmp/(バックアップファイル名).dump
 
-注意１
-必ず/tmp/配下にバックアップファイルを配置(コピー)
-/home/orca/配下ではリストア不可
-
-注意２
-WebORCAサービスが停止していることを確認
-
-注意３
-リストア対象のバックアップファイルは絶対パスで指定
-
-注意４
-"ERROR: データベース orca に接続しているアプリケーションを終了してから実行してください。"が表示された場合
-↓
-sudo vi /etc/postgresql/バージョン番号/main/postgresql.conf
-("#autovacuum = on" を "autovacuum = off"に変更)
-↓
-sudo systemctl restart postgresql.service
-(postgresqlを再起動)
-↓
-リストア再実行
-↓
-sudo vi /etc/postgresql/バージョン番号/main/postgresql.conf
-sudo systemctl restart postgresql.service
-(編集箇所を元に戻し、postgresqlを再起動)
-
-
-【文字コード変換のみ】
-/opt/jma/weborca/app/bin/onpre_db_convert.sh
+【リストア - back形式】
+tar -zvxf XXX.tgz
+psql -e orca < XXX.back
 
 注意１
-monbatch_clogはテーブル内を全削除　
-sudo -u orca psql orca -c "delete from monbatch_clog ;"
+ORCAサービスが停止していることを確認
 
 
 【データベースのセットアップ】
-sudo /opt/jma/weborca/app/bin/jma-setup
+sudo jma-setup
 
 
-【プログラム更新】
-更新
-sudo weborca-install
-バージョン確認
-sudo weborca-install -l
+【主従同期】
+設定ファイル編集
+/etc/jma-receipt/dbgroup.inc
 
-※ weborca-installをcronで定期実行
-サポート回答 → 問題ない
+同期実行
+sudo dpkg-reconfigure jma-receipt
+※ 通常は「はい」→「いいえ」→「いいえ」
+
+
+【主従不整合】
+bash /usr/lib/jma-receipt/bin/jma-dbsync.sh -v -allsync
 
 
 【個別カルテやカスタマイズ帳票、ラベルプリンタプログラム】
