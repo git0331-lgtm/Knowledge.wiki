@@ -1,27 +1,20 @@
 ```charps
-【マスタ更新エラー】
-マスタ更新失敗により世代が壊れており正常に読み出せない状況が発生
-異常のないバックアップを用いて再度、改正作業をし、master.tbl_tensu_masterを作り直し、それを実環境へリストア
+マスタ更新失敗により世代が壊れており正常に読み出せない状況
+異常のないバックアップを用いて改正作業をする
 
-$ pg_dump -O -t master.tbl_tensu_master orca > master.tbl_tensu_master.dump
+１．
+異常なしデータ : master.tbl_tensu_master取得
+pg_dump -O -t master.tbl_tensu_master orca > master.tbl_tensu_master.dump
 
-$ psql orca  
+２．
+異常ありデータ : master.tbl_tensu_master削除
+psql orca  
 orca=> delete from master.tbl_tensu_master ;
 
-$ psql -e orca < master.tbl_tensu_master.dump
+３．
+異常ありデータ : master.tbl_tensu_masterリストア
+psql -e orca < master.tbl_tensu_master.dump
 
 注意 : 
-masterスキーマのtbl_tensu_masterをDROPしようとするとVIEWが依存しているのでDROP出来ない
-DROPではなくDELETEでレコードをすべて消すようにすれば回避できる
-
- 
-【医事業務が押せず、JPNコード更新が出来ない】
-$ pg_dump -O -t tbl_dbkanri orca > tbl_dbkanri ;
-
-$ psql orca  
-orca=> delete from tbl_dbkanri ;
-orca=> \q
-
-$ psql -e orca < tbl_dbkanri ;
-# jma-setup 
-# systemctl restart jma-receipt
+masterスキーマの tbl_tensu_master を drop しようとすると view依存で不可
+delete でレコードをすべて削除し、回避
