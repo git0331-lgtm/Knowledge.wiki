@@ -8,7 +8,7 @@ ID : u0000
 パスワード : 
 
 【バックアップ-1】
-sudo -u orca pg_dump -Fc orca > MNW_2024XXXX-1.dump
+sudo -u orca pg_dump -Fc orca > XXX-1.dump
 
 【ORCAプラグイン削除】
 組込み済みプラグイン削除
@@ -38,7 +38,7 @@ sudo bash jma-receipt-dbscmchk.sh
 
 【バックアップ-2】
 sudo systemctl stop jma-receipt
-sudo -u orca pg_dump -Fc orca > MNW_2024XXXX-2.dump
+sudo -u orca pg_dump -Fc orca > XXX-2.dump
 
 【リストア】
 管理サイトログイン
