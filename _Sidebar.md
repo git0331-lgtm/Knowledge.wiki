@@ -9,7 +9,8 @@
       * [マスタ更新エラー](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%83%9E%E3%82%B9%E3%82%BF%E6%9B%B4%E6%96%B0%E3%82%A8%E3%83%A9%E3%83%BC)
       * [ORCAMOクライアント プレビュー不可](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-ORCAMO%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88-%E3%83%97%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E4%B8%8D%E5%8F%AF)
     * [作業コピペ用]
-      * [ORCA5.2バージョンアップ]()
+      * [ORCA5.2バージョンアップ](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-ORCA5.2%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E3%82%A2%E3%83%83%E3%83%97)
+      * [公費・保険者番号テーブル更新・取得](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E5%85%AC%E8%B2%BB-%E4%BF%9D%E9%99%BA%E8%80%85%E7%95%AA%E5%8F%B7%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB)
   * [医事]
       * [労災 転医先医療機関の初月レセプト](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E5%8A%B4%E7%81%BD-%E8%BB%A2%E5%8C%BB%E5%85%88%E5%8C%BB%E7%99%82%E6%A9%9F%E9%96%A2%E3%81%AE%E5%88%9D%E6%9C%88%E3%83%AC%E3%82%BB%E3%83%97%E3%83%88)
   * [手続き]
