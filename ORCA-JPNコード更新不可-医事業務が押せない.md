@@ -1,3 +1,4 @@
+```csharp
 １．
 管理情報取得
 pg_dump -O -t tbl_dbkanri orca > tbl_dbkanri.dump;
