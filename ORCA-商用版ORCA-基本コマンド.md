@@ -30,14 +30,8 @@ ps aux | grep pusher
 【バックアップ - dump形式】
 sudo -u orca pg_dump -Fc orca > XXX.dump
 
-注意１
-ORCAサービスが停止していることを確認
-
 【バックアップ - back形式】
 pg_dump -O orca > XXX.back
-
-注意１
-ORCAサービスが停止していることを確認
 
 
 【圧縮】
@@ -57,12 +51,7 @@ sudo jma-setup -n
 【リストア - dump形式】
 sudo -u orca pg_restore -x -O -d orca XXX.dump
 
-注意１
-ORCAサービスが停止していることを確認
-
-注意２
-以下のエラーは無視して問題ない
-
+※ 以下のエラーは無視して問題ない
 pg_restore: [archiver (db)] Error while PROCESSING TOC:
 pg_restore: [archiver (db)] Error from TOC entry 4935; 0 0 COMMENT EXTENSION plpgsql
 pg_restore: [archiver (db)] could not execute query: ERROR:  must be owner of extension plpgsql
@@ -73,9 +62,6 @@ WARNING: errors ignored on restore: 1
 【リストア - back形式】
 psql -e orca < XXX.back
 
-注意１
-ORCAサービスが停止していることを確認
-
 
 【DBセットアップ】
 sudo jma-setup
@@ -85,10 +71,9 @@ sudo jma-setup
 設定ファイル編集
 /etc/jma-receipt/dbgroup.inc
 
-同期実行
+同期開始・停止設定
 sudo dpkg-reconfigure jma-receipt
-※ 通常は「はい」→「いいえ」→「いいえ」
 
 
-【主従不整合】
+【主従同期コマンド】
 bash /usr/lib/jma-receipt/bin/jma-dbsync.sh -v -allsync
