@@ -95,3 +95,12 @@ psql -d orca -c "SELECT 'master.tbl_tensu_master' AS table_name, COUNT(*) FROM m
 ８．
 環境Aと環境Bのデータ数比較
 diff data_count_envA.txt data_count_envB.txt
+
+差分行のみ出力
+grep -v -f data_count_envA.txt data_count_envB.txt
+
+環境Bにデータが足りないテーブル
+diff data_count_envA.txt data_count_envB.txt | grep "<" > missing_in_envB.txt
+
+環境Bに余計なデータがあるテーブル
+diff data_count_envA.txt data_count_envB.txt | grep ">" > extra_in_envB.txt
