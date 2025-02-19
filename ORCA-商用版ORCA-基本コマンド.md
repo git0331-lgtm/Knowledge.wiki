@@ -11,7 +11,7 @@ sudo systemctl status jma-receipt
 
 
 【claimサービス】
-再設定
+起動・停止設定
 sudo dpkg-reconfigure jma-receipt
 
 
@@ -30,6 +30,27 @@ ORCAサービスが停止していることを確認
 
 
 【リストア - dump形式】
+既存DB削除
+dropdb orca
+
+空DB作成
+sudo jma-setup --noinstall
+
+リストア
+sudo -u orca pg_restore -x -O -d orca XXX.dump
+
+注意１
+ORCAサービスが停止していることを確認
+
+注意２
+以下のエラーは無視して問題ない
+
+pg_restore: [archiver (db)] Error while PROCESSING TOC:
+pg_restore: [archiver (db)] Error from TOC entry 4935; 0 0 COMMENT EXTENSION plpgsql
+pg_restore: [archiver (db)] could not execute query: ERROR:  must be owner of extension plpgsql
+    Command was: COMMENT ON EXTENSION plpgsql IS 'PL/pgSQL procedural language';
+
+WARNING: errors ignored on restore: 1
 
 
 【リストア - back形式】
@@ -37,7 +58,7 @@ ORCAサービスが停止していることを確認
 dropdb orca
 
 空DB作成
-sudo jma-setup -n
+sudo jma-setup --noinstall
 
 DB圧縮ファイル解凍
 tar -zvxf XXX.tgz
