@@ -50,8 +50,7 @@ tar -zvxf XXX.tgz
 【DB削除】
 dropdb orca
 
-
-【空DB作成】
+【DB作成】
 sudo jma-setup -n
 
 
