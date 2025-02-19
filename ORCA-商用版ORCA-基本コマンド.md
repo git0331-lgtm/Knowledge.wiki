@@ -52,7 +52,6 @@ pg_restore: [archiver (db)] could not execute query: ERROR:  must be owner of ex
 
 WARNING: errors ignored on restore: 1
 
-
 【リストア - back形式】
 既存DB削除
 dropdb orca
