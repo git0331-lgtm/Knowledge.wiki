@@ -1,10 +1,9 @@
 ```csharp
 【バックアップ】
-sudo -u orca pg_dump -Fc orca > MNW_2024XXXX.dump
+sudo -u orca pg_dump -Fc orca > XXX.dump
 
 【リストア】
 sudo systemctl stop jma-receipt-weborca
-(REMORA4サービス停止)
 
 sudo cp -p MNW_20240417.dump /tmp/
 /opt/jma/weborca/app/bin/onpre_db_import.sh /tmp/MNW_20240417.dump
