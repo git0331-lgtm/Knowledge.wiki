@@ -28,7 +28,7 @@ ps aux | grep pusher
 
 
 【バックアップ - dump形式】
-sudo -u orca pg_dump -Fc orca > (バックアップファイル名).dump
+sudo -u orca pg_dump -Fc orca > XXX.dump
 
 注意１
 ORCAサービスが停止していることを確認
