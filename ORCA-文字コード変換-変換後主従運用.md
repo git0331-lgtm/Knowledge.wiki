@@ -1,0 +1,216 @@
+＊＊＊主サーバ＊＊＊
+・患者数確認
+当日 : 
+当月 : 
+
+・バックアップ
+pg_dump -O orca > XXXX.back
+
+＊＊＊従サーバ＊＊＊
+・同期解除
+cd /tmp/ && sudo -u postgres /usr/lib/postgresql/10/bin/pg_ctl promote -D /var/lib/postgresql/10/main/ && cd
+
+・postgresql.confの編集
+cd ~ && sudo vi /etc/postgresql/10/main/postgresql.conf
+
+#wal_keep_segments = 32 
+#max_wal_size = 1GB
+#min_wal_size = 80MB
+#wal_level = replica
+↓
+wal_keep_segments = 32
+max_wal_size = 1GB
+min_wal_size = 80MB
+wal_level = replica
+
+hot_standby = on
+↓
+#hot_standby = on
+
+・postgresql再起動
+sudo /etc/init.d/postgresql restart
+sudo systemctl restart postgresql.service
+sudo service postgresql restart
+
+・ORCA再起動
+sudo systemctl restart jma-receipt.service
+sudo service jma-receipt restart
+sudo /etc/init.d/jma-receipt restart
+
+・更新作業
+プログラム更新
+マスタ更新
+プラグイン更新
+
+＊＊＊主サーバ＊＊＊
+・更新作業
+プログラム更新
+マスタ更新
+プラグイン更新
+
+・変換作業
+sudo vi /etc/jma-receipt/db.conf
+DBENCODING="UTF-8"
+
+・ORCA停止
+sudo systemctl stop jma-receipt.service
+sudo service jma-receipt stop
+sudo /etc/init.d/jma-receipt stop
+
+・不正文字チェック
+sudo -u orca psql orca -c "delete from monbatch_clog ;"
+wget https://ftp.orca.med.or.jp/pub/receipt/ubuntu/misc/jma-dbconvert-20200417.tar.gz && tar zxvf jma-dbconvert-20200417.tar.gz && cd && cd jma-dbconvert-20200417/ && sudo -u orca ./jma-dbconvert.sh -t && cd
+
+*****不正文字ありの場合***********************************************************
+/tmp/jma-receipt_db_check.log を確認。
+不正な文字の「前」に「〓」という文字挿入。
+
+コマンド例 : 
+DELETE FROM tbl_onshi_kaku WHERE tbl_uuid = 'd0c731f2-da39-4afc-a3a5-ef4e1f8581b2';
+ALTER DATABASE orca_temp RENAME TO orca;
+*******************************************************************************
+
+・postgresql.confの編集
+sudo vi /etc/postgresql/10/main/postgresql.conf
+#autovacuum = on            # Enable autovacuum subprocess?  'on'
+↓
+autovacuum = off            # Enable autovacuum subprocess?  'on' 
+
+・postgresql再起動
+sudo /etc/init.d/postgresql restart
+sudo systemctl restart postgresql.service
+sudo service postgresql restart
+
+・ORCAサービス状況確認
+sudo systemctl status jma-receipt.service
+
+・REMORA4などORCADBにアクセスがあるサービスを終了
+・ORCADBにアクセスが無いことを確認
+psql postgres
+select * from pg_stat_activity where datname = 'orca';
+\q
+
+・文字コード変換
+cd && cd jma-dbconvert-20200417/ && sudo -u orca ./jma-dbconvert.sh && cd
+sudo jma-setup
+
+・postgresql.confの編集
+sudo vi /etc/postgresql/10/main/postgresql.conf
+autovacuum = off            # Enable autovacuum subprocess?  'on'
+↓
+#autovacuum = on          # Enable autovacuum subprocess?  'on' 
+
+・postgresql再起動
+sudo /etc/init.d/postgresql restart
+sudo systemctl restart postgresql.service
+sudo service postgresql restart
+
+・ORCA再起動
+sudo systemctl restart jma-receipt.service
+sudo service jma-receipt restart
+sudo /etc/init.d/jma-receipt restart
+
+・更新作業
+プログラム更新
+マスタ更新
+プラグイン更新
+
+・スキーマチェック
+cd /tmp && rm -f jma-receipt-dbscmchk.tgz && rm -rf jma-receipt-dbscmchk && wget https://ftp.orca.med.or.jp/pub/etc/jma-receipt-dbscmchk.tgz && tar xvzf jma-receipt-dbscmchk.tgz && cd jma-receipt-dbscmchk && sudo bash jma-receipt-dbscmchk.sh && cd
+
+・患者数確認
+
+・バックアップ
+pg_dump -O orca > MNW_UTF-8.back
+tar -zcf MNW_UTF-8.tgz MNW_UTF-8.back
+
+・コピー
+scp -p /home/orca/MNW.dump orca@192.168.5.50:/home/orca
+
+＊＊＊従サーバ＊＊＊
+・ORCA停止
+sudo systemctl stop jma-receipt.service
+sudo service jma-receipt stop
+sudo /etc/init.d/jma-receipt stop
+
+・DB削除
+dropdb orca
+
+・ファイル更新
+sudo vi /etc/jma-receipt/db.conf
+DBENCODING="UTF-8"
+
+・DB作成
+sudo jma-setup -n
+
+・リストア
+tar -zvxf MNW_UTF-8.tgz
+psql -e orca < MNW_UTF-8.back
+sudo jma-setup
+
+・ORCA起動
+sudo systemctl start jma-receipt.service
+sudo service jma-receipt start
+sudo /etc/init.d/jma-receipt start
+
+・更新作業
+プログラム更新
+マスタ更新
+プラグイン更新
+
+・スキーマチェック
+cd /tmp && rm -f jma-receipt-dbscmchk.tgz && rm -rf jma-receipt-dbscmchk && wget https://ftp.orca.med.or.jp/pub/etc/jma-receipt-dbscmchk.tgz && tar xvzf jma-receipt-dbscmchk.tgz && cd jma-receipt-dbscmchk && sudo bash jma-receipt-dbscmchk.sh && cd
+
+・患者数確認
+
+＊＊＊従サーバ＊＊＊
+・postgresql.confの編集
+cd ~ && sudo vi /etc/postgresql/10/main/postgresql.conf
+
+wal_keep_segments = 32 
+max_wal_size = 1GB
+min_wal_size = 80MB
+wal_level = replica
+↓
+#wal_keep_segments = 32 
+#max_wal_size = 1GB
+#min_wal_size = 80MB
+#wal_level = replica
+
+#hot_standby = on
+↓
+hot_standby = on
+
+・Postgresqlの停止
+sudo systemctl stop postgresql
+
+・同期
+sudo rm -rf /var/lib/postgresql/10/main
+sudo -u postgres pg_basebackup -R -h 192.168.5.45 -p 5432 -U replication -D /var/lib/postgresql/10/main/ -W
+Password: password
+
+・postgresql再起動
+sudo /etc/init.d/postgresql restart
+sudo systemctl restart postgresql.service
+sudo service postgresql restart
+
+・ORCA再起動
+sudo systemctl restart jma-receipt.service
+sudo service jma-receipt restart
+sudo /etc/init.d/jma-receipt restart
+
+＊＊＊主サーバ＊＊＊
+・postgresql再起動
+sudo /etc/init.d/postgresql restart
+sudo systemctl restart postgresql.service
+sudo service postgresql restart
+
+・ORCA再起動
+sudo systemctl restart jma-receipt.service
+sudo service jma-receipt restart
+sudo /etc/init.d/jma-receipt restart
+
+・マスタ更新
+
+＊＊＊従サーバ＊＊＊
+sudo -u postgres psql -c "SELECT pg_last_xact_replay_timestamp();" 
