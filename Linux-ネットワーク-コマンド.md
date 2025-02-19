@@ -1,4 +1,5 @@
-＜IP変更＞
+```csharp
+【IP変更】
 設定ファイル編集
 sudo vi /etc/hosts
 sudo vi /etc/network/interfaces
@@ -6,7 +7,7 @@ sudo vi /etc/network/interfaces
 サービス再起動
 sudo /etc/init.d/networking restart
 
-<ftp操作>
+【ftp操作】
 接続
 ftp
 ftp>open アドレス
