@@ -50,6 +50,13 @@ sudo -u orca psql orca -c "delete from monbatch_clog ;"
 sudo /opt/jma/weborca/app/bin/jma-setup
 
 
+【スキーマチェック】
+cd /tmp && rm -f jma-receipt-dbscmchk.tgz && rm -rf jma-receipt-dbscmchk
+wget https://ftp.orca.med.or.jp/pub/etc/jma-receipt-dbscmchk.tgz
+tar xvzf jma-receipt-dbscmchk.tgz && cd jma-receipt-dbscmchk
+sudo bash jma-receipt-dbscmchk.sh
+
+
 【プログラム更新】
 sudo weborca-install
 
