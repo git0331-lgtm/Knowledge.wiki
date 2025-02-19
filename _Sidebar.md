@@ -21,6 +21,7 @@
   * [オンライン資格確認]
     * [障害対応]
       * [カードリーダ]
+        * [各社比較](https://github.com/git0331-lgtm/Knowledge/wiki/%E5%8C%BB%E7%99%82DX-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D-%E3%82%AB%E3%83%BC%E3%83%89%E3%83%AA%E3%83%BC%E3%83%80%E5%90%84%E7%A4%BE%E6%AF%94%E8%BC%83)
       * [ネットワーク]
         * [IPv6通信障害 カードリーダ接続待ち](https://github.com/git0331-lgtm/Knowledge/wiki/%E5%8C%BB%E7%99%82DX-IPv6%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3-%E3%82%AB%E3%83%BC%E3%83%89%E3%83%AA%E3%83%BC%E3%83%80%E6%8E%A5%E7%B6%9A%E5%BE%85%E3%81%A1)
   * [オンライン請求]
