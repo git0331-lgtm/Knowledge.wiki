@@ -99,14 +99,3 @@ sudo weborca-install -l
 
 ※ weborca-installをcronで定期実行
 サポート回答 → 問題ない
-
-
-【個別カルテやカスタマイズ帳票、ラベルプリンタプログラム】
-ソース配置場所
-/usr/local/site-jma-receipt/
-
-実行モジュール配置場所
-/opt/jma/weborca/site-lib/
-
-リコンパイルコマンド
-sudo -u orca /opt/jma/weborca/app/scripts/allways/site-upgrade.sh
