@@ -1,38 +1,32 @@
 ```charps
-＜概要＞
-CLAIMプラグインの大まかな動作は以下の通り
-
+【動作概要】
 1. 日レセ PUSH サーバから受付や診療行為登録などのタイミングで発行される CLAIM の PUSH 通知を受信
 2. CLAIM PUSH 通知の内容を元に CLAIM 情報取得 API にアクセスして日レセ CLAIM 情報を取得
 3. CLAIM 情報を CLAIM XML テンプレートに埋め込み CLAIM XML を作成
 4. CLAIM XML を CLAIM 受信サーバ(電子カルテなどの連携機器)に送信
 
-  必要なプログラム）
-  　・push-exchanger(Ver 0.0.27)
 
-  編集が必要な設定ファイル）
-  　・push-excahnger/config.yml
-  　・push-exchanger/plugin/claim.yml
+【必要なプログラム】
+push-exchanger(Ver 0.0.27)
 
-＜push-exchangerインストール＞
-最新版は https://www.orca.med.or.jp/weborca/ を確認
+【設定ファイル】
+push-excahnger/config.yml
+push-exchanger/plugin/claim.yml
 
-＜config.yml編集＞
-config.yml には【電子証明書のパス】や【APIキー】等を記載する
+
+<config.yml>
+「ORCAサーバ接続に必要な情報」を記載
 ORCA公式資料 : [WebORCA push-exchanger設定サンプル](https://ftp.orca.med.or.jp/pub/data/weborca/weborca-pushexchangersettingsample-20220309.pdf)
 
+※ 注意
 push-exchanger を起動し、"command":"subscribed" が表示されることを確認
-pusherよりイベント通知を受信できるようになり、CLAIM 情報取得 API にアクセスして日レセ CLAIM 情報を取得できるようになる
+api_key: にはWebORCA APIキーを入力
+設定ファイルには日本語を含まない
+パスは " / " で区切る
 
-注) : api_key: にはWebORCA APIキーを入力
-      設定ファイルには日本語を含まない
-      パスは " / " で区切る
 
-＜claim.yml編集＞
-claim.yml には【claimデータ送信先情報】を記載
-
-編集後、システム管理マスタ(9000 CLAIM接続情報)でCLAIM接続を「1 する」と 設定されている状態で患者登録等を行うと、
-XMLファイルが作成され、指定した端末にclaimデータが送信される
+＜claim.yml＞
+「claimデータ送信先情報」を記載
 
    各項目の設定事項 :
    --- 
@@ -44,7 +38,6 @@ XMLファイルが作成され、指定した端末にclaimデータが送信さ
        :port:【ポート番号】
        :encoding:【文字エンコード】 
        :event: [accept,account] → この部分は編集しない
-
 
    編集例 : 
   【XML保存ディレクトリ】C:/Program Files (x86)/push-exchanger/tmp/claim_xml
@@ -64,7 +57,11 @@ XMLファイルが作成され、指定した端末にclaimデータが送信さ
       :encoding: UTF-8
       :event: [accept,account]
 
-＜claimデータ送信検証＞
+編集後、システム管理マスタ(9000 CLAIM接続情報)でCLAIM接続を「1 する」と 設定されている状態で患者登録等を行う
+XMLファイルが作成され、指定した端末にclaimデータが送信される
+
+
+【claimデータ送信検証】
 XMLファイルが作成されたとしても、指定端末にclaimデータが送信されているとは限らない
 相手業者と動作確認をする前などにデータ送信の有無を確認する場合はポートを監視するなどの手段を用いる
 
