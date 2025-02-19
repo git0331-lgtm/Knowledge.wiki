@@ -30,11 +30,19 @@ ORCAサービスが停止していることを確認
 
 
 【リストア - dump形式】
-sudo cp -p XXX.dump /tmp/
-/opt/jma/weborca/app/bin/onpre_db_import.sh /tmp/(バックアップファイル名).dump
+
 
 【リストア - back形式】
+既存DB削除
+dropdb orca
+
+空DB作成
+sudo jma-setup -n
+
+DB圧縮ファイル解凍
 tar -zvxf XXX.tgz
+
+リストア
 psql -e orca < XXX.back
 
 注意１
