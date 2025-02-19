@@ -13,28 +13,13 @@ master.tbl_tensu_master | 点数マスタ（診療報酬の公式点数情報）
 ？ tbl_userkasan           | ユーザー加算情報（カスタム加算点数）
 
 １．
-両環境のバックアップ取得
+環境A・B : バックアップ取得
 
 ２．
-パッチ適応状況・マスタ更新状況を同じにする
+環境A・B : パッチ適応状況・マスタ更新状況を同じにする
 
 ３.
-環境Aの対象テーブルデータ数確認
-
-# 各テーブルのデータ数を取得
-psql -d orca -c "SELECT 'tbl_inputcd' AS table_name, COUNT(*) FROM tbl_inputcd;"
-psql -d orca -c "SELECT 'tbl_inputset' AS table_name, COUNT(*) FROM tbl_inputset;"
-psql -d orca -c "SELECT 'tbl_tensuplus' AS table_name, COUNT(*) FROM tbl_tensuplus;"
-psql -d orca -c "SELECT 'tbl_tensuplus2' AS table_name, COUNT(*) FROM tbl_tensuplus2;"
-psql -d orca -c "SELECT 'tbl_tensu_price' AS table_name, COUNT(*) FROM tbl_tensu_price;"
-psql -d orca -c "SELECT 'tbl_tensu_user' AS table_name, COUNT(*) FROM tbl_tensu_user;"
-psql -d orca -c "SELECT 'tbl_userbyomei' AS table_name, COUNT(*) FROM tbl_userbyomei;"
-psql -d orca -c "SELECT 'master.tbl_tensu_master' AS table_name, COUNT(*) FROM master.tbl_tensu_master;"
-
-？ psql -d orca -c "SELECT 'tbl_tenmst_kanren' AS table_name, COUNT(*) FROM tbl_tenmst_kanren;"
-？ psql -d orca -c "SELECT 'tbl_userkasan' AS table_name, COUNT(*) FROM tbl_userkasan;"
-
-# 環境Aの結果をテキスト保存（オプション）
+環境A : データ数保存
 psql -d orca -c "SELECT 'tbl_inputcd' AS table_name, COUNT(*) FROM tbl_inputcd;" > data_count_envA.txt
 psql -d orca -c "SELECT 'tbl_inputset' AS table_name, COUNT(*) FROM tbl_inputset;" >> data_count_envA.txt
 psql -d orca -c "SELECT 'tbl_tensuplus' AS table_name, COUNT(*) FROM tbl_tensuplus;" >> data_count_envA.txt
@@ -94,22 +79,7 @@ psql -e orca < master.tbl_tensu_master.dump
 ？psql -e orca < tbl_userkasan.dump
 
 ７．
-環境Bの対象テーブルデータ数確認
-
-# 各テーブルのデータ数を確認
-psql -d orca -c "SELECT 'tbl_inputcd' AS table_name, COUNT(*) FROM tbl_inputcd;"
-psql -d orca -c "SELECT 'tbl_inputset' AS table_name, COUNT(*) FROM tbl_inputset;"
-psql -d orca -c "SELECT 'tbl_tensuplus' AS table_name, COUNT(*) FROM tbl_tensuplus;"
-psql -d orca -c "SELECT 'tbl_tensuplus2' AS table_name, COUNT(*) FROM tbl_tensuplus2;"
-psql -d orca -c "SELECT 'tbl_tensu_price' AS table_name, COUNT(*) FROM tbl_tensu_price;"
-psql -d orca -c "SELECT 'tbl_tensu_user' AS table_name, COUNT(*) FROM tbl_tensu_user;"
-psql -d orca -c "SELECT 'tbl_userbyomei' AS table_name, COUNT(*) FROM tbl_userbyomei;"
-psql -d orca -c "SELECT 'master.tbl_tensu_master' AS table_name, COUNT(*) FROM master.tbl_tensu_master;"
-
-？ psql -d orca -c "SELECT 'tbl_tenmst_kanren' AS table_name, COUNT(*) FROM tbl_tenmst_kanren;"
-？ psql -d orca -c "SELECT 'tbl_userkasan' AS table_name, COUNT(*) FROM tbl_userkasan;"
-
-# 環境Bの結果をテキスト保存（オプション）
+環境B : データ数保存
 psql -d orca -c "SELECT 'tbl_inputcd' AS table_name, COUNT(*) FROM tbl_inputcd;" > data_count_envB.txt
 psql -d orca -c "SELECT 'tbl_inputset' AS table_name, COUNT(*) FROM tbl_inputset;" >> data_count_envB.txt
 psql -d orca -c "SELECT 'tbl_tensuplus' AS table_name, COUNT(*) FROM tbl_tensuplus;" >> data_count_envB.txt
