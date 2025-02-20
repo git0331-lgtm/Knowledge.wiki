@@ -8,13 +8,15 @@
       * [コマンド](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-DB-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)
       * [作業用コピペ]
         * [移行(点数・セット・入力)](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%82%B3%E3%83%94%E3%83%9A-%E7%82%B9%E6%95%B0%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BB%E5%85%A5%E5%8A%9B%E3%82%B3%E3%83%BC%E3%83%89%E3%83%BB%E3%82%BB%E3%83%83%E3%83%88%E7%A7%BB%E8%A1%8C)
+    * [サーバ作業]
+      * [文字コード変換]
+        * [変換後シングル運用](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-Ubuntu20-%E6%96%87%E5%AD%97%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%89%E6%8F%9B-%E5%A4%89%E6%8F%9B%E5%BE%8C%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%AB%E9%81%8B%E7%94%A8)
+        * [変換後マルチ運用](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-Ubuntu20-%E6%96%87%E5%AD%97%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%89%E6%8F%9B-%E5%A4%89%E6%8F%9B%E5%BE%8C%E4%B8%BB%E5%BE%93%E9%81%8B%E7%94%A8)
+    * [クライアント作業]
+      * [WebORCAクラウド](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-WebORCA%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89-%E3%83%87%E3%83%BC%E3%82%BF%E7%A7%BB%E8%A1%8C~%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E8%A8%AD%E5%AE%9A)
+      * [WebORCAオンプレ版](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-WebORCA%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E7%89%88-%E3%83%87%E3%83%BC%E3%82%BF%E7%A7%BB%E8%A1%8C~%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E8%A8%AD%E5%AE%9A)
     * [不具合]
       * [プレビュー不可](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%8D%E5%85%B7%E5%90%88-%E3%83%97%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E4%B8%8D%E5%8F%AF)
-    * [作業コピペ用]
-      * [文字コード変換 Ubuntu20 変換後シングル運用](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-Ubuntu20-%E6%96%87%E5%AD%97%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%89%E6%8F%9B-%E5%A4%89%E6%8F%9B%E5%BE%8C%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%AB%E9%81%8B%E7%94%A8)
-      * [文字コード変換 Ubuntu20 変換後主従運用](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-Ubuntu20-%E6%96%87%E5%AD%97%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%89%E6%8F%9B-%E5%A4%89%E6%8F%9B%E5%BE%8C%E4%B8%BB%E5%BE%93%E9%81%8B%E7%94%A8)
-      * [WebORCAオンプレ版 データ移行~クライアント設定](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-WebORCA%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E7%89%88-%E3%83%87%E3%83%BC%E3%82%BF%E7%A7%BB%E8%A1%8C~%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E8%A8%AD%E5%AE%9A)
-      * [WebORCAクラウド版 データ移行~クライアント設定](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-WebORCA%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89-%E3%83%87%E3%83%BC%E3%82%BF%E7%A7%BB%E8%A1%8C~%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E8%A8%AD%E5%AE%9A)
   * [医事]
       * [労災 転医先医療機関の初月レセプト](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E5%8A%B4%E7%81%BD-%E8%BB%A2%E5%8C%BB%E5%85%88%E5%8C%BB%E7%99%82%E6%A9%9F%E9%96%A2%E3%81%AE%E5%88%9D%E6%9C%88%E3%83%AC%E3%82%BB%E3%83%97%E3%83%88)
   * [手続き]
