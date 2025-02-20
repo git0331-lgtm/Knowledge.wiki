@@ -69,10 +69,10 @@ sudo systemctl restart postgresql.service
 sudo /etc/init.d/postgresql restart
 sudo service postgresql restart
 
-【ORCA再起動】
-sudo systemctl restart jma-receipt.service
-sudo /etc/init.d/jma-receipt restart
-sudo service jma-receipt restart
+【ORCAサービス起動】
+sudo systemctl start jma-receipt.service
+sudo /etc/init.d/jma-receipt start
+sudo service jma-receipt start
 
 【更新作業】
 プログラム更新・マスタ更新・プラグイン更新
