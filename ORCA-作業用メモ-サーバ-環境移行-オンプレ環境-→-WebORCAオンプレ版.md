@@ -21,6 +21,7 @@ sudo service jma-receipt stopp
 sudo systemctl status jma-receipt-weborca.service
 sudo systemctl status jma-receipt.service
 
+
 --- 移行先サーバ ---
 
 【ORCAサービス停止】
