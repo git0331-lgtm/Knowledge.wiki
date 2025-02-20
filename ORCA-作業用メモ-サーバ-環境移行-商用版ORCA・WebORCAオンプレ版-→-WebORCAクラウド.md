@@ -22,7 +22,7 @@ sudo apt-get dist-upgrade
 wget http://ftp.orca.med.or.jp/pub/data/ginbee/fix_db_20170922.tgz
 tar xvzf fix_db_20170922.tgz
 sudo -u orca psql orca < fix_db_20170922.sql
-※不要なテーブル削除時に、該当テーブルが存在しない旨のメッセージが表示されるが、無視して問題なし
+※該当テーブルが存在しない旨のメッセージが表示されるが問題なし
 
 【スキーマチェック】
 cd /tmp
