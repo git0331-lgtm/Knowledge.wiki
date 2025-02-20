@@ -104,7 +104,7 @@ sudo -u postgres pg_basebackup -R -h 192.168.5.45 -p 5432 -U replication -D /var
 sudo systemctl restart postgresql
 
 【ORCAサービス再起動】
-sudo systemctl restart jma-receipt-weborca
+sudo systemctl restart jma-receipt-weborca.service
 
 【確認】
 sudo -u postgres psql -c "SELECT pg_last_xact_replay_timestamp();" 
