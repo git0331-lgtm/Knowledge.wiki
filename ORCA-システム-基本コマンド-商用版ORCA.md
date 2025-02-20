@@ -70,10 +70,10 @@ sudo bash jma-receipt-dbscmchk.sh
 
 
 【主従同期】
-設定ファイル編集
+設定ファイル
 /etc/jma-receipt/dbgroup.inc
 
-同期開始・停止設定
+同期開始・停止
 sudo dpkg-reconfigure jma-receipt
 
 【全データ同期】
