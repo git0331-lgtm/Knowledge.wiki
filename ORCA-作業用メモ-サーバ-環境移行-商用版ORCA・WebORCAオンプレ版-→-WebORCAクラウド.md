@@ -1,7 +1,4 @@
 ```csharp
-【WebORCA構築手順書URL】- 必要に応じて参照
-https://ftp.orca.med.or.jp/pub/data/weborca/weborca-setup-20231012.pdf
-
 【医療機関テナント】
 証明書 : client
 ID : u0000
