@@ -39,4 +39,4 @@ sudo -u orca pg_dump -Fc orca > XXX-2.dump
 
 【リストア】
 管理サイトログイン
-【バックアップ-2】で作成したデータをリストア
+XXX-2.dump をリストア
