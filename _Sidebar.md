@@ -11,7 +11,6 @@
   * [連携]
       * [push‐exchanger CLAIMプラグイン](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-push%E2%80%90exchanger-CLAIM%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3)
       * [WebORCAクラウド カルテ君](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-WebORCA%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89-%E3%82%AB%E3%83%AB%E3%83%86%E5%90%9B)
-
   * [その他]
       * [領収書バーコード](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%A0%98%E5%8F%8E%E6%9B%B8%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89)
   * [作業用コピペ]
