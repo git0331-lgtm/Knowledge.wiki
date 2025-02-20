@@ -21,11 +21,6 @@ sudo -u orca pg_dump -Fc orca > XXX.dump
 sudo vi /etc/jma-receipt/db.conf
 DBENCODING="UTF-8"
 
-【ORCAサービス停止】
-sudo systemctl stop jma-receipt.service
-sudo /etc/init.d/jma-receipt stop
-sudo service jma-receipt stop
-
 【ORCAサービス状況確認】
 sudo systemctl status jma-receipt.service
 
