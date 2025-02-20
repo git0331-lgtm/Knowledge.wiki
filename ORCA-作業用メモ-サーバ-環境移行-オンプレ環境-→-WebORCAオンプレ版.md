@@ -8,9 +8,6 @@
 【更新作業】
 プログラム更新・マスタ更新・プラグイン更新
 
-【バックアップ】
-sudo -u orca pg_dump -Fc orca > XXX.dump
-
 【ORCAサービス停止】
 sudo systemctl stop jma-receipt-weborca.service
 sudo systemctl stop jma-receipt.service
@@ -20,6 +17,9 @@ sudo service jma-receipt stopp
 【ORCAサービス状況確認】
 sudo systemctl status jma-receipt-weborca.service
 sudo systemctl status jma-receipt.service
+
+【バックアップ】
+sudo -u orca pg_dump -Fc orca > XXX.dump
 
 
 --- 移行先サーバ ---
