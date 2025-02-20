@@ -1,3 +1,4 @@
+```csharp
 cd /tmp/
 sudo -u postgres /usr/lib/postgresql/12/bin/pg_ctl promote -D /var/lib/postgresql/12/main/
 
