@@ -1,7 +1,7 @@
 ```csharp
 cd /tmp/
-sudo rm -rf /var/lib/postgresql/12/main
-sudo -u postgres pg_basebackup -R -h 192.168.56.101 -p 5432 -U replication -D /var/lib/postgresql/12/main/ -W
+sudo rm -rf /var/lib/postgresql/14/main
+sudo -u postgres pg_basebackup -R -h 192.168.5.45 -p 5432 -U replication -D /var/lib/postgresql/14/main/ -W
 Password:
 
 pg_basebackupオプション :
