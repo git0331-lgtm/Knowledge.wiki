@@ -44,7 +44,7 @@ sudo weborca-install -l
 【ORCAサービス起動】
 sudo systemctl start jma-receipt-weborca.service
 
-【更新作業】
+【更新】
 マスタ更新・プラグイン更新
 
 【スキーマチェック】
@@ -119,7 +119,8 @@ sudo systemctl restart jma-receipt-weborca.service
 当日 : 
 当月 : 
 
-【マスタ更新】
+【更新】
+マスタ更新
 
 --- スタンバイサーバ ---
 
