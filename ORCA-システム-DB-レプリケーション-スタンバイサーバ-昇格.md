@@ -25,6 +25,7 @@ hot_standby = on
 #max_wal_senders = 2
 #hot_standby = on 
 
+
 ・主サーバ
 cd ~ && sudo vi /etc/postgresql/10/main/postgresql.conf
 
