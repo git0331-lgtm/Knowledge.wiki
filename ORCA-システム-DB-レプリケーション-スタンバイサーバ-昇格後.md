@@ -18,7 +18,7 @@ listen_addresses = '*'
 #wal_keep_size = 512 (postgresql ver14以降で設定)
 max_wal_size = 1GB 
 min_wal_size = 80MB 
-
+#wal_level = replica
 
 ・スタンバイサーバ
 max_wal_senders = 2
