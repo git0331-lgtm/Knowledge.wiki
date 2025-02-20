@@ -9,7 +9,6 @@
       * [JPNコード更新不可 医事業務押せない](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-JPN%E3%82%B3%E3%83%BC%E3%83%89%E6%9B%B4%E6%96%B0%E4%B8%8D%E5%8F%AF-%E5%8C%BB%E4%BA%8B%E6%A5%AD%E5%8B%99%E6%8A%BC%E3%81%9B%E3%81%AA%E3%81%84)
       * [ORCAMOクライアント プレビュー不可](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-ORCAMO%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88-%E3%83%97%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E4%B8%8D%E5%8F%AF)
     * [作業コピペ用]
-      * [ORCA5.2バージョンアップ](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-ORCA5.2%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E3%82%A2%E3%83%83%E3%83%97)
       * [公費・保険者番号テーブル更新・取得](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E5%85%AC%E8%B2%BB-%E4%BF%9D%E9%99%BA%E8%80%85%E7%95%AA%E5%8F%B7%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB)
       * [文字コード変換 Ubuntu20 変換後シングル運用](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-Ubuntu20-%E6%96%87%E5%AD%97%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%89%E6%8F%9B-%E5%A4%89%E6%8F%9B%E5%BE%8C%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%AB%E9%81%8B%E7%94%A8)
       * [文字コード変換 Ubuntu20 変換後主従運用](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-Ubuntu20-%E6%96%87%E5%AD%97%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%89%E6%8F%9B-%E5%A4%89%E6%8F%9B%E5%BE%8C%E4%B8%BB%E5%BE%93%E9%81%8B%E7%94%A8)
