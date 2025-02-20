@@ -11,7 +11,7 @@
           * [postgresql.conf](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%83%9E%E3%82%B9%E3%82%BF%E3%82%B5%E3%83%BC%E3%83%90-postgresql.conf)
           * [pg_hba.conf](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%83%9E%E3%82%B9%E3%82%BF%E3%82%B5%E3%83%BC%E3%83%90-pg_hba.conf)
         * [スタンバイサーバ]
-          * [postgresql.conf]()
+          * [postgresql.conf](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%90%E3%82%A4%E3%82%B5%E3%83%BC%E3%83%90-postgresql.conf)
       * [コマンド](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-DB-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)
     * [不具合]
       * [プレビュー不可](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-%E4%B8%8D%E5%85%B7%E5%90%88-%E3%83%97%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E4%B8%8D%E5%8F%AF)
