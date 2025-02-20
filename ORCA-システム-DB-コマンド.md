@@ -1,14 +1,4 @@
 ```csharp
-【最終適用されたWALトランザクションタイムスタンプ取得】
-sudo -u postgres psql -c "SELECT pg_last_xact_replay_timestamp();" 
-
-sudoオプション :
--u 実行ユーザ指定
-
-psqlオプション :
--c 指定クエリ実行
-
-
 【合計データ数】
 psql orca -t -A -F ',' -c "SELECT pg_class.relname, pg_class.reltuples FROM pg_stat_user_tables INNER JOIN pg_class ON pg_stat_user_tables.relname = pg_class.relname ORDER BY pg_class.reltuples DESC" > orca.txt
 awk -F '[^0-9]+' '{for(i=1;i<=NF;i++){if($i!="")print $i}}' orca.txt | awk '{s += $1} END {print s}'
