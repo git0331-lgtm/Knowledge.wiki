@@ -1,6 +1,6 @@
 ```csharp
 cd /tmp/
-sudo -u postgres /usr/lib/postgresql/12/bin/pg_ctl promote -D /var/lib/postgresql/12/main/
+sudo -u postgres /usr/lib/postgresql/14/bin/pg_ctl promote -D /var/lib/postgresql/14/main/
 
 pg_ctlコマンド :
 PostgreSQL の管理コマンド
@@ -15,7 +15,7 @@ promoteサブコマンドオプション :
 【昇格後、スタンドアロン運用に適した設定変更】- 任意
 
 ・従サーバ
-cd ~ && sudo vi /etc/postgresql/10/main/postgresql.conf
+cd ~ && sudo vi /etc/postgresql/14/main/postgresql.conf
 
 max_wal_senders = 2
 hot_standby = on
@@ -27,7 +27,7 @@ hot_standby = on
 
 
 ・主サーバ
-cd ~ && sudo vi /etc/postgresql/10/main/postgresql.conf
+cd ~ && sudo vi /etc/postgresql/14/main/postgresql.conf
 
 listen_addresses = '*'
 max_wal_senders = 2
