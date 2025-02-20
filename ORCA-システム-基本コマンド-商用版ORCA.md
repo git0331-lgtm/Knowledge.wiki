@@ -6,7 +6,7 @@ sudo systemctl stop jma-receipt
 sudo systemctl start jma-receipt
 再起動
 sudo systemctl restart jma-receipt
-起動状況確認
+状態
 sudo systemctl status jma-receipt
 
 【claimサービス】
@@ -20,7 +20,7 @@ sudo systemctl stop jma-receipt-pusher
 sudo systemctl start jma-receipt-pusher
 再起動
 sudo systemctl restart jma-receipt-pusher
-起動状況確認
+状態
 sudo systemctl status jma-receipt-weborca
 ps aux | grep pusher
 
