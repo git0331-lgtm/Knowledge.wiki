@@ -53,6 +53,7 @@ wget https://ftp.orca.med.or.jp/pub/etc/jma-receipt-dbscmchk.tgz
 tar xvzf jma-receipt-dbscmchk.tgz && cd jma-receipt-dbscmchk
 sudo bash jma-receipt-dbscmchk.sh
 
+
 【同期設定】
 
 --- マスタサーバ ---
