@@ -1,4 +1,8 @@
 ```csharp
+【患者数確認】
+当日 : 
+当月 : 
+
 【設定ファイル】
 sudo vi /etc/jma-receipt/db.conf
 DBENCODING="UTF-8"
