@@ -10,6 +10,10 @@
 領収書
 ？
 
+？ 実行モジュール配置場所
+/opt/jma/weborca/site-lib/
+
+
 【移行手順】
 1．ORCA(1031)で使用状況を確認
 
@@ -26,7 +30,3 @@ sudo - orca /opt/jma/weborca/app/scripts/allways/site-upgrade.sh
 
 5．ORCAサービス再起動
 sudo systemctl restart jma-receipt
-
-
-？ 実行モジュール配置場所
-/opt/jma/weborca/site-lib/
