@@ -1,6 +1,6 @@
 * [[ORCA]]
   * [システム]
-    * [基本コマンド]
+    * [コマンド]
       * [WebORCAオンプレ版](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-WebORCA%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E7%89%88-%E5%9F%BA%E6%9C%AC%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)
       * [商用版ORCA](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E5%95%86%E7%94%A8%E7%89%88ORCA-%E5%9F%BA%E6%9C%AC%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)
     * [データベース]
