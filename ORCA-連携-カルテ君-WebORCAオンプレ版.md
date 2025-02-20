@@ -1,5 +1,5 @@
 ```csharp
-【保険証リーダ「カルテくんⅢ」接続方法】
+【保険証リーダ「カルテくんⅢ」】
 設定画面を開いて「オンプレWebORCAを使用する」にチェックを入れる
 https://www.autex.co.jp/support/weborcaconnect.pdf
 
