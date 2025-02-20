@@ -1,13 +1,13 @@
 ```csharp
 【WebORCAサービス】
 停止
-sudo systemctl stop jma-receipt-weborca
+sudo systemctl stop jma-receipt-weborca.service
 起動
-sudo systemctl start jma-receipt-weborca
+sudo systemctl start jma-receipt-weborca.service
 再起動
-sudo systemctl restart jma-receipt-weborca
+sudo systemctl restart jma-receipt-weborca.service
 起動状況確認
-sudo systemctl status jma-receipt-weborca
+sudo systemctl status jma-receipt-weborca.service
 
 
 【claimサービス】
