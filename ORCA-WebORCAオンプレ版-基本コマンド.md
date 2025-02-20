@@ -20,6 +20,10 @@ sudo systemctl restart claim.service
 起動状況確認
 sudo systemctl status claim.service
 
+※ポート番号を変更
+/etc/jma-receipt/jma-receipt.env
+CLAIM_PORT=XXX
+
 
 【jma-receipt-pusher】
 pusher機能はWebORCAサービスに内包
