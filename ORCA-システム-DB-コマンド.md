@@ -1,13 +1,13 @@
 ```csharp
-同期確認(従サーバ実行)
+【最終適用されたWALトランザクションタイムスタンプ取得】
 sudo -u postgres psql -c "SELECT pg_last_xact_replay_timestamp();" 
 
 
-合計データ数
+【合計データ数】
 psql orca -t -A -F ',' -c "SELECT pg_class.relname, pg_class.reltuples FROM pg_stat_user_tables INNER JOIN pg_class ON pg_stat_user_tables.relname = pg_class.relname ORDER BY pg_class.reltuples DESC" > orca.txt
 awk -F '[^0-9]+' '{for(i=1;i<=NF;i++){if($i!="")print $i}}' orca.txt | awk '{s += $1} END {print s}'
 
-テーブル一覧・各データ数・合計データ数
+【テーブル一覧・各データ数・合計データ数】
 psql orca -t -A -F ',' -c "SELECT pg_class.relname, pg_class.reltuples FROM pg_stat_user_tables INNER JOIN pg_class ON pg_stat_user_tables.relname = pg_class.relname ORDER BY pg_class.reltuples DESC" > orca.txt
 awk -F ',' 'BEGIN {sum=0} {printf "%s : %s\n", $1, $2; sum += $2} END {print "合計 : " sum}' orca.txt
 
@@ -26,11 +26,11 @@ BEGIN {sum=0}	                         初期化部分で sum を 0 に設定
 END {print "合計 : " sum}	         最後に合計値を表示
 
 
-スキーマのみバックアップ
+【スキーマのみバックアップ】
 pg_dump -t -s [テーブル名] [DB名] > [ファイル.sql]
 ex. pg_dump -t -s TBL_HKNNUM orca > TBL_HKNNUM_schema.sql
 
-スキーマとデータをバックアップ
+【スキーマとデータをバックアップ】
 pg_dump -t [テーブル名] [DB名] > [ファイル.sql]
 ex. pg_dump -t TBL_HKNNUM orca > TBL_HKNNUM.sql
 
@@ -39,7 +39,7 @@ pg_dumpオプション :
 -s スキーマ(テーブル構造)のみ
 
 
-リストア
+【リストア】
 psql -d -e [DB名] < [ファイル.sql]
 ex. psql -d -e orca < TBL_HKNNUM.sql
 
