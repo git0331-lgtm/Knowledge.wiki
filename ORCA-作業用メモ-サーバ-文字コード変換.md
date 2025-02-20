@@ -3,15 +3,27 @@
 当日 : 
 当月 : 
 
+【更新作業】
+プログラム更新・マスタ更新・プラグイン更新
+
+【スキーマチェック】
+cd /tmp && rm -f jma-receipt-dbscmchk.tgz && rm -rf jma-receipt-dbscmchk && wget https://ftp.orca.med.or.jp/pub/etc/jma-receipt-dbscmchk.tgz && tar xvzf jma-receipt-dbscmchk.tgz && cd jma-receipt-dbscmchk && sudo bash jma-receipt-dbscmchk.sh && cd
+
+【ORCAサービス停止】
+sudo systemctl stop jma-receipt.service
+sudo /etc/init.d/jma-receipt stop
+sudo service jma-receipt stop
+
+【バックアップ】
+sudo -u orca pg_dump -Fc orca > XXX.dump
+
 【設定ファイル】
 sudo vi /etc/jma-receipt/db.conf
 DBENCODING="UTF-8"
 
 【ORCAサービス停止】
 sudo systemctl stop jma-receipt.service
-or
 sudo /etc/init.d/jma-receipt stop
-or
 sudo service jma-receipt stop
 
 【ORCAサービス状況確認】
@@ -38,15 +50,10 @@ autovacuum = off            # Enable autovacuum subprocess?  'on'
 
 【postgresql再起動】
 sudo systemctl restart postgresql.service
-or
 sudo /etc/init.d/postgresql restart
-or
 sudo service postgresql restart
 
-【ORCAサービス状況確認】
-sudo systemctl status jma-receipt.service
-
-【ORCADBにアクセス確認】
+【ORCADBアクセス確認】
 psql -d postgres -x -c "SELECT * FROM pg_stat_activity WHERE datname = 'orca';"
 
 【文字コード変換】
@@ -61,22 +68,16 @@ autovacuum = off            # Enable autovacuum subprocess?  'on'
 
 【postgresql再起動】
 sudo systemctl restart postgresql.service
-or
 sudo /etc/init.d/postgresql restart
-or
 sudo service postgresql restart
 
 【ORCA再起動】
 sudo systemctl restart jma-receipt.service
-or
 sudo /etc/init.d/jma-receipt restart
-or
 sudo service jma-receipt restart
 
 【更新作業】
-プログラム更新
-マスタ更新
-プラグイン更新
+プログラム更新・マスタ更新・プラグイン更新
 
 【スキーマチェック】
 cd /tmp && rm -f jma-receipt-dbscmchk.tgz && rm -rf jma-receipt-dbscmchk && wget https://ftp.orca.med.or.jp/pub/etc/jma-receipt-dbscmchk.tgz && tar xvzf jma-receipt-dbscmchk.tgz && cd jma-receipt-dbscmchk && sudo bash jma-receipt-dbscmchk.sh && cd
