@@ -32,7 +32,6 @@
         * [WebORCAオンプレ版](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%80%A3%E6%90%BA-%E3%82%AB%E3%83%AB%E3%83%86%E5%90%9B-WebORCA%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E7%89%88)
   * [作業用メモ]
     * [サーバ]
-      * [文字コード変換](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%83%A1%E3%83%A2-%E3%82%B5%E3%83%BC%E3%83%90-%E6%96%87%E5%AD%97%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%89%E6%8F%9B)
       * [環境移行]
         * [オンプレ環境 → WebORCAオンプレ版](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%83%A1%E3%83%A2-%E3%82%B5%E3%83%BC%E3%83%90-%E7%92%B0%E5%A2%83%E7%A7%BB%E8%A1%8C-%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E7%92%B0%E5%A2%83-%E2%86%92-WebORCA%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E7%89%88)
         * [オンプレ環境 → WebORCAクラウド](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%83%A1%E3%83%A2-%E3%82%B5%E3%83%BC%E3%83%90-%E7%92%B0%E5%A2%83%E7%A7%BB%E8%A1%8C-%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E7%92%B0%E5%A2%83-%E2%86%92-WebORCA%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89)
@@ -44,6 +43,7 @@
         * [WebORCAオンプレ版](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%83%A1%E3%83%A2-%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88-%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97-WebORCA%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E7%89%88)
         * [WebORCAクラウド](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%83%A1%E3%83%A2-%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88-%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97-WebORCA%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89)
     * [DB]
+      * [文字コード変換](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%83%A1%E3%83%A2-%E3%82%B5%E3%83%BC%E3%83%90-%E6%96%87%E5%AD%97%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%89%E6%8F%9B)
       * [データ移行]
         * [点数・セット・入力](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%83%A1%E3%83%A2-DB-%E3%83%87%E3%83%BC%E3%82%BF%E7%A7%BB%E8%A1%8C-%E7%82%B9%E6%95%B0%E3%83%BB%E3%82%BB%E3%83%83%E3%83%88%E3%83%BB%E5%85%A5%E5%8A%9B)
 
