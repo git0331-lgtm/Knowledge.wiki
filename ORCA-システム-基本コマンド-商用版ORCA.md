@@ -9,11 +9,8 @@ sudo systemctl restart jma-receipt
 起動状況確認
 sudo systemctl status jma-receipt
 
-
 【claimサービス】
-起動・停止設定
 sudo dpkg-reconfigure jma-receipt
-
 
 【jma-receipt-pusher】
 停止
@@ -32,7 +29,6 @@ pg_dump -O orca > XXX.back
 
 【バックアップ - dump形式】
 sudo -u orca pg_dump -Fc orca > XXX.dump
-
 
 【圧縮】
 tar -zcf XXX.tgz XXX.back
@@ -66,7 +62,6 @@ WARNING: errors ignored on restore: 1
 【DBセットアップ】
 sudo jma-setup
 
-
 【スキーマチェック】
 cd /tmp && rm -f jma-receipt-dbscmchk.tgz && rm -rf jma-receipt-dbscmchk
 wget https://ftp.orca.med.or.jp/pub/etc/jma-receipt-dbscmchk.tgz
@@ -81,6 +76,5 @@ sudo bash jma-receipt-dbscmchk.sh
 同期開始・停止設定
 sudo dpkg-reconfigure jma-receipt
 
-
-【全データ手動同期】
+【全データ同期】
 bash /usr/lib/jma-receipt/bin/jma-dbsync.sh -v -allsync
