@@ -4,7 +4,7 @@
 ID : u0000
 パスワード : 
 
-【患者数確認】
+【患者数】
 当日 : 
 当月 : 
 
@@ -17,7 +17,7 @@ sudo systemctl stop jma-receipt.service
 sudo /etc/init.d/jma-receipt stop
 sudo service jma-receipt stopp
 
-【ORCAサービス状況確認】
+【ORCAサービス状態】
 sudo systemctl status jma-receipt-weborca.service
 sudo systemctl status jma-receipt.service
 
@@ -57,7 +57,7 @@ sudo systemctl stop jma-receipt.service
 sudo /etc/init.d/jma-receipt stop
 sudo service jma-receipt stopp
 
-【ORCAサービス状況確認】
+【ORCAサービス状態】
 sudo systemctl status jma-receipt-weborca.service
 sudo systemctl status jma-receipt.service
 
