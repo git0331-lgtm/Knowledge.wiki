@@ -11,9 +11,10 @@ promoteサブコマンド :
 -D ディレクトリ指定
 
 
+
 【昇格後、スタンドアロン運用に適した設定変更】- 任意
 
-従サーバ
+・従サーバ
 cd ~ && sudo vi /etc/postgresql/10/main/postgresql.conf
 
 max_wal_senders = 2
@@ -24,8 +25,7 @@ hot_standby = on
 #max_wal_senders = 2
 #hot_standby = on 
 
-
-主サーバ
+・主サーバ
 cd ~ && sudo vi /etc/postgresql/10/main/postgresql.conf
 
 listen_addresses = '*'
