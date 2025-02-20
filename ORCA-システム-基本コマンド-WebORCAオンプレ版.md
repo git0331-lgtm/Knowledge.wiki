@@ -6,7 +6,7 @@ sudo systemctl stop jma-receipt-weborca.service
 sudo systemctl start jma-receipt-weborca.service
 再起動
 sudo systemctl restart jma-receipt-weborca.service
-起動状況確認
+状態
 sudo systemctl status jma-receipt-weborca.service
 
 【claimサービス】
@@ -16,7 +16,7 @@ sudo systemctl stop claim.service
 sudo systemctl start claim.service
 再起動
 sudo systemctl restart claim.service
-起動状況確認
+状態
 sudo systemctl status claim.service
 
 ※ /etc/jma-receipt/jma-receipt.env
