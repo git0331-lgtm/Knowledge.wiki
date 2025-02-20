@@ -15,7 +15,6 @@
         * [WebORCAオンプレ版](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-%E9%80%A3%E6%90%BA-%E3%82%AB%E3%83%AB%E3%83%86%E5%90%9B-WebORCA%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E7%89%88)
   * [その他]
       * [領収書バーコード](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%A0%98%E5%8F%8E%E6%9B%B8%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89)
-
   * [作業用コピペ]
     * [サーバ]
       * [文字コード変換]
