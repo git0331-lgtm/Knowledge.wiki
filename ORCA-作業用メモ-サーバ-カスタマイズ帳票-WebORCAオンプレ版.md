@@ -19,7 +19,7 @@
 
 3．2でコピーしたファイルを移行先に配置
 ※ 2で確認したパーミッションにする
-※ 基本的には更新されないように root:root にする
+※ 基本的には更新防止のため root:root にする
 
 4．コンパイル
 sudo - orca /opt/jma/weborca/app/scripts/allways/site-upgrade.sh
