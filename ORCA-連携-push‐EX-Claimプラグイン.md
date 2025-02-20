@@ -15,7 +15,7 @@ push-exchanger/plugin/claim.yml
 
 
 【config.yml】
-「ORCAサーバ接続に必要な情報」を記載
+ORCAサーバ接続に必要な情報 を記述
 ORCA公式資料 : [WebORCA push-exchanger設定サンプル](https://ftp.orca.med.or.jp/pub/data/weborca/weborca-pushexchangersettingsample-20220309.pdf)
 
 ※ 注意
@@ -26,7 +26,7 @@ api_key: にはWebORCA APIキーを入力
 
 
 【claim.yml】
-「claimデータ送信先情報」を記載
+claimデータ送信先情報 を記述
 
    各項目の設定事項 :
    --- 
