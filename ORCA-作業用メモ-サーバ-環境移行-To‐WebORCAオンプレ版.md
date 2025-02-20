@@ -14,7 +14,7 @@ sudo systemctl stop jma-receipt.service
 sudo /etc/init.d/jma-receipt stop
 sudo service jma-receipt stopp
 
-【ORCAサービス状況確認】
+【ORCAサービス状態】
 sudo systemctl status jma-receipt-weborca.service
 sudo systemctl status jma-receipt.service
 
