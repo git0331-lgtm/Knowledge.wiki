@@ -27,6 +27,8 @@ api_key: にはWebORCA APIキーを入力
 
 【claim.yml】
 claimデータ送信先情報 を記述
+9000 CLAIM接続情報 で 「1 する」と設定
+患者登録等で XMLファイル が作成され、指定した端末にclaimデータを送信
 
    各項目の設定事項 :
    --- 
@@ -57,19 +59,13 @@ claimデータ送信先情報 を記述
       :encoding: UTF-8
       :event: [accept,account]
 
-編集後、システム管理マスタ(9000 CLAIM接続情報)でCLAIM接続を「1 する」と 設定されている状態で患者登録等を行う
-XMLファイルが作成され、指定した端末にclaimデータが送信される
-
 
 【検証】
-XMLファイルが作成されたとしても、指定端末にclaimデータが送信されているとは限らない
-相手業者と動作確認をする前などにデータ送信の有無を確認する場合はポートを監視するなどの手段を用いる
+XMLファイルが作成されたとしても、指定端末にclaimデータ未送信の場合あり
+送信有無の確認はポート監視をする
 
-ex.検証端末OSがlinuxの場合(Ubuntu,Redhat等)
-$ sudo tcpdump -nn -i eth0(NIC名) host IPアドレス(push-exchangerインストール端末) and tcp port 9999
-    
-  または
-　　
-$ sudo nc -lp 9999
+sudo tcpdump -nn -i eth0(NIC名) host IPアドレス(push-exchangerインストール端末) and tcp port 9999　
+sudo nc -lp 9999
 
-※ファイアウォールが設定されている場合は特定のポートを開放するか、ファイアウォールをOFFにする
+※ファイアウォール有効の場合
+特定のポートを開放 or ファイアウォールをOFF
