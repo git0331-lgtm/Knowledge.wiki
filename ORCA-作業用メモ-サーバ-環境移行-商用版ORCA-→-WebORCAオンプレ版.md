@@ -5,7 +5,7 @@ sudo -u orca pg_dump -Fc orca > XXX.dump
 【リストア】
 sudo systemctl stop jma-receipt-weborca
 
-sudo cp -p MNW_20240417.dump /tmp/
+sudo cp -p XXX.dump /tmp/
 /opt/jma/weborca/app/bin/onpre_db_import.sh /tmp/MNW_20240417.dump
 (ログ出力先 : /tmp/jma-receipt_db_check.log ・/tmp/onpre_db_import/)
 
@@ -25,6 +25,8 @@ cd /tmp/ && sudo -u postgres psql -c "CREATE USER replication WITH PASSWORD 'pas
 sudo vi /etc/postgresql/14/main/postgresql.conf
 listen_addresses = '*'
 max_wal_senders = 2
+wal_keep_segments = 32 (postgresql ver12までの設定)
+wal_keep_size = 512 (postgresql ver14以降で設定)
 max_wal_size = 1GB
 min_wal_size = 80MB
 wal_level = replica
