@@ -5,7 +5,6 @@
 3. CLAIM 情報を CLAIM XML テンプレートに埋め込み CLAIM XML を作成
 4. CLAIM XML を CLAIM 受信サーバ(電子カルテなどの連携機器)に送信
 
-
 【必要なプログラム】
 push-exchanger(Ver 0.0.27)
 
@@ -56,7 +55,6 @@ claimデータ送信先情報 を記述
       :port: 9999
       :encoding: UTF-8
       :event: [accept,account]
-
 
 【検証】
 XMLファイルが作成されたとしても、指定端末にclaimデータ未送信の場合あり
