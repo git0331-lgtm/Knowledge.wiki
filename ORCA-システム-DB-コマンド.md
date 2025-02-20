@@ -2,6 +2,12 @@
 【最終適用されたWALトランザクションタイムスタンプ取得】
 sudo -u postgres psql -c "SELECT pg_last_xact_replay_timestamp();" 
 
+sudoオプション :
+-u 実行ユーザ指定
+
+psqlオプション :
+-c 指定クエリ実行
+
 
 【合計データ数】
 psql orca -t -A -F ',' -c "SELECT pg_class.relname, pg_class.reltuples FROM pg_stat_user_tables INNER JOIN pg_class ON pg_stat_user_tables.relname = pg_class.relname ORDER BY pg_class.reltuples DESC" > orca.txt
@@ -15,7 +21,7 @@ psqlオプション :
 -t ヘッダー・フッター非表示
 -A 余分なスペース削除
 -F フィールド区切り文字指定(デフォルトはスペース)
--c 指定したSQLを実行
+-c 指定クエリを実行
 
 awkオプション : 
 -F '[^0-9]+'	                         数字以外を区切り文字に指定
