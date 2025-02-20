@@ -25,12 +25,16 @@ sudo /etc/init.d/jma-receipt restart
 ・postgresql.confの編集
 cd ~ && sudo vi /etc/postgresql/10/main/postgresql.conf
 
-wal_keep_segments = 32
+listen_addresses = '*'
+max_wal_senders = 2
+wal_keep_segments = 32 (postgresql ver12までの設定)
+wal_keep_size = 512 (postgresql ver14以降で設定)
 max_wal_size = 1GB
 min_wal_size = 80MB
 wal_level = replica
 ↓
-#wal_keep_segments = 32 
+#wal_keep_segments = 32  (postgresql ver12までの設定)
+#wal_keep_size = 512 (postgresql ver14以降で設定)
 #max_wal_size = 1GB
 #min_wal_size = 80MB
 #wal_level = replica
