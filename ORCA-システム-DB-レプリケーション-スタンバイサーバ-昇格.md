@@ -14,6 +14,7 @@ promoteサブコマンドオプション :
 
 
 ※昇格後、スタンドアロン運用に適した設定変更 - 任意
+
 ・従サーバ
 cd ~ && sudo vi /etc/postgresql/14/main/postgresql.conf
 
