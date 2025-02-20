@@ -14,15 +14,15 @@ sudo systemctl stop jma-receipt.service
 sudo /etc/init.d/jma-receipt stop
 sudo service jma-receipt stop
 
+【ORCAサービス状況確認】
+sudo systemctl status jma-receipt.service
+
 【バックアップ】
 sudo -u orca pg_dump -Fc orca > XXX.dump
 
 【設定ファイル】
 sudo vi /etc/jma-receipt/db.conf
 DBENCODING="UTF-8"
-
-【ORCAサービス状況確認】
-sudo systemctl status jma-receipt.service
 
 【不正文字チェック】
 sudo -u orca psql orca -c "delete from monbatch_clog ;"
