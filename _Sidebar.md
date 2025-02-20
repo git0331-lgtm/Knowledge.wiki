@@ -23,6 +23,7 @@
     * [不具合]
       * [プレビュー不可](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-%E4%B8%8D%E5%85%B7%E5%90%88-%E3%83%97%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E4%B8%8D%E5%8F%AF)
     * [その他]
+      * [パッチ適用](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-%E3%81%9D%E3%81%AE%E4%BB%96-%E3%83%91%E3%83%83%E3%83%81%E9%81%A9%E7%94%A8)
       * [領収書バーコード](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-%E3%81%9D%E3%81%AE%E4%BB%96-%E9%A0%98%E5%8F%8E%E6%9B%B8%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89)
   * [連携]
       * [Claim連携]
