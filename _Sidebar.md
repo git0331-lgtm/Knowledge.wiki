@@ -1,10 +1,10 @@
 * [[ORCA]]
   * [システム]
-    * [コマンド]
+    * [基本コマンド]
       * [WebORCAオンプレ版](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-WebORCA%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E7%89%88-%E5%9F%BA%E6%9C%AC%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)
       * [商用版ORCA](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E5%95%86%E7%94%A8%E7%89%88ORCA-%E5%9F%BA%E6%9C%AC%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)
     * [データベース]
-      * [主要テーブル情報](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E7%82%B9%E6%95%B0%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BB%E5%85%A5%E5%8A%9B%E3%82%B3%E3%83%BC%E3%83%89%E3%83%BB%E3%82%BB%E3%83%83%E3%83%88%E7%A7%BB%E8%A1%8C)
+      * [主要テーブル情報](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-DB-%E4%B8%BB%E8%A6%81%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E6%83%85%E5%A0%B1)
       * [コマンド](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-DB-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)
       * [作業用コピペ]
         * [移行(点数・セット・入力)](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E7%82%B9%E6%95%B0%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BB%E5%85%A5%E5%8A%9B%E3%82%B3%E3%83%BC%E3%83%89%E3%83%BB%E3%82%BB%E3%83%83%E3%83%88%E7%A7%BB%E8%A1%8C)
