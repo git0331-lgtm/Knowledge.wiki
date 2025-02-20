@@ -19,7 +19,7 @@ wget https://ftp.orca.med.or.jp/pub/etc/jma-receipt-dbscmchk.tgz && tar xvzf jma
 sudo bash jma-receipt-dbscmchk.sh
 
 【同期】
-[主サーバ]
+主サーバ
 cd /tmp/ && sudo -u postgres psql -c "CREATE USER replication WITH PASSWORD 'password' REPLICATION;" && cd ~
 
 sudo vi /etc/postgresql/14/main/postgresql.conf
@@ -34,7 +34,7 @@ host    replication     all             192.168.5.50/32       md5
 
 sudo systemctl restart postgresql 
 
-[従サーバ]
+従サーバ
 sudo vi /etc/postgresql/14/main/postgresql.conf
 max_wal_senders = 2
 hot_standby = on
@@ -48,14 +48,14 @@ sudo -u postgres pg_basebackup -R -h 192.168.5.45 -p 5432 -U replication -D /var
 sudo systemctl restart postgresql
 sudo systemctl restart jma-receipt-weborca
 
-[同期確認]
-・主サーバ
+【同期確認】
+主サーバ
 cd /tmp/ && sudo -u postgres psql -c "SELECT * FROM pg_stat_replication;"
 
-・従サーバ
+従サーバ
 cd /tmp && sudo -u postgres psql -c "SELECT pg_last_xact_replay_timestamp();"
 cd /tmp && sudo -u orca psql -Aqntc "SELECT pid from pg_stat_wal_receiver;"
 
-・表示
+表示
 WebORCAオンプレ版 ：「ログインに失敗しました」が表示
 MONTSUQI版オンプレ：「従サーバに接続しています」が表示
