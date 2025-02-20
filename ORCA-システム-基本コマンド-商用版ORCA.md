@@ -82,5 +82,5 @@ sudo bash jma-receipt-dbscmchk.sh
 sudo dpkg-reconfigure jma-receipt
 
 
-【主従同期コマンド】
+【全データ手動同期】
 bash /usr/lib/jma-receipt/bin/jma-dbsync.sh -v -allsync
