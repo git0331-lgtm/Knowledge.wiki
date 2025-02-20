@@ -9,8 +9,13 @@ DBENCODING="UTF-8"
 
 【ORCAサービス停止】
 sudo systemctl stop jma-receipt.service
-sudo service jma-receipt stop
+or
 sudo /etc/init.d/jma-receipt stop
+or
+sudo service jma-receipt stop
+
+【ORCAサービス状況確認】
+sudo systemctl status jma-receipt.service
 
 【不正文字チェック】
 sudo -u orca psql orca -c "delete from monbatch_clog ;"
@@ -32,8 +37,10 @@ sudo vi /etc/postgresql/10/main/postgresql.conf
 autovacuum = off            # Enable autovacuum subprocess?  'on' 
 
 【postgresql再起動】
-sudo /etc/init.d/postgresql restart
 sudo systemctl restart postgresql.service
+or
+sudo /etc/init.d/postgresql restart
+or
 sudo service postgresql restart
 
 【ORCAサービス状況確認】
@@ -53,14 +60,18 @@ autovacuum = off            # Enable autovacuum subprocess?  'on'
 #autovacuum = on          # Enable autovacuum subprocess?  'on' 
 
 【postgresql再起動】
-sudo /etc/init.d/postgresql restart
 sudo systemctl restart postgresql.service
+or
+sudo /etc/init.d/postgresql restart
+or
 sudo service postgresql restart
 
 【ORCA再起動】
 sudo systemctl restart jma-receipt.service
-sudo service jma-receipt restart
+or
 sudo /etc/init.d/jma-receipt restart
+or
+sudo service jma-receipt restart
 
 【更新作業】
 プログラム更新
