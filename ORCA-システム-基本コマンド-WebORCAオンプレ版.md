@@ -19,8 +19,7 @@ sudo systemctl restart claim.service
 起動状況確認
 sudo systemctl status claim.service
 
-※ポート変更
-/etc/jma-receipt/jma-receipt.env
+※ /etc/jma-receipt/jma-receipt.env
 CLAIM_PORT=XXX
 
 【jma-receipt-pusher】
