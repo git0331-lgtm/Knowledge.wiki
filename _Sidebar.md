@@ -3,15 +3,15 @@
     * [基本コマンド]
       * [WebORCAオンプレ版](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E5%9F%BA%E6%9C%AC%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-WebORCA%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E7%89%88)
       * [商用版ORCA](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E5%9F%BA%E6%9C%AC%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-%E5%95%86%E7%94%A8%E7%89%88ORCA)
-    * [サーバ]
-      * [作業用コピペ]
+    * [作業用コピペ]
+      * [サーバ]
         * [文字コード変換]
           * [変換後シングル運用](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-Ubuntu20-%E6%96%87%E5%AD%97%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%89%E6%8F%9B-%E5%A4%89%E6%8F%9B%E5%BE%8C%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%AB%E9%81%8B%E7%94%A8)
           * [変換後マルチ運用](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-Ubuntu20-%E6%96%87%E5%AD%97%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%89%E6%8F%9B-%E5%A4%89%E6%8F%9B%E5%BE%8C%E4%B8%BB%E5%BE%93%E9%81%8B%E7%94%A8)
-    * [クライアント]
-      * [作業用コピペ]
-        * [WebORCAクラウド](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-WebORCA%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89-%E3%83%87%E3%83%BC%E3%82%BF%E7%A7%BB%E8%A1%8C~%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E8%A8%AD%E5%AE%9A)
-        * [WebORCAオンプレ版](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-WebORCA%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E7%89%88-%E3%83%87%E3%83%BC%E3%82%BF%E7%A7%BB%E8%A1%8C~%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E8%A8%AD%E5%AE%9A)
+      * [クライアント]
+        * [クライアント設定]
+          * [WebORCAクラウド](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-WebORCA%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89-%E3%83%87%E3%83%BC%E3%82%BF%E7%A7%BB%E8%A1%8C~%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E8%A8%AD%E5%AE%9A)
+          * [WebORCAオンプレ版](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-WebORCA%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E7%89%88-%E3%83%87%E3%83%BC%E3%82%BF%E7%A7%BB%E8%A1%8C~%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E8%A8%AD%E5%AE%9A)
     * [DB]
       * [主要テーブル情報](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-DB-%E4%B8%BB%E8%A6%81%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E6%83%85%E5%A0%B1)
       * [コマンド](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-DB-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)
