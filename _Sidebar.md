@@ -8,6 +8,11 @@
       * [コマンド](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-DB-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)
     * [不具合]
       * [プレビュー不可](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-%E4%B8%8D%E5%85%B7%E5%90%88-%E3%83%97%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E4%B8%8D%E5%8F%AF)
+  * [その他]
+    * [カスタマイズ帳票](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E5%B8%B3%E7%A5%A8)
+    * [push‐exchanger CLAIMプラグイン](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-push%E2%80%90exchanger-CLAIM%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3)
+    * [領収書バーコード](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%A0%98%E5%8F%8E%E6%9B%B8%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89)
+    * [WebORCAクラウド カルテ君](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-WebORCA%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89-%E3%82%AB%E3%83%AB%E3%83%86%E5%90%9B)
     * [作業用コピペ]
       * [サーバ]
         * [文字コード変換]
@@ -20,11 +25,6 @@
       * [DB]
         * [データ移行]
           * [点数・セット・入力](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%82%B3%E3%83%94%E3%83%9A-DB-%E7%82%B9%E6%95%B0%E3%83%BB%E3%82%BB%E3%83%83%E3%83%88%E3%83%BB%E5%85%A5%E5%8A%9B)
-  * [その他]
-    * [カスタマイズ帳票](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E5%B8%B3%E7%A5%A8)
-    * [push‐exchanger CLAIMプラグイン](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-push%E2%80%90exchanger-CLAIM%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3)
-    * [領収書バーコード](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%A0%98%E5%8F%8E%E6%9B%B8%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89)
-    * [WebORCAクラウド カルテ君](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-WebORCA%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89-%E3%82%AB%E3%83%AB%E3%83%86%E5%90%9B)
 
 * [[医療DX]]
   * [オンライン資格確認]
