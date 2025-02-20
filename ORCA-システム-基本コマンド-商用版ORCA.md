@@ -10,6 +10,7 @@ sudo systemctl restart jma-receipt
 sudo systemctl status jma-receipt
 
 【claimサービス】
+起動・停止
 sudo dpkg-reconfigure jma-receipt
 
 【jma-receipt-pusher】
@@ -73,7 +74,7 @@ sudo bash jma-receipt-dbscmchk.sh
 設定ファイル
 /etc/jma-receipt/dbgroup.inc
 
-同期開始・停止
+起動・停止
 sudo dpkg-reconfigure jma-receipt
 
 【全データ同期】
