@@ -2,9 +2,12 @@
 【バックアップ】
 sudo -u orca pg_dump -Fc orca > XXX.dump
 
-【リストア】
+【ORCAサービス停止】
+sudo systemctl stop jma-receipt
+or
 sudo systemctl stop jma-receipt-weborca
 
+【リストア】
 sudo cp -p XXX.dump /tmp/
 /opt/jma/weborca/app/bin/onpre_db_import.sh /tmp/MNW_20240417.dump
 (ログ出力先 : /tmp/jma-receipt_db_check.log ・/tmp/onpre_db_import/)
