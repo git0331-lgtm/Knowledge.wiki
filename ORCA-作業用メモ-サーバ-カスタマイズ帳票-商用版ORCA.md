@@ -19,7 +19,7 @@
 
 3．2でコピーしたファイルを移行先に配置
 ※ 2で確認したパーミッションにする
-※ 基本的には更新されないように root:root にする
+※ 更新防止のため、基本的には root:root
 
 4．コンパイル
 bash /usr/lib/site-jma-receipt/scripts/allways/site-upgrade.sh
