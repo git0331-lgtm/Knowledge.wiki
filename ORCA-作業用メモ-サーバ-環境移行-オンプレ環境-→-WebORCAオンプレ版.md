@@ -107,5 +107,21 @@ sudo systemctl restart postgresql
 【ORCAサービス再起動】
 sudo systemctl restart jma-receipt-weborca.service
 
-【確認】
+--- マスタサーバ ---
+
+【postgresql再起動】
+sudo systemctl restart postgresql
+
+【ORCAサービス再起動】
+sudo systemctl restart jma-receipt-weborca.service
+
+【患者数確認】
+当日 : 
+当月 : 
+
+【マスタ更新】
+
+--- スタンバイサーバ ---
+
+【同期確認】
 sudo -u postgres psql -c "SELECT pg_last_xact_replay_timestamp();" 
