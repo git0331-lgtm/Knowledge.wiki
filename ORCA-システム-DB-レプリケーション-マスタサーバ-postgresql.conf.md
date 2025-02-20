@@ -5,6 +5,7 @@ wal_keep_segments = 32 ・・・ レプリケーション維持のため、保�
 wal_keep_size = 512    ・・・ レプリケーション維持のため、保持するWAL合計サイズ(単位省略 = MB) (PostgreSQL 14以降)
 max_wal_size = 1GB     ・・・ PostgreSQLが使用するWAL全体の最大サイズ
 min_wal_size = 80M     ・・・ PostgreSQLが使用するWAL全体の最小サイズ
+wal_level = replica    ・・・ レプリケーション用のWAL記録
 
 ※ WALセグメント
 WALのファイル単位
