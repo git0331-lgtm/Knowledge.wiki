@@ -7,7 +7,10 @@
 プログラム更新・マスタ更新・プラグイン更新
 
 【スキーマチェック】
-cd /tmp && rm -f jma-receipt-dbscmchk.tgz && rm -rf jma-receipt-dbscmchk && wget https://ftp.orca.med.or.jp/pub/etc/jma-receipt-dbscmchk.tgz && tar xvzf jma-receipt-dbscmchk.tgz && cd jma-receipt-dbscmchk && sudo bash jma-receipt-dbscmchk.sh && cd
+cd /tmp && rm -f jma-receipt-dbscmchk.tgz && rm -rf jma-receipt-dbscmchk
+wget https://ftp.orca.med.or.jp/pub/etc/jma-receipt-dbscmchk.tgz
+tar xvzf jma-receipt-dbscmchk.tgz && cd jma-receipt-dbscmchk
+sudo bash jma-receipt-dbscmchk.sh
 
 【ORCAサービス停止】
 sudo systemctl stop jma-receipt.service
@@ -75,7 +78,10 @@ sudo service jma-receipt restart
 プログラム更新・マスタ更新・プラグイン更新
 
 【スキーマチェック】
-cd /tmp && rm -f jma-receipt-dbscmchk.tgz && rm -rf jma-receipt-dbscmchk && wget https://ftp.orca.med.or.jp/pub/etc/jma-receipt-dbscmchk.tgz && tar xvzf jma-receipt-dbscmchk.tgz && cd jma-receipt-dbscmchk && sudo bash jma-receipt-dbscmchk.sh && cd
+cd /tmp && rm -f jma-receipt-dbscmchk.tgz && rm -rf jma-receipt-dbscmchk
+wget https://ftp.orca.med.or.jp/pub/etc/jma-receipt-dbscmchk.tgz
+tar xvzf jma-receipt-dbscmchk.tgz && cd jma-receipt-dbscmchk
+sudo bash jma-receipt-dbscmchk.sh
 
 【患者数確認】
 当日 : 
