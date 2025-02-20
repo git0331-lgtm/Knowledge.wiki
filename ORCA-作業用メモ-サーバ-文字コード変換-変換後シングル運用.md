@@ -11,7 +11,7 @@ pg_dump -O orca > XXX-1_EUC-JP.back
 ・同期解除
 cd /tmp/ && sudo -u postgres /usr/lib/postgresql/10/bin/pg_ctl promote -D /var/lib/postgresql/10/main/ && cd
 
-・postgresql.confの編集(スタンドアロンに適した設定に変更)
+・postgresql.confの編集(スタンドアロンに適した設定に変更 - しなくても良い)
 cd ~ && sudo vi /etc/postgresql/10/main/postgresql.conf
 max_wal_senders = 2
 hot_standby = on
@@ -35,7 +35,7 @@ sudo service jma-receipt restart
 sudo /etc/init.d/jma-receipt restart
 
 ＊＊＊主サーバ＊＊＊
-・postgresql.confの編集(スタンドアロンに適した設定に変更)
+・postgresql.confの編集(スタンドアロンに適した設定に変更 - しなくても良い)
 cd ~ && sudo vi /etc/postgresql/10/main/postgresql.conf
 
 listen_addresses = '*'
