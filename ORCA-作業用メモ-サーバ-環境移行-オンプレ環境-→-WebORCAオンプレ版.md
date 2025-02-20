@@ -77,6 +77,7 @@ wal_level = replica
 
 【pg_hba.conf】
 sudo vi /etc/postgresql/14/main/pg_hba.conf
+
 host    replication     all             192.168.5.50/32       md5
 # host    all             all             all                   trust
 
