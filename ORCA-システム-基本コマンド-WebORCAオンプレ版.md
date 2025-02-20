@@ -30,9 +30,9 @@ pusher機能はWebORCAサービスに内包
 push-exchngerの接続先 : ws://サーバIP:8000/ws
 
 
-
 【バックアップ - dump形式】
 sudo -u orca pg_dump -Fc orca > XXX.dump
+
 
 【リストア】
 sudo cp -p XXX.dump /tmp/
@@ -45,6 +45,7 @@ sudo vi /etc/postgresql/バージョン番号/main/postgresql.conf
 
 【文字コード変換のみ】
 /opt/jma/weborca/app/bin/onpre_db_convert.sh
+
 
 【DBセットアップ】
 sudo /opt/jma/weborca/app/bin/jma-setup
