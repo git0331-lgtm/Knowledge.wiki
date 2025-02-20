@@ -1,6 +1,6 @@
 ```csharp
-psql -d -e [DB名] < [ファイル.sql]
-ex. psql -d -e orca < TBL_HKNNUM.sql
+psql -d -e [DB名] < [XXX.dump]
+ex. psql -d -e orca < TBL_HKNNUM.dump
 
 psqlオプション :
 -d DB指定
