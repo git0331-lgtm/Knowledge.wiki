@@ -64,9 +64,5 @@ sudo bash jma-receipt-dbscmchk.sh
 【プログラム更新】
 sudo weborca-install
 
-※ weborca-installをcronで定期実行 
-サポート回答 → 問題ない
-
-
 【バージョン確認】
 sudo weborca-install -l
