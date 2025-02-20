@@ -107,6 +107,7 @@ sudo systemctl restart postgresql
 【ORCAサービス再起動】
 sudo systemctl restart jma-receipt-weborca.service
 
+
 --- マスタサーバ ---
 
 【postgresql再起動】
@@ -121,6 +122,7 @@ sudo systemctl restart jma-receipt-weborca.service
 
 【更新】
 マスタ更新
+
 
 --- スタンバイサーバ ---
 
