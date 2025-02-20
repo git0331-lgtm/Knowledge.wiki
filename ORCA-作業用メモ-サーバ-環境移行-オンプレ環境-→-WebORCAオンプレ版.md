@@ -94,7 +94,7 @@ max_wal_senders = 2
 hot_standby = on
 
 【postgresql再起動】
-sudo systemctl stop postgresql 
+sudo systemctl restart postgresql 
 
 【初期化・開始】
 cd /tmp/
