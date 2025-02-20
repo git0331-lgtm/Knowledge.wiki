@@ -9,7 +9,6 @@
     * [不具合]
       * [プレビュー不可](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-%E4%B8%8D%E5%85%B7%E5%90%88-%E3%83%97%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E4%B8%8D%E5%8F%AF)
     * [その他]
-      * [カスタマイズ帳票](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E5%B8%B3%E7%A5%A8)
       * [push‐exchanger CLAIMプラグイン](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-push%E2%80%90exchanger-CLAIM%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3)
       * [領収書バーコード](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%A0%98%E5%8F%8E%E6%9B%B8%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89)
       * [WebORCAクラウド カルテ君](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-WebORCA%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89-%E3%82%AB%E3%83%AB%E3%83%86%E5%90%9B)
@@ -20,6 +19,7 @@
         * [変換後マルチ運用](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%82%B3%E3%83%94%E3%83%9A-%E3%82%B5%E3%83%BC%E3%83%90-%E6%96%87%E5%AD%97%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%89%E6%8F%9B-%E5%A4%89%E6%8F%9B%E5%BE%8C%E3%83%9E%E3%83%AB%E3%83%81%E9%81%8B%E7%94%A8)
       * [カスタマイズ帳票]
         * [商用版ORCA](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E5%B8%B3%E7%A5%A8-%E5%95%86%E7%94%A8%E7%89%88ORCA)
+        * [WebORCAオンプレ版](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%82%B3%E3%83%94%E3%83%9A-%E3%82%B5%E3%83%BC%E3%83%90-%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E5%B8%B3%E7%A5%A8-WebORCA%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E7%89%88)
     * [クライアント]
       * [セットアップ]
         * [WebORCAクラウド](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%82%B3%E3%83%94%E3%83%9A-%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88-%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97-WebORCA%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89)
