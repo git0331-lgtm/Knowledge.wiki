@@ -43,7 +43,6 @@ sudo vi /etc/postgresql/バージョン番号/main/postgresql.conf
 【文字コード変換のみ】
 /opt/jma/weborca/app/bin/onpre_db_convert.sh
 
-
 【DBセットアップ】
 sudo /opt/jma/weborca/app/bin/jma-setup
 
