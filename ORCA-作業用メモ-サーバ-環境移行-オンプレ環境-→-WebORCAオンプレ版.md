@@ -42,7 +42,7 @@ sudo weborca-install
 sudo weborca-install -l
 
 【ORCAサービス起動】
-sudo systemctl start jma-receipt-weborca
+sudo systemctl start jma-receipt-weborca.service
 
 【更新作業】
 マスタ更新・プラグイン更新
