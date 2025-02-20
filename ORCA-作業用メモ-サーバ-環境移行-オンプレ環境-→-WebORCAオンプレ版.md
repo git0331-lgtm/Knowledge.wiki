@@ -65,8 +65,8 @@ sudo vi /etc/postgresql/14/main/postgresql.conf
 
 listen_addresses = '*'
 max_wal_senders = 2
-wal_keep_segments = 32
-wal_keep_size = 512
+wal_keep_segments = 32 (PostgreSQL 12まで)
+wal_keep_size = 512    (PostgreSQL 14以降)
 max_wal_size = 1GB
 min_wal_size = 80M
 wal_level = replica
