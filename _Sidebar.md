@@ -14,7 +14,7 @@
         * [スタンバイサーバ]
           * [postgresql.conf](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%90%E3%82%A4%E3%82%B5%E3%83%BC%E3%83%90-postgresql.conf)
           * [初期化・開始](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%90%E3%82%A4%E3%82%B5%E3%83%BC%E3%83%90--%E5%88%9D%E6%9C%9F%E5%8C%96%E3%83%BB%E9%96%8B%E5%A7%8B)
-          * [確認]()
+          * [確認](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%90%E3%82%A4%E3%82%B5%E3%83%BC%E3%83%90-%E7%A2%BA%E8%AA%8D)
           * [昇格](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%90%E3%82%A4%E3%82%B5%E3%83%BC%E3%83%90-%E3%83%9E%E3%82%B9%E3%82%BF%E3%82%B5%E3%83%BC%E3%83%90%E6%98%87%E6%A0%BC)
       * [コマンド](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-DB-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)
     * [不具合]
