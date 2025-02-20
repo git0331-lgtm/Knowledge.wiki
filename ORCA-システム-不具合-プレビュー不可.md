@@ -1,5 +1,4 @@
 ```csharp
-対処 :
-１．セキュリティソフト等でJavaの実行ファイルがブロックされていないか確認
-２．%userprofile%\.monsiaj フォルダを「.monsiaj-old」に変更
-３．OpenJDKのバージョン変更
+1．セキュリティソフト等でJavaの実行ファイルがブロックされていないか確認
+2．%userprofile%\.monsiaj フォルダを「.monsiaj-old」に変更
+3．OpenJDKのバージョン変更
