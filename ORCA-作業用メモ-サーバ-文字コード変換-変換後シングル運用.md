@@ -4,7 +4,7 @@
 当日 : 
 当月 : 
 
-・バックアップ
+・バックアップ-1
 pg_dump -O orca > XXX-1.back
 
 ＊＊＊従サーバ＊＊＊
@@ -32,7 +32,11 @@ wal_keep_size = 512 (postgresql ver14以降で設定)
 max_wal_size = 1GB
 min_wal_size = 80MB
 wal_level = replica
+
 ↓
+
+listen_addresses = '*'
+#max_wal_senders = 2
 #wal_keep_segments = 32  (postgresql ver12までの設定)
 #wal_keep_size = 512 (postgresql ver14以降で設定)
 #max_wal_size = 1GB
@@ -90,11 +94,8 @@ sudo service postgresql restart
 ・ORCAサービス状況確認
 sudo systemctl status jma-receipt.service
 
-・ORCADBにアクセスがあるサービスを終了
 ・ORCADBにアクセスが無いことを確認
-psql postgres
-select * from pg_stat_activity where datname = 'orca';
-\q
+psql -d postgres -x -c "SELECT * FROM pg_stat_activity WHERE datname = 'orca';"
 
 ・文字コード変換
 cd && cd jma-dbconvert-20200417/ && sudo -u orca ./jma-dbconvert.sh && cd
