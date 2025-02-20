@@ -1,3 +1,4 @@
+```csharp
 カルテ
 /usr/local/site-jma-receipt/cobol      → .cbl
 /usr/local/site-jma-receipt/cobol/copy → .inc
