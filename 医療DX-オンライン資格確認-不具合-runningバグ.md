@@ -1,12 +1,18 @@
 ```charps
-VPN接続は正常なのに、reqフォルダ内のxmlが処理されない状態になることがある
+VPN接続は正常
+xml(reqフォルダ)が未処理
 
-C:\program data\OQS\OqsComApp\work にできる running という空ファイルが原因
-別処理(削除処理)、実行中という判定になり ComApp が起動しない
+1.
+C:\program data\OQS\OqsComApp\work
+runningファイル削除
 
-通常、runningファイル は出来たり消えたりを繰り返すのが正しい動きである
-タスクスケジューラ上、同じタイミングで複数の処理が実行されるような登録をしていると発生する模様
+別処理(削除)が実行中という判定
+連携アプリ(ComApp)が起動しない
 
-以下のタスクに【遅延起動を設定】で回避できる
+正常動作は繰り返し自動作成・自動削除
+タスクスケジューラに複数処理を同時実行する登録をしていると発生
+
+2.
+遅延起動を設定
 OQS_exec_distroappstart
 OQS_exec_comappdelfile_running 
