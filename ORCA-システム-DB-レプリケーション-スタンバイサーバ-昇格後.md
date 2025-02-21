@@ -20,6 +20,7 @@ max_wal_size = 1GB
 min_wal_size = 80MB 
 #wal_level = replica
 
+
 ・スタンバイサーバ
 max_wal_senders = 2
 hot_standby = on
