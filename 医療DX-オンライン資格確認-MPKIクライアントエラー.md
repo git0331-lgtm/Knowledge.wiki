@@ -7,7 +7,7 @@ CybertrustManagedPKIClientアンインストール
 
 3.MPKI再インストール
 
-4.資格確認PC再起動
+4.PC再起動
 
 5.動作確認
 MPKIクライアントの起動時に「Tasktrayform」エラー発生しないこと
