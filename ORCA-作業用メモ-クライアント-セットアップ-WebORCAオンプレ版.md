@@ -5,7 +5,7 @@ https://www.google.com/intl/ja_jp/chrome/
 【拡張OSネイティブモジュールインストール】
 https://www.orcamo.co.jp/products/extensions.html
 
-【Chrome 拡張機能】
+【Chrome拡張機能】
 https://chrome.google.com/webstore/detail/orcamo%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E6%8B%A1%E5%BC%B5/glokdofbfejoahcgamdejipijoecnlgf?hl=ja
 
 【Chrome追加設定】
@@ -16,9 +16,6 @@ chrome://settings/downloads
 C:\Users\ユーザ名\Downloads
 ダウンロード前に各ファイルの保存先を確認する：OFF
 完了したらダウンロードを表示する：OFF
-
-chrome://settings/content/pdfDocuments
-Chrome で PDF を開
 
 chrome://settings/content/automaticDownloads
 許可するサイトに追加
