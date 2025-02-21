@@ -1,18 +1,18 @@
 ```csharp
-・電子証明書インストール
+【電子証明書インストール】
 ca.crt（信頼されたルート証明書）
 p12（個人）
 
-・Chromeインストール
-https://www.google.com/chrome/
+【Chromeインストール】
+https://www.google.com/intl/ja_jp/chrome/
 
-・拡張OSネイティブモジュールをインストールする
+【拡張OSネイティブモジュールをインストールする】
 https://www.orcamo.co.jp/products/extensions.html
 
-・Chrome拡張機能
+【Chrome拡張機能】
 https://chrome.google.com/webstore/detail/orcamo%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E6%8B%A1%E5%BC%B5/glokdofbfejoahcgamdejipijoecnlgf?hl=ja
 
-・Chrome追加設定
+【Chrome追加設定】
 chrome://settings/downloads
 Windows：C:\Users\ユーザ名\Downloads
 ダウンロード前に各ファイルの保存先を確認する：OFF
