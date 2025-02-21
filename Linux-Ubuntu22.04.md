@@ -24,9 +24,6 @@ grubのconfigを”規則に従って”修正する方法を調べるのは手�
 当該VerのKernelパッケージを全部削除
 結果、5.15.0-25-generic になった
 
-どこが境目か調べれば、リリースノートみて何のモジュールが悪さしているか分かりそう、、
-
-
 
 sudo apt install ssh net-tools
 
