@@ -52,3 +52,5 @@ chrome://restart
 
 【アイコン】
 %SystemRoot%\System32\SHELL32.dll
+
+【プリンタ設定】
