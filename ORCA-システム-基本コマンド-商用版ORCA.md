@@ -1,13 +1,13 @@
 ```csharp
 【ORCAサービス】
 停止
-sudo systemctl stop jma-receipt
+sudo systemctl stop jma-receipt.service
 起動
-sudo systemctl start jma-receipt
+sudo systemctl start jma-receipt.service
 再起動
-sudo systemctl restart jma-receipt
+sudo systemctl restart jma-receipt.service
 状態
-sudo systemctl status jma-receipt
+sudo systemctl status jma-receipt.service
 
 【claimサービス】
 起動・停止
