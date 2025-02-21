@@ -90,7 +90,7 @@
     * [ルータ]
       * [YAMAHA]
         * [RTX830]
-          * [DNS]()
+          * [DNSサーバ指定](https://github.com/git0331-lgtm/Knowledge/wiki/%E6%A9%9F%E5%99%A8-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-%E3%83%AB%E3%83%BC%E3%82%BF-YAMAHA-RTX830-DNS%E3%82%B5%E3%83%BC%E3%83%90%E6%8C%87%E5%AE%9A)
 
 * [[プログラム]]
   * [C#]
