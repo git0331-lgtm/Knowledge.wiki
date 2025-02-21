@@ -22,10 +22,3 @@ network:
   ethernets:
     eth0:
       dhcp4: true
-
-
-sudo vi /etc/hosts
-192.168.1.100   myserver.local
-
-
-sudo netplan apply
