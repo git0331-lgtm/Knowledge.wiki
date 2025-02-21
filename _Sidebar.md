@@ -88,8 +88,8 @@
 * [[ネットワーク]]
   * [ルータ]
     * [YAMAHA]
-  * [障害対応]
-    * [IP重複](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-IP%E9%87%8D%E8%A4%87)
+  * [その他]
+    * [IP重複調査](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-IP%E9%87%8D%E8%A4%87)
 
 * [[プログラム]]
   * [C#]
