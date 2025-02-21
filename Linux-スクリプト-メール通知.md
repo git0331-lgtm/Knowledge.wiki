@@ -76,7 +76,6 @@ sudo chown orca.orca /etc/msmtprc
 sudo chmod 600 /etc/msmtprc
 
 
-
 【スクリプト設定箇所】
 1. pg_dumpメール監視(3-16行)
 
