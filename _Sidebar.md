@@ -1,6 +1,6 @@
-* [[ORCA(管理)]]
+* [[ORCA（管理）]]
   * [URL一覧](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E7%AE%A1%E7%90%86-URL%E4%B8%80%E8%A6%A7)
-* [[ORCA(システム)]]
+* [[ORCA（システム）]]
   * [基本コマンド]
     * [WebORCAオンプレ版](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-%E5%9F%BA%E6%9C%AC%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-WebORCA%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E7%89%88)
     * [商用版ORCA](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-%E5%9F%BA%E6%9C%AC%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-%E5%95%86%E7%94%A8%E7%89%88ORCA)
