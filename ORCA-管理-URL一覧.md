@@ -18,6 +18,7 @@ https://www.orca.med.or.jp/weborca/index.html
 技術情報
 https://www.orca.med.or.jp/receipt/tec/index.html
 
+
 WebORCAオンプレ版 クライアント設定
 https://www.orca.med.or.jp/receipt/download/jammy/jammy_install_52.html#client
 
