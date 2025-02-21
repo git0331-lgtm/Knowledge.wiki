@@ -11,7 +11,6 @@
 3. インターネット接続
 
 
-
 【機能】
 1. バックアップ異常終了をメール通知
 
@@ -44,11 +43,11 @@ pg_dumpコマンドの戻り値ファイルを指定フォルダに出力
 (※2) mountコマンドの戻り値が0の時
 
 
-
 【サーバ設定】
 1. パッケージインストール
 sudo apt update && sudo apt -y upgrade && sudo apt -y autoremove
 sudo apt install msmtp msmtp-mta
+
 
 2. 設定ファイル作成
 sudo vi /etc/msmtprc
@@ -70,6 +69,7 @@ password [Gmailアプリパスワード]
 
 # Set a default account
 account default : gmail
+
 
 3. 権限変更
 sudo chown orca.orca /etc/msmtprc
@@ -162,7 +162,6 @@ elif [ "$MEDIA" = "2" ] ; then
  #コメント
  COMENT_01="共有フォルダ"
 fi
-
 
 
 【メール送信テスト方法】
