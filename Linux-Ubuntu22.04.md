@@ -2,21 +2,23 @@
 OSインストール
 https://releases.ubuntu.com/22.04/
 
-Hyper-V環境でのインストール　
-インストール後再起動してGUIログイン直後にいきなりフリーズする
+※ 不具合
+GUIログイン直後フリーズ
 
-Kernelの不具合の様子 
-3バージョンでの発生を確認
-kernel : 5.19.0-32-generic | 5.19.0.38-generic　| 5.19.0.43-generic　
+Kernelが原因
+3バージョンで発生確認
+5.19.0-32-generic 5.19.0.38-generic 5.19.0.43-generic　
 
-ログイン画面になったらctrl + alt + F2 でCUI画面へ移動することは可能
-古いバージョンのkernelを入れ、OS再起動
+ログイン画面 ctrl + alt + F2 CUI画面へ移動可能
+古いバージョンのkernelインストール
+OS再起動
 
-grubファイルを修正するよりは起動時にESCキーでメニューを出す方が楽なので推奨　
-ちょっと古いバージョンのKernelでbootすればよい。
+grubファイルを修正するより推奨
+起動時にESCキーでメニューを出す方が楽
+古いバージョンのKernelでbootすればよい
 
-5.15.0-25-generic で正常動作を確認
-※Kernelの不具合ではなくなにか増えた機能とHyper-Vとの問題の可能性もあり
+5.15.0-25-generic で 正常動作確認
+※ Hyper-V が原因の可能性あり
 
 grubのconfigを”規則に従って”修正する方法を調べるのは手間
 当該VerのKernelパッケージを全部削除
@@ -26,44 +28,37 @@ grubのconfigを”規則に従って”修正する方法を調べるのは手�
 
 
 
-$sudo apt install ssh net-tools
-(あとはsshで作業）
+sudo apt install ssh net-tools
 
-rootユーザにパスワード設定
 sudo passwd root
 
 visudo
 orca  ALL=(ALL) NOPASSWD: ALL
 
-ログイン後のディレクトリがホームディレクトリになるように設定
-$ echo "cd ~" >> ~/.bashrc
+echo "cd ~" >> ~/.bashrc
 
-起動画面を表示するように変更
-$ sudo vi /etc/default/grub
-
-以下の行をコメントアウト。
+sudo vi /etc/default/grub
 #GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"
 
-保存してgrub を更新する
-$ sudo update-grub
+sudo update-grub
 
-ipv6を無効化
-・/etc/default/grub を編集
-
-＄ vi /etc/default/grub
+sudo vi /etc/default/grub
 GRUB_CMDLINE_LINUX_DEFAULT="ipv6.disable=1"
 GRUB_CMDLINE_LINUX="ipv6.disable=1"
 
-※スペース区切りでつなげても良い
+※スペース区切りでも問題なし
 ex. GRUB_CMDLINE_LINUX_DEFAULT="quiet splash ipv6.disable=1"
 
-保存してgrub を更新する
-$ sudo update-grub
+sudo update-grub
+
+sudo gedit /etc/cups/cupsd.conf
+MaxJobs 0
+sudo systemctl restart cups
+sudo systemctl status cups
+
+gsettings set org.gnome.Vino require-encryption false
 
 OS再起動
 
-vncを利用できるようにvino serverの暗号化をオフ
-$ gsettings set org.gnome.Vino require-encryption false
-
-あとは、手順書通りにWebORCAインストール進める
-プリンタ設定や画面のロック等、適宜必要に応じて
+WebORCAインストール
+プリンタ設定や画面のロックなど・・・
