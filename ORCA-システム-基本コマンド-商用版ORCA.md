@@ -42,6 +42,9 @@ dropdb orca
 sudo jma-setup -n
 
 
+【解凍】
+tar -zvxf XXX.tgz
+
 【リストア - back形式】
 psql -e orca < XXX.back
 
