@@ -25,4 +25,4 @@
 bash /usr/lib/site-jma-receipt/scripts/allways/site-upgrade.sh
 
 5．ORCAサービス再起動
-sudo systemctl restart jma-receipt
+sudo systemctl restart jma-receipt.service
