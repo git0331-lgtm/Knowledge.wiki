@@ -100,4 +100,4 @@
       * [レジストリ](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-C%23-%E3%83%AC%E3%82%B8%E3%82%B9%E3%83%88%E3%83%AA)
       * [DB接続](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0--C%23-DB%E6%8E%A5%E7%B6%9A)
   * [SQL]
-    * [まとめ](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-SQL)
+    * [まとめ](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-SQL-%E3%81%BE%E3%81%A8%E3%82%81)
