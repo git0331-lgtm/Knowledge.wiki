@@ -6,7 +6,7 @@ https://www.orca.med.or.jp/
 https://www.orca.med.or.jp/contact/
 
 
-日レセユーザサイト
+日レセオンプレ版
 https://www.orca.med.or.jp/receipt/index.html
 
 WebORCAクラウド版
@@ -17,7 +17,6 @@ https://ctrl-cmo.cloud.orcamo.jp/
 
 WebORCAクラウド版稼働状況確認
 https://www.orcamo.jp/server_status/
-
 
 
 技術情報
