@@ -73,7 +73,8 @@
      * [メール通知](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88-%E3%83%A1%E3%83%BC%E3%83%AB%E9%80%9A%E7%9F%A5)
    * [設定]
      * [ネットワーク]
-       * [IP変更]()
+       * [IP変更]
+         * [Ubuntu20](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E8%A8%AD%E5%AE%9A-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-IP%E5%A4%89%E6%9B%B4-Ubuntu20)
 
 * [[Windows]]
   * [コマンド]
