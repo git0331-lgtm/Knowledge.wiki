@@ -18,7 +18,7 @@ C:\Users\ユーザ名\Downloads
 完了したらダウンロードを表示する：OFF
 
 chrome://settings/content/pdfDocuments
-「サイトにアクセスしたときにこの設定の動作を自動的に行います」の設定を「Chrome で PDF を開く」をチェック
+Chrome で PDF を開
 
 chrome://settings/content/automaticDownloads
 許可するサイトに追加
