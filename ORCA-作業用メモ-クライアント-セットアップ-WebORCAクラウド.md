@@ -6,7 +6,7 @@ p12（個人）
 【Chromeインストール】
 https://www.google.com/intl/ja_jp/chrome/
 
-【拡張OSネイティブモジュールをインストールする】
+【拡張OSネイティブモジュールインストール】
 https://www.orcamo.co.jp/products/extensions.html
 
 【Chrome拡張機能】
