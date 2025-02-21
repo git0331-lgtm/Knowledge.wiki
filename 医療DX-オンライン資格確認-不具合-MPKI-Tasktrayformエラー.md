@@ -3,18 +3,19 @@
 C:\Users\<ユーザ名>\AppData\Roaming\CybertrustMPKIClient\UpdateCertificateList.xml
 
 2.MPKIアンインストール
-CybertrustManagedPKIClientアンインストール
+CybertrustManagedPKIClient アンインストール
 
 3.MPKI再インストール
+CybertrustManagedPKIClient インストール
 
 4.PC再起動
 
 5.動作確認
-MPKIクライアントの起動時に「Tasktrayform」エラー発生しないこと
-UpdateCertificateList.xml が PC再起動のたびに日時が更新されること
+起動時、Tasktrayformエラー 発生なし
+UpdateCertificateList.xml が PC再起動で日時更新
 登録されている証明書の一覧
 有効期限
 
 6.改善しない場合
-フォルダを取得し、問い合わせ
+フォルダ取得し、問い合わせ
 C:\Users\<ユーザ名>\AppData\Roaming\CybertrustMPKIClient
