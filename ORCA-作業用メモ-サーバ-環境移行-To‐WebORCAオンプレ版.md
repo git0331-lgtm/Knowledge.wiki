@@ -54,7 +54,7 @@ tar xvzf jma-receipt-dbscmchk.tgz && cd jma-receipt-dbscmchk
 sudo bash jma-receipt-dbscmchk.sh
 
 【サーバコピー】
-マスタサーバをコピー
+マスタサーバ を コピー
 
 
 【同期設定】
