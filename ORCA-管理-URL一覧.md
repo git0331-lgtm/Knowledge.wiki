@@ -20,15 +20,6 @@ WebORCAクラウド版稼働状況確認
 https://www.orcamo.jp/server_status/
 
 
-Ubuntu18.04
-https://www.orca.med.or.jp/receipt/download/bionic/
-
-Ubuntu20.04
-https://www.orca.med.or.jp/receipt/download/focal/
-
-Ubuntu22.04
-https://www.orca.med.or.jp/receipt/download/jammy/
-
 オンライン資格確認
 https://www.orca.med.or.jp/receipt/use/jma-onshi.html
 
