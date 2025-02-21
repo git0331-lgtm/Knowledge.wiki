@@ -63,7 +63,6 @@
   * [電子処方箋]
   * [医療扶助]
   * [PMH]
-  * [手続き]
 
 * [[Linux]]
   * [インストール]
@@ -84,7 +83,7 @@
   * [その他]
 
 * [[ネットワーク]]
-  * [URL一覧](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E7%AE%A1%E7%90%86-URL%E4%B8%80%E8%A6%A7)
+  * [URL一覧]()
   * [その他]
     * [IP重複調査](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-IP%E9%87%8D%E8%A4%87)
 
@@ -92,6 +91,8 @@
   * [ネットワーク]
     * [ルータ]
       * [YAMAHA]
+        * [RTX830]
+          * [DNS]()
 
 * [[プログラム]]
   * [C#]
