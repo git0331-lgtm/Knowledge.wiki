@@ -52,7 +52,7 @@
 * [[医療DX]]
   * [オンライン資格確認]
     * [不具合]
-      * [MPKIクライアントエラー](https://github.com/git0331-lgtm/Knowledge/wiki/%E5%8C%BB%E7%99%82DX-MPKI%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E3%82%A8%E3%83%A9%E3%83%BC)
+      * [MPKIクライアントエラー](https://github.com/git0331-lgtm/Knowledge/wiki/%E5%8C%BB%E7%99%82DX-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D-MPKI%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E3%82%A8%E3%83%A9%E3%83%BC)
       * [runningバグ](https://github.com/git0331-lgtm/Knowledge/wiki/%E5%8C%BB%E7%99%82DX-running%E3%83%90%E3%82%B0)
   * [オンライン請求]
     * [不具合]
