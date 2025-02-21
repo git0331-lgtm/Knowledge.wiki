@@ -75,7 +75,7 @@
 * [[Windows]]
   * [コマンド]
     * [システム]
-      * [スクリーンショット](https://github.com/git0331-lgtm/Knowledge/wiki/Windows-%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88-%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88)
+      * [スクリーンショット](https://github.com/git0331-lgtm/Knowledge/wiki/Windows-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88)
     * [ネットワーク]
      * [IP再取得]()
   * [スクリプト]
