@@ -1,5 +1,4 @@
 ```csharp
-sudo vi /etc/netplan/00-installer-config.yaml
 # 静的IP
 network:
   version: 2
