@@ -95,6 +95,7 @@ declare -A MAIL=(
  ["DumpLog"]="/tmp/dump.log" #pg_dumpエラー出力先
 )
 
+
 2. バックアップ戻り値ファイル出力(18-41行目)
 
 ### バックアップ戻り値ファイル出力 ###
@@ -120,6 +121,7 @@ declare -A WINDOWS=(
  ["RETVAL"]="0" #マウント戻り値の格納用
  ["DumpLog"]="/tmp/dumpReturnVal.log" #pg_dump戻り値出力先
 )
+
 
 3. バックアップ保存媒体・バックアップ対象・医療機関名・保存先の指定(42-103行目)
 
