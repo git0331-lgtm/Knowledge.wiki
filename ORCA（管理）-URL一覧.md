@@ -47,5 +47,5 @@ https://www.orca.med.or.jp/receipt/use/schema-check-tool.html
 技術情報
 https://www.orca.med.or.jp/receipt/tec/index.html
 
-DB定義書
+DB定義
 https://www.orca.med.or.jp/receipt/tec/database_table_definition_edition.html
