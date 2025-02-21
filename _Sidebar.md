@@ -1,6 +1,5 @@
 * [[ORCA（管理）]]
   * [URL一覧](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E7%AE%A1%E7%90%86-URL%E4%B8%80%E8%A6%A7)
-  * [プログラム更新・マスタ更新・プラグイン更新](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-%E3%81%9D%E3%81%AE%E4%BB%96-%E3%83%91%E3%83%83%E3%83%81%E9%81%A9%E7%94%A8)
 
 * [[ORCA（システム）]]
   * [基本コマンド]
