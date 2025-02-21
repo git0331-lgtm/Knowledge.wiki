@@ -1,6 +1,4 @@
 ```charps
-" ASP選択画面で「ダウンロードしますか？」 " の ポップアップ表示
-
 1. ReceiptUploaderフォルダをリネーム 
 C:\Windows\System32\ReceiptUploader をリネーム
 C:\Windows\System64\ReceiptUploader をリネーム
