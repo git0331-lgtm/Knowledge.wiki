@@ -64,4 +64,4 @@ sudo tcpdump -nn -i eth0(NIC名) host IPアドレス(push-exchangerインスト�
 sudo nc -lp 9999
 
 ※ファイアウォール有効の場合
-特定のポートを開放 or ファイアウォールをOFF
+ポート開放 or ファイアウォールOFF
