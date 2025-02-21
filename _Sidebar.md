@@ -24,7 +24,7 @@
         * [昇格](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%90%E3%82%A4%E3%82%B5%E3%83%BC%E3%83%90-%E6%98%87%E6%A0%BC)
         * [昇格後](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%90%E3%82%A4%E3%82%B5%E3%83%BC%E3%83%90-%E6%98%87%E6%A0%BC%E5%BE%8C)
   * [オプション機能]
-      * [領収書バーコード](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89%E3%81%9D%E3%81%AE%E4%BB%96-%E9%A0%98%E5%8F%8E%E6%9B%B8%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89)
+      * [領収書バーコード](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3%E6%A9%9F%E8%83%BD-%E9%A0%98%E5%8F%8E%E6%9B%B8%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89)
   * [連携]
       * [Claim連携]
         * [push‐EX Claimプラグイン](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89%E9%80%A3%E6%90%BA-push%E2%80%90EX-Claim%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3)
