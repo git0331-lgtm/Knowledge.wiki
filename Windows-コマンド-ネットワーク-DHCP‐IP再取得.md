@@ -1,3 +1,4 @@
+```csharp
 【全NIC】
 ipconfig /renew 
 
