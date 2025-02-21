@@ -9,7 +9,6 @@
 2. /cifs が作成済み
 3. インターネット接続
 
-
 ＜追加機能＞
 1. バックアップ異常終了をメール通知
 2. バックアップコマンドの戻り値ファイル出力
@@ -42,7 +41,6 @@
 
 (※3) この通知は 戻り値ファイル作成時のmountコマンド に対してのみです
 
-
 ＜サーバ設定＞
 1. パッケージインストール
 sudo apt update && sudo apt -y upgrade && sudo apt -y autoremove
@@ -72,7 +70,6 @@ account default : gmail
 3. 権限変更
 sudo chown orca.orca /etc/msmtprc
 sudo chmod 600 /etc/msmtprc
-
 
 <スクリプト設定箇所>
 1. pg_dumpメール監視(3-16行)
@@ -167,11 +164,9 @@ mountコマンドのエラー再現
 
  ["DEVICES"]="-t cifs //192.168.5.40/AAABBBCCC"
 
-
 ＜動作確認＞
 Ubuntu20.04 確認済み
 Ubuntu22.04 確認済み
-
 
 <更新履歴>
 廣海 2024/02/28 バックアック媒体にローカル選択時、cifsディレクトリの所有者が自動でorcaになるようコード追加(91-93行目)
