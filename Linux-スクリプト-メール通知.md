@@ -168,8 +168,7 @@ pg_dumpコマンドのエラー再現
 ex. sudo -u orc pg_dump -Fc orca > /cifs/$NAME.dump 2> "${MAIL[DumpLog]}"
 
 mountコマンドのエラー再現
-
- ["DEVICES"]="-t cifs //192.168.5.40/AAABBBCCC"
+ex. ["DEVICES"]="-t cifs //192.168.5.40/AAABBBCCC"
 
 
 【動作確認】
