@@ -13,7 +13,7 @@ chrome://settings/content/pdfDocuments
 ChromeでPDFを開く
 
 chrome://settings/downloads
-Windows：C:\Users\ユーザ名\Downloads
+C:\Users\ユーザ名\Downloads
 ダウンロード前に各ファイルの保存先を確認する：OFF
 完了したらダウンロードを表示する：OFF
 
