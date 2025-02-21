@@ -1,0 +1,2 @@
+downdetector
+https://downdetector.jp/
