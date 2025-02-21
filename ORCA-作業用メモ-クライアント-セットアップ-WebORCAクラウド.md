@@ -31,3 +31,5 @@ chrome://restart
 
 【ショートカット作成】
 https://weborca.cloud.orcamo.jp/?scale_mode=percent
+
+【プリンタ設定】
