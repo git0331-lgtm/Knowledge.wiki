@@ -52,7 +52,7 @@
 * [[医療DX]]
   * [オンライン資格確認]
     * [不具合]
-      * [MPKI起動時エラー表示](https://github.com/git0331-lgtm/Knowledge/wiki/%E5%8C%BB%E7%99%82DX-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D-%E4%B8%8D%E5%85%B7%E5%90%88-MPKI%E8%B5%B7%E5%8B%95%E6%99%82%E3%82%A8%E3%83%A9%E3%83%BC%E8%A1%A8%E7%A4%BA)
+      * [MPKI起動時エラー表示](https://github.com/git0331-lgtm/Knowledge/wiki/%E5%8C%BB%E7%99%82DX-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D-%E4%B8%8D%E5%85%B7%E5%90%88-MPKI-Tasktrayform%E3%82%A8%E3%83%A9%E3%83%BC)
       * [runningバグ](https://github.com/git0331-lgtm/Knowledge/wiki/%E5%8C%BB%E7%99%82DX-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D-%E4%B8%8D%E5%85%B7%E5%90%88-running%E3%83%90%E3%82%B0)
   * [オンライン請求]
     * [不具合]
