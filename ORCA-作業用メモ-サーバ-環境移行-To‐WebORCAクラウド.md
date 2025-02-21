@@ -66,4 +66,4 @@ sudo -u orca pg_dump -Fc orca > XXX-2.dump
 
 【リストア】
 管理サイトログイン
-XXX-2.dump をリストア
+XXX-2.dump を リストア
