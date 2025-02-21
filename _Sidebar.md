@@ -75,7 +75,7 @@
      * [ネットワーク]
        * [IP変更]
          * [/etc/network/interfaces](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E8%A8%AD%E5%AE%9A-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-IP%E5%A4%89%E6%9B%B4--etc-network-interfaces)
-         * [/etc/netplan/*.yaml](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E8%A8%AD%E5%AE%9A-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-IP%E5%A4%89%E6%9B%B4-Ubuntu22)
+         * [/etc/netplan/*.yaml](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E8%A8%AD%E5%AE%9A-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-IP%E5%A4%89%E6%9B%B4-etc-netplan-*.yaml)
 
 * [[Windows]]
   * [コマンド]
