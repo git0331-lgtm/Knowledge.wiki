@@ -34,9 +34,6 @@ sudo -u orca pg_dump -Fc orca > XXX.dump
 【圧縮】
 tar -zcf XXX.tgz XXX.back
 
-【解凍】
-tar -zvxf XXX.tgz
-
 
 【DB削除】
 dropdb orca
