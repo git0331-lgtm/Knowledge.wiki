@@ -10,44 +10,44 @@
     * [コマンド]
       * [確認](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89DB-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-%E7%A2%BA%E8%AA%8D)
       * [バックアップ](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89DB-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97)
-      * [リストア](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-DB-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-%E3%83%AA%E3%82%B9%E3%83%88%E3%82%A2)
+      * [リストア](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89DB-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-%E3%83%AA%E3%82%B9%E3%83%88%E3%82%A2)
     * [レプリケーション]
-      * [仕様](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E4%BB%95%E6%A7%98)
+      * [仕様](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E4%BB%95%E6%A7%98)
       * [マスタサーバ]
-        * [ユーザ作成](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%83%9E%E3%82%B9%E3%82%BF%E3%82%B5%E3%83%BC%E3%83%90-%E3%83%A6%E3%83%BC%E3%82%B6%E4%BD%9C%E6%88%90)
-        * [postgresql.conf](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%83%9E%E3%82%B9%E3%82%BF%E3%82%B5%E3%83%BC%E3%83%90-postgresql.conf)
-        * [pg_hba.conf](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%83%9E%E3%82%B9%E3%82%BF%E3%82%B5%E3%83%BC%E3%83%90-pg_hba.conf)
+        * [ユーザ作成](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%83%9E%E3%82%B9%E3%82%BF%E3%82%B5%E3%83%BC%E3%83%90-%E3%83%A6%E3%83%BC%E3%82%B6%E4%BD%9C%E6%88%90)
+        * [postgresql.conf](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%83%9E%E3%82%B9%E3%82%BF%E3%82%B5%E3%83%BC%E3%83%90-postgresql.conf)
+        * [pg_hba.conf](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%83%9E%E3%82%B9%E3%82%BF%E3%82%B5%E3%83%BC%E3%83%90-pg_hba.conf)
       * [スタンバイサーバ]
-        * [postgresql.conf](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%90%E3%82%A4%E3%82%B5%E3%83%BC%E3%83%90-postgresql.conf)
-        * [初期化・開始](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%90%E3%82%A4%E3%82%B5%E3%83%BC%E3%83%90--%E5%88%9D%E6%9C%9F%E5%8C%96%E3%83%BB%E9%96%8B%E5%A7%8B)
-        * [確認](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%90%E3%82%A4%E3%82%B5%E3%83%BC%E3%83%90-%E7%A2%BA%E8%AA%8D)
-        * [昇格](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%90%E3%82%A4%E3%82%B5%E3%83%BC%E3%83%90-%E6%98%87%E6%A0%BC)
-        * [昇格後](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%90%E3%82%A4%E3%82%B5%E3%83%BC%E3%83%90-%E6%98%87%E6%A0%BC%E5%BE%8C)
+        * [postgresql.conf](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%90%E3%82%A4%E3%82%B5%E3%83%BC%E3%83%90-postgresql.conf)
+        * [初期化・開始](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%90%E3%82%A4%E3%82%B5%E3%83%BC%E3%83%90--%E5%88%9D%E6%9C%9F%E5%8C%96%E3%83%BB%E9%96%8B%E5%A7%8B)
+        * [確認](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%90%E3%82%A4%E3%82%B5%E3%83%BC%E3%83%90-%E7%A2%BA%E8%AA%8D)
+        * [昇格](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%90%E3%82%A4%E3%82%B5%E3%83%BC%E3%83%90-%E6%98%87%E6%A0%BC)
+        * [昇格後](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89DB-%E3%83%AC%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%90%E3%82%A4%E3%82%B5%E3%83%BC%E3%83%90-%E6%98%87%E6%A0%BC%E5%BE%8C)
   * [オプション機能]
-      * [領収書バーコード](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-%E3%81%9D%E3%81%AE%E4%BB%96-%E9%A0%98%E5%8F%8E%E6%9B%B8%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89)
+      * [領収書バーコード](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89%E3%81%9D%E3%81%AE%E4%BB%96-%E9%A0%98%E5%8F%8E%E6%9B%B8%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89)
   * [連携]
       * [Claim連携]
-        * [push‐EX Claimプラグイン](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%80%A3%E6%90%BA-push%E2%80%90EX-Claim%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3)
+        * [push‐EX Claimプラグイン](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89%E9%80%A3%E6%90%BA-push%E2%80%90EX-Claim%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3)
       * [カルテ君]
-        * [WebORCAオンプレ版](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%80%A3%E6%90%BA-%E3%82%AB%E3%83%AB%E3%83%86%E5%90%9B-WebORCA%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E7%89%88)
+        * [WebORCAオンプレ版](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89%E9%80%A3%E6%90%BA-%E3%82%AB%E3%83%AB%E3%83%86%E5%90%9B-WebORCA%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E7%89%88)
   * [作業用メモ]
     * [サーバ]
       * [環境移行]
-        * [To-WebORCAオンプレ版](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%83%A1%E3%83%A2-%E3%82%B5%E3%83%BC%E3%83%90-%E7%92%B0%E5%A2%83%E7%A7%BB%E8%A1%8C-To%E2%80%90WebORCA%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E7%89%88)
-        * [To-WebORCAクラウド](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%83%A1%E3%83%A2-%E3%82%B5%E3%83%BC%E3%83%90-%E7%92%B0%E5%A2%83%E7%A7%BB%E8%A1%8C-To%E2%80%90WebORCA%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89)
+        * [To-WebORCAオンプレ版](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%83%A1%E3%83%A2-%E3%82%B5%E3%83%BC%E3%83%90-%E7%92%B0%E5%A2%83%E7%A7%BB%E8%A1%8C-To%E2%80%90WebORCA%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E7%89%88)
+        * [To-WebORCAクラウド](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%83%A1%E3%83%A2-%E3%82%B5%E3%83%BC%E3%83%90-%E7%92%B0%E5%A2%83%E7%A7%BB%E8%A1%8C-To%E2%80%90WebORCA%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89)
       * [カスタマイズ帳票]
-        * [WebORCAオンプレ版](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%83%A1%E3%83%A2-%E3%82%B5%E3%83%BC%E3%83%90-%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E5%B8%B3%E7%A5%A8-WebORCA%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E7%89%88)
-        * [商用版ORCA](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%83%A1%E3%83%A2-%E3%82%B5%E3%83%BC%E3%83%90-%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E5%B8%B3%E7%A5%A8-%E5%95%86%E7%94%A8%E7%89%88ORCA)
+        * [WebORCAオンプレ版](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%83%A1%E3%83%A2-%E3%82%B5%E3%83%BC%E3%83%90-%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E5%B8%B3%E7%A5%A8-WebORCA%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E7%89%88)
+        * [商用版ORCA](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%83%A1%E3%83%A2-%E3%82%B5%E3%83%BC%E3%83%90-%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E5%B8%B3%E7%A5%A8-%E5%95%86%E7%94%A8%E7%89%88ORCA)
     * [クライアント]
       * [セットアップ]
         * [Windows]
-          * [WebORCAオンプレ版](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%83%A1%E3%83%A2-%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88-%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97-WebORCA%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E7%89%88)
-          * [WebORCAクラウド](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%83%A1%E3%83%A2-%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88-%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97-WebORCA%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89)
+          * [WebORCAオンプレ版](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%83%A1%E3%83%A2-%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88-%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97-WebORCA%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E7%89%88)
+          * [WebORCAクラウド](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%83%A1%E3%83%A2-%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88-%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97-WebORCA%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89)
     * [DB]
-      * [文字コード変換](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%83%A1%E3%83%A2-%E3%82%B5%E3%83%BC%E3%83%90-%E6%96%87%E5%AD%97%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%89%E6%8F%9B)
-      * [点数・セット・入力CD移行](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%83%A1%E3%83%A2-DB-%E7%82%B9%E6%95%B0%E3%83%BB%E3%82%BB%E3%83%83%E3%83%88%E3%83%BB%E5%85%A5%E5%8A%9BCD%E7%A7%BB%E8%A1%8C)
+      * [文字コード変換](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%83%A1%E3%83%A2-%E3%82%B5%E3%83%BC%E3%83%90-%E6%96%87%E5%AD%97%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%89%E6%8F%9B)
+      * [点数・セット・入力CD移行](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89%E4%BD%9C%E6%A5%AD%E7%94%A8%E3%83%A1%E3%83%A2-DB-%E7%82%B9%E6%95%B0%E3%83%BB%E3%82%BB%E3%83%83%E3%83%88%E3%83%BB%E5%85%A5%E5%8A%9BCD%E7%A7%BB%E8%A1%8C)
   * [不具合]
-    * [プレビュー不可](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-%E4%B8%8D%E5%85%B7%E5%90%88-%E3%83%97%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E4%B8%8D%E5%8F%AF)
+    * [プレビュー不可](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89-%E4%B8%8D%E5%85%B7%E5%90%88-%E3%83%97%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E4%B8%8D%E5%8F%AF)
 
 * [[医療DX]]
   * [オンライン資格確認]
