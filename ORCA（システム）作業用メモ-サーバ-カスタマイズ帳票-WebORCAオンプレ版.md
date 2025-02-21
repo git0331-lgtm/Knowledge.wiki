@@ -29,4 +29,4 @@
 sudo - orca /opt/jma/weborca/app/scripts/allways/site-upgrade.sh
 
 5．ORCAサービス再起動
-sudo systemctl restart jma-receipt
+sudo systemctl restart jma-receipt-weborca.service
