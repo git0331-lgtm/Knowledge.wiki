@@ -1,7 +1,6 @@
 ```csharp
 【シングル運用に適した設定】- 任意
 
-
 ・マスタサーバ
 listen_addresses = '*'
 max_wal_senders = 2
