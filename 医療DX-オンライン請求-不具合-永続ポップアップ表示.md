@@ -1,5 +1,5 @@
 ```charps
-" ASP選択画面で「ダウンロードしますか？」 " ポップアップ表示
+" ASP選択画面で「ダウンロードしますか？」 " の ポップアップ表示
 
 1. ReceiptUploaderフォルダをリネーム 
 C:\Windows\System32\ReceiptUploader をリネーム
