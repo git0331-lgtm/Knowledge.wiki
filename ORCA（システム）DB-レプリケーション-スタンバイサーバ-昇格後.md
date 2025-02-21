@@ -1,7 +1,7 @@
 ```csharp
 【シングル運用に適した設定】- 任意
 
-マスタサーバ
+【マスタサーバ】
 listen_addresses = '*'
 max_wal_senders = 2
 wal_keep_segments = 32 (postgresql ver12までの設定)
@@ -21,7 +21,7 @@ min_wal_size = 80MB
 #wal_level = replica
 
 
-スタンバイサーバ
+【スタンバイサーバ】
 max_wal_senders = 2
 hot_standby = on
 
