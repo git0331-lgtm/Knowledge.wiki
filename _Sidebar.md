@@ -67,8 +67,7 @@
   * [その他]
 
 * [[Linux]]
-  * [Ubuntu]
-   * [インストール]
+  * [インストール]
      * [Ubuntu22.04](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu22.04)
    * [コマンド]
      * [ネットワーク](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)
@@ -81,16 +80,15 @@
   * [10]
   * [11]
   * [コマンド]
-  * [スクリプト]
      * [スクリーンショット](https://github.com/git0331-lgtm/Knowledge/wiki/Windows-%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88-%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88)
+  * [スクリプト]
   * [その他]
 
-
 * [[ネットワーク]]
+  * [ルータ]
+    * [YAMAHA]
   * [障害対応]
     * [IP重複](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-IP%E9%87%8D%E8%A4%87)
-  * [未定2]
-  * [未定3]
 
 * [[プログラム]]
   * [C#]
