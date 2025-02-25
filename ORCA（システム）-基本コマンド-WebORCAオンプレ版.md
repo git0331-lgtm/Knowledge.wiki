@@ -27,7 +27,7 @@ pusher機能はWebORCAサービスに内包
 ※ ws://サーバIP:8000/ws
 
 
-【バックアップ - dump形式】
+【バックアップ - SQLダンプファイル形式】
 sudo -u orca pg_dump -Fc orca > XXX.dump
 
 
