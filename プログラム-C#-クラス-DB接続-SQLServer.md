@@ -2,9 +2,9 @@
 using System;
 using System.Data;
 using System.Windows.Forms;
-using System.Data.SqlClient;  // SQL Serverのためのライブラリ
+using System.Data.SqlClient;
 
-namespace オムニセグメントデータ参照
+namespace XXX
 {
     public class SqlHelper
     {
