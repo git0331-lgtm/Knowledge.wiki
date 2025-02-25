@@ -25,10 +25,10 @@ sudo systemctl status jma-receipt-weborca
 ps aux | grep pusher
 
 
-【バックアップ - back形式】
+【バックアップ - SQLダンプファイル形式】
 pg_dump -O orca > XXX.back
 
-【バックアップ - dump形式】
+【バックアップ - カスタムバイナリダンプ形式】
 sudo -u orca pg_dump -Fc orca > XXX.dump
 
 【圧縮】
