@@ -1,5 +1,5 @@
 ```csharp
-【WebORCAサービス】
+【ORCAサービス】
 停止
 sudo systemctl stop jma-receipt-weborca.service
 起動
