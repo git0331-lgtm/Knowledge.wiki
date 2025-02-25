@@ -6,7 +6,7 @@ https://www.orca.med.or.jp/
 https://www.orca.med.or.jp/contact/
 
 
-日レセオンプレ版
+ORCAオンプレ版
 https://www.orca.med.or.jp/receipt/index.html
 
 WebORCAクラウド版
