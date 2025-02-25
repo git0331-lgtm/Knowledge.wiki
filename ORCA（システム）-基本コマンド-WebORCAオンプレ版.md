@@ -23,7 +23,7 @@ sudo systemctl status claim.service
 CLAIM_PORT=XXX
 
 【jma-receipt-pusher】
-WebORCAサービスに内包
+ORCAサービスに内包
 
 ※ ws://サーバIP:8000/ws
 
