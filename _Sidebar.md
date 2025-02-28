@@ -67,8 +67,8 @@
   * [Debian系]
     * [Ubuntu]
       * [概要]
-        * [歴史]
-        * [サポート] (https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Debian%E7%B3%BB--Ubuntu-%E6%A6%82%E8%A6%81-%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88) 
+        * [歴史]()
+        * [サポート](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Debian%E7%B3%BB--Ubuntu-%E6%A6%82%E8%A6%81-%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88) 
   * [インストール]
      * [Ubuntu22](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB-Ubuntu22)
    * [コマンド]
