@@ -2,8 +2,7 @@
 【動作概要】
 1. 日レセ PUSH サーバから受付や診療行為登録などのタイミングで発行される CLAIM の PUSH 通知を受信
 2. CLAIM PUSH 通知の内容を元に CLAIM 情報取得 API にアクセスして日レセ CLAIM 情報を取得
-3. CLAIM 情報を CLAIM XML テンプレートに埋め込み CLAIM XML を作成
-4. CLAIM XML を CLAIM 受信サーバ(電子カルテなどの連携機器)に送信
+3. CLAIM 情報を  受信サーバ(電子カルテなどの連携機器)に送信 と CLAIM XML テンプレートに埋め込み CLAIM XML を作成
 
 【必要なプログラム】
 push-exchanger(Ver 0.0.27)
