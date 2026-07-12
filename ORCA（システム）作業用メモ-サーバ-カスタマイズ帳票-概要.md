@@ -1,7 +1,6 @@
 ```csharp
 === 資料 ===
 
-■オンプレ
 https://www.orca.med.or.jp/receipt/users/tec/monpe.html
 https://ftp.orca.med.or.jp/pub/data/nintei/form-custom-tool-monpe.pdf
 https://ftp.orca.med.or.jp/pub/data/receipt/tec/monpe-version-up-for-ver470.pdf
@@ -10,7 +9,6 @@ https://www.orca.med.or.jp/receipt/users/tec/customize_howto.html
 
 === 仕組み ===
 
-■オンプレ
 =========================
           前提
 =========================
