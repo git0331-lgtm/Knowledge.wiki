@@ -63,9 +63,8 @@ https://ftp.orca.med.or.jp/pub/data/receipt/tec/push-api/7-1.report_customize_wi
 /usr/local/site-jma-receipt/cobol/XXXX.cbl
 
 =========================
-         配置
+        　 配置
 =========================
-
 ① 所定のディレクトリへ配置
 
 .cbl → /usr/local/site-jma-receipt/cobol
@@ -74,7 +73,6 @@ https://ftp.orca.med.or.jp/pub/data/receipt/tec/push-api/7-1.report_customize_wi
 =========================
          ビルド
 =========================
-
 ① .inc生成（※1） + コンパイル（※2）+ 所定場所にコピー（※3）
 /usr/lib/site-jma-receipt/scripts/allways/site-upgrade.sh
 
@@ -98,7 +96,6 @@ https://ftp.orca.med.or.jp/pub/data/receipt/tec/push-api/7-1.report_customize_wi
 =========================
           印刷
 =========================
-
 ① ORCAで印刷
 ② COBOL帳票プログラム内部 で ORCSMKPRT がcallされ、印刷用データ生成（※1）
 ③ red2psが実行され、PostScript/PDFを生成（合成（② + .red））（※2）
