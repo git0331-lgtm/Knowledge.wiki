@@ -26,11 +26,9 @@ https://ftp.orca.med.or.jp/pub/data/receipt/tec/push-api/7-1.report_customize_wi
 .inc（COBOLデータ構造定義体）
 .cbl（帳票処理プログラム）
 
-
 =========================
           開発
 =========================
-
 ① MONPEで帳票レイアウト作成 （.red）
 ② red2incでCOBOLデータ定義体作成で、後述のsite-upgrade.sh実行時に自動生成（.inc）
 ③ 後述の★パターン１の時は不要・★２と３の時は必要（.cbl）
@@ -64,7 +62,6 @@ https://ftp.orca.med.or.jp/pub/data/receipt/tec/push-api/7-1.report_customize_wi
 /usr/local/site-jma-receipt/form/XXXX.red
 /usr/local/site-jma-receipt/cobol/XXXX.cbl
 
-
 =========================
          配置
 =========================
@@ -73,7 +70,6 @@ https://ftp.orca.med.or.jp/pub/data/receipt/tec/push-api/7-1.report_customize_wi
 
 .cbl → /usr/local/site-jma-receipt/cobol
 .red → /usr/local/site-jma-receipt/form
-
 
 =========================
          ビルド
@@ -98,7 +94,6 @@ https://ftp.orca.med.or.jp/pub/data/receipt/tec/push-api/7-1.report_customize_wi
 .dia
 .red
 .so（COBOL共有ライブラリ）
-
 
 =========================
           印刷
