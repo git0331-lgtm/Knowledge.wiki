@@ -1,19 +1,19 @@
 ```csharp
 === 資料 ===
 
-★オンプレ
+■オンプレ
 https://www.orca.med.or.jp/receipt/users/tec/monpe.html
 https://ftp.orca.med.or.jp/pub/data/nintei/form-custom-tool-monpe.pdf
 https://ftp.orca.med.or.jp/pub/data/receipt/tec/monpe-version-up-for-ver470.pdf
 https://www.orca.med.or.jp/receipt/users/tec/customize_howto.html
 
-★クラウド
+■クラウド
 https://ftp.orca.med.or.jp/pub/data/receipt/tec/push-api/7-1.report_customize_with_orca_api_20211001.pdf
 
 
 === 仕組み ===
 
-★オンプレ
+■オンプレ
 =========================
        開発（※１）
 =========================
@@ -115,7 +115,14 @@ COBOLプログラムからCALLされる印刷制御サブルーチン（ライ�
 （※3）
 lpなど
 
-★クラウド（編集中）
+
+■クラウド（編集中）
+
+.rb（COBOL内部処理を担うやつ）
+.tlf（.red的なの）
+※ .incは不要（レスポンスのJSONがそもそもデータ入り、データ定義体）
+
+
 push-exchangerとプラグインが頑張ってくれる
 
 ORCSMKPRTの役割を担うプログラムをRubyで実装しないといけないのかなぁ
