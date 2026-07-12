@@ -20,7 +20,7 @@ https://ftp.orca.med.or.jp/pub/data/receipt/tec/push-api/7-1.report_customize_wi
 
 ① MONPEで帳票レイアウト作成     （.red）
 ② red2incでCOBOLデータ定義体作成（.inc）
-③ プログラム既存利用 or 新規作成（.cbl）
+③ 後述の★パターン１の時は不要・★２と３の時は必要（.cbl）
 
 （※１）
 /usr/lib/jma-receipt/         --- ORCA本体
