@@ -18,8 +18,8 @@ https://ftp.orca.med.or.jp/pub/data/receipt/tec/push-api/7-1.report_customize_wi
        開発（※１）
 =========================
 
-① MONPEで帳票レイアウト作成     （.red）
-② red2incでCOBOLデータ定義体作成（.inc）
+① MONPEで帳票レイアウト作成 （.red）
+② red2incでCOBOLデータ定義体作成で、後述のsite-upgrade.sh実行時に自動生成（.inc）
 ③ 後述の★パターン１の時は不要・★２と３の時は必要（.cbl）
 
 （※１）
