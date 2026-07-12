@@ -6,7 +6,7 @@ https://www.orca.med.or.jp/receipt/users/tec/push-api/index.html?utm_source=chat
 
 === 仕組み（編集中） ===
 
-.rb（COBOL内部処理を担うやつ）
+.rb（帳票プログラム本体・オンプレでCOBOL内部処理を担ってたやつ）
 .tlf（.red的なの）（ruby版monpe）（簡単に.redを変換させられたらいいな、地道に修正なのか）
 .incは不要（レスポンスのJSONが、そもそもデータ入りデータ群）
 
