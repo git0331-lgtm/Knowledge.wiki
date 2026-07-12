@@ -14,15 +14,10 @@ https://ftp.orca.med.or.jp/pub/data/receipt/tec/push-api/7-1.report_customize_wi
 === 仕組み ===
 
 ■オンプレ
-=========================
-       開発（※１）
-=========================
 
-① MONPEで帳票レイアウト作成 （.red）
-② red2incでCOBOLデータ定義体作成で、後述のsite-upgrade.sh実行時に自動生成（.inc）
-③ 後述の★パターン１の時は不要・★２と３の時は必要（.cbl）
-
-（※１）
+=========================
+          前提
+=========================
 /usr/lib/jma-receipt/         --- ORCA本体
 /usr/local/site-jma-receipt/  --- ユーザカスタマイズ
 /usr/lib/site-jma-receipt/    --- ユーザカスタマイズモジュール実行領域
@@ -30,6 +25,15 @@ https://ftp.orca.med.or.jp/pub/data/receipt/tec/push-api/7-1.report_customize_wi
 .red（カスタマイズ帳票テンプレート）（xmlデータ）
 .inc（COBOLデータ構造定義体）
 .cbl（帳票処理プログラム）
+
+
+=========================
+          開発
+=========================
+
+① MONPEで帳票レイアウト作成 （.red）
+② red2incでCOBOLデータ定義体作成で、後述のsite-upgrade.sh実行時に自動生成（.inc）
+③ 後述の★パターン１の時は不要・★２と３の時は必要（.cbl）
 
 ★パターン1
 既存帳票を編集（項目レイアウト変更・追加 - 位置変更・サイズ変更・文字追加など）
@@ -120,8 +124,7 @@ lpなど
 
 .rb（COBOL内部処理を担うやつ）
 .tlf（.red的なの）
-※ .incは不要（レスポンスのJSONがそもそもデータ入り、データ定義体）
-
+.incは不要（レスポンスのJSONが、そもそもデータ入りデータ群）
 
 push-exchangerとプラグインが頑張ってくれる
 
