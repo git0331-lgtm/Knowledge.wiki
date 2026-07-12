@@ -34,21 +34,21 @@ https://ftp.orca.med.or.jp/pub/data/receipt/tec/push-api/7-1.report_customize_wi
 ★パターン1
 既存帳票を編集（項目レイアウト変更・追加 - 位置変更・サイズ変更・文字追加など）
 
-コピー
+コピー元
 /usr/lib/jma-receipt/form/XXXX.red
 
-編集
+コピー先で編集
 /usr/local/site-jma-receipt/form/XXXX.red
 
 
 ★パターン２
 既存帳票を元に新項目追加（処方箋に予約日印字項目の作成など）
 
-コピー
+コピー元
 /usr/lib/jma-receipt/form/XXXX.red
 /usr/lib/jma-receipt/cobol/XXXX.cbl
 
-編集
+コピー先で編集
 /usr/local/site-jma-receipt/form/XXXX.red
 /usr/local/site-jma-receipt/cobol/XXXX.cbl
 
@@ -56,7 +56,7 @@ https://ftp.orca.med.or.jp/pub/data/receipt/tec/push-api/7-1.report_customize_wi
 ★パターン３
 帳票を新規作成
 
-作成
+新規作成
 /usr/local/site-jma-receipt/form/XXXX.red
 /usr/local/site-jma-receipt/cobol/XXXX.cbl
 
