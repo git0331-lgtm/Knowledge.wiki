@@ -8,7 +8,7 @@ https://ftp.orca.med.or.jp/pub/data/receipt/tec/monpe-version-up-for-ver470.pdf
 https://www.orca.med.or.jp/receipt/users/tec/customize_howto.html
 
 ■クラウド
-https://ftp.orca.med.or.jp/pub/data/receipt/tec/push-api/7-1.report_customize_with_orca_api_20211001.pdf
+https://www.orca.med.or.jp/receipt/users/tec/push-api/index.html?utm_source=chatgpt.com
 
 
 === 仕組み ===
