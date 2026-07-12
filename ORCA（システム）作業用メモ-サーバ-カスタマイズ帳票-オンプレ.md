@@ -38,7 +38,7 @@ https://www.orca.med.or.jp/receipt/users/tec/customize_howto.html
 
 
 ★パターン２
-既存帳票を元に新項目追加（処方箋に予約日印字項目の作成など）
+既存帳票を元に新項目追加 or ロジック追加（処方箋に予約日印字項目の作成・数式や文字列処理など）
 
 コピー元
 /usr/lib/jma-receipt/form/XXXX.red
