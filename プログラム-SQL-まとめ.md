@@ -1,3 +1,4 @@
+<pre>
 select ・・・ select 列名　or 計算式 or 固定値 or 関数 * from テーブル名
 ※　列名   : 列の内容
 ※　計算式 : 計算式の評価結果
@@ -368,3 +369,4 @@ select 列名 from テーブル名 where select 費目 from テーブル名 wher
 select 列名 from テーブル名 where 列名 in (select colalesce(費目, '不明') from テーブル名);
 ---------------------------------------------------------------------------------------------------------------------------------
 coalesce と case-when ・・・ nullの場合の初期値を else なしで設定できる
+</pre>
