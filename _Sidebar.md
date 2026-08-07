@@ -113,5 +113,5 @@
         * [SQLServer](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-C%23-%E3%82%AF%E3%83%A9%E3%82%B9-DB%E6%8E%A5%E7%B6%9A-SQLServer)
         * [ODBC](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-C%23-%E3%82%AF%E3%83%A9%E3%82%B9-DB%E6%8E%A5%E7%B6%9A-ODBC)
   * [SQL]
-    * [SQL Server系](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-SQL-%E3%81%BE%E3%81%A8%E3%82%81)
+    * [SQL Server系](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-SQL-SQL%20Server%E7%B3%BB)
     * [Postgre SQL系](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-SQL-Postre-SQL%E7%B3%BB)
