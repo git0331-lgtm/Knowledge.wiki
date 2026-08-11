@@ -1,18 +1,23 @@
 <details>
 <summary><strong>TOP</strong></summary>
 
+<!-- ==================== old 開始 ==================== -->
+
 <details>
 <summary><strong>old</strong></summary>
 
+
 <details>
-<summary><strong>ORCA（管理）</strong></summary>
+<summary>ORCA（管理）</summary>
 
 * [URL一覧](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E7%AE%A1%E7%90%86%EF%BC%89-URL%E4%B8%80%E8%A6%A7)
 
 </details>
+<!-- ↑ ORCA（管理）の締め -->
+
 
 <details>
-<summary><strong>ORCA（システム）</strong></summary>
+<summary>ORCA（システム）</summary>
 
 * 基本コマンド
   * [WebORCAオンプレ版](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89-%E5%9F%BA%E6%9C%AC%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-WebORCA%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E7%89%88)
@@ -74,10 +79,11 @@
   * [プレビュー不可](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89-%E4%B8%8D%E5%85%B7%E5%90%88-%E3%83%97%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E4%B8%8D%E5%8F%AF)
 
 </details>
+<!-- ↑ ORCA（システム）の締め -->
 
 
 <details>
-<summary><strong>医療DX</strong></summary>
+<summary>医療DX</summary>
 
 * オンライン資格確認
   * 不具合
@@ -95,10 +101,11 @@
 * PMH
 
 </details>
+<!-- ↑ 医療DXの締め -->
 
 
 <details>
-<summary><strong>Linux</strong></summary>
+<summary>Linux</summary>
 
 * Debian系
   * Ubuntu
@@ -124,10 +131,11 @@
     * [/etc/hosts](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E8%A8%AD%E5%AE%9A-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-etc-hosts)
 
 </details>
+<!-- ↑ Linuxの締め -->
 
 
 <details>
-<summary><strong>Windows</strong></summary>
+<summary>Windows</summary>
 
 * コマンド
   * システム
@@ -139,10 +147,11 @@
 * スクリプト
 
 </details>
+<!-- ↑ Windowsの締め -->
 
 
 <details>
-<summary><strong>ネットワーク</strong></summary>
+<summary>ネットワーク</summary>
 
 * [URL一覧](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-URL%E4%B8%80%E8%A6%A7)
 
@@ -150,10 +159,11 @@
   * [IP重複調査](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-%E9%9A%9C%E5%AE%B3-IP%E9%87%8D%E8%A4%87%E8%AA%BF%E6%9F%BB)
 
 </details>
+<!-- ↑ ネットワークの締め -->
 
 
 <details>
-<summary><strong>機器</strong></summary>
+<summary>機器</summary>
 
 * ネットワーク
   * ルータ
@@ -162,10 +172,11 @@
         * [DNSサーバ指定](https://github.com/git0331-lgtm/Knowledge/wiki/%E6%A9%9F%E5%99%A8-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-%E3%83%AB%E3%83%BC%E3%82%BF-YAMAHA-RTX830-DNS%E3%82%B5%E3%83%BC%E3%83%90%E6%8C%87%E5%AE%9A)
 
 </details>
+<!-- ↑ 機器の締め -->
 
 
 <details>
-<summary><strong>プログラム</strong></summary>
+<summary>プログラム</summary>
 
 * C#
   * [まとめ](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-C%23-%E3%81%BE%E3%81%A8%E3%82%81)
@@ -180,40 +191,68 @@
       * [ODBC](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-C%23-%E3%82%AF%E3%83%A9%E3%82%B9-DB%E6%8E%A5%E7%B6%9A-ODBC)
 
 * SQL
-  * [Postgre SQL系](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-SQL-Postre-SQL%E7%B3%BB)
+  * [SQL Server系](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-SQL-SQL%20Server%E7%B3%BB)
+  * [Postgre SQL系](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-SQL-Postgre-SQL%E7%B3%BB)
 
 </details>
+<!-- ↑ プログラムの締め -->
+
 
 </details>
+<!-- ↑ oldの締め -->
 
+<!-- ==================== old 終了 ==================== -->
+
+
+
+<!-- ==================== new 開始 ==================== -->
 
 <details>
 <summary><strong>new</strong></summary>
 
+
 <details>
-<summary><strong>Linux</strong></summary>
+<summary>日医ITシステム主任者</summary>
 
-* [概要](URL)
-* [コマンド](URL)
+* Linux
+  * Debian
+    * noname
+  * Ubuntu
+    * noname
 
-</details>
-
+* 日本医師会ORCA管理機構
+  * WebORCA
+  * PostgreSQL
 
 <!--
-ここから新しい試験勉強用ページを追加していく
+ここに今後、日医IT主任者のページを追加していきます。
 
 例：
 
-<details>
-<summary><strong>Ubuntu</strong></summary>
+* Ubuntu
+  * 基礎
+  * コマンド
+  * systemd
+  * ネットワーク
 
-* [概要](URL)
-* [コマンド](URL)
+* ORCA
+  * WebORCA
+  * PostgreSQL
 
-</details>
-
+* 試験対策
+  * 過去問
+  * 重要事項
 -->
 
 </details>
+<!-- ↑ 日医IT主任者の締め -->
+
 
 </details>
+<!-- ↑ newの締め -->
+
+<!-- ==================== new 終了 ==================== -->
+
+
+</details>
+<!-- ↑ TOPの締め -->
