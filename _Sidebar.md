@@ -6,6 +6,10 @@
 <details>
 <summary><strong>old</strong></summary>
 
+<!-- ==================== ~2026/08/11 開始 ==================== -->
+
+<details>
+<summary><strong>~2026/08/11</strong></summary>
 
 <details>
 <summary>ORCA（管理）</summary>
@@ -197,6 +201,10 @@
 </details>
 <!-- ↑ プログラムの締め -->
 
+</details>
+<!-- ↑ ~2026/08/11の締め -->
+
+<!-- ==================== ~2026/08/11 終了 ==================== -->
 
 </details>
 <!-- ↑ oldの締め -->
@@ -250,26 +258,6 @@
 
   * PostgreSQL
     * noname
-
-<!--
-ここに今後、日医IT主任者のページを追加していきます。
-
-例：
-
-* Ubuntu
-  * 基礎
-  * コマンド
-  * systemd
-  * ネットワーク
-
-* ORCA
-  * WebORCA
-  * PostgreSQL
-
-* 試験対策
-  * 過去問
-  * 重要事項
--->
 
 </details>
 <!-- ↑ 日医IT主任者の締め -->
