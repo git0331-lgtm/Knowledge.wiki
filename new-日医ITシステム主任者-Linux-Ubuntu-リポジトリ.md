@@ -17,10 +17,16 @@ Multiverse       ×               ×               コミュニティ   非OSS+�
 ├─ apt
 └─ Ubuntuの基本システムを構成するパッケージ
 
+★Universe
+標準サポートではUniverse/Multiverseは公式サポート対象外
+Ubuntu Proによる追加保でサポート対象になる
+
 ★Restricted
 Canonicalがサポート・保守するclosed source packages
 主にproprietary device driversなど
 
 ★Multiverse
+標準サポートではUniverse/Multiverseは公式サポート対象外
+Ubuntu Proによる追加保でサポート対象になる
 
 </pre>
