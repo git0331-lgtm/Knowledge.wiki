@@ -38,9 +38,10 @@ non-free-firmware     ×            ×                  各パッケージのメ
 DFSG（Debian Free Software Guidline）に適合するパッケージ
 
 ★DFSG（Debian Free Software Guideline）
+https://www.debian.org/social_contract.ja.html#guidelines
+
 Debianがどのようなソフトウェアを「フリーソフトウェア」と認めるかを定めた10項目の基準（ガイドライン）
 ソフトウェアライセンスがDFSGを満たし、Debian本体（main）に含めることができるかを判断するために使用
-https://www.debian.org/social_contract.ja.html#guidelines
 
 ※有料であることが非DFSGではない
 
