@@ -2,11 +2,11 @@
 ★コンポーネント（パッケージを分類したグループ）
 主に「Open/Closed source」×「Ubuntu base packages / Community packages」 の2軸で分類
 
-          | フリー／OSS | Ubuntu base |　   保守     |  意味
-Main             ○             ○        Canonical     OSS＋Ubuntu基本
-Universe         ○             ×        コミュニティ   OSS＋コミュニティ
-Restricted       ×             ○        Canonical     非OSS＋Ubuntu基本（主にドライバ・ファームウェア等）
-Multiverse       ×             ×        コミュニティ   非OSS+コミュニティ+ライセンス・法的制約等があるものを含む
+             |  OSS | Ubuntu base |　   保守     |  意味
+Main             ○         ○        Canonical     OSS＋Ubuntu base
+Universe         ○         ×        コミュニティ   OSS＋community
+Restricted       ×         ○        Canonical     非OSS＋Ubuntu base（主にドライバ・ファームウェア等）
+Multiverse       ×         ×        コミュニティ   非OSS+community+proprietary（ライセンス・法的制約等があるものを含む）
 
 ★Main
 Ubuntuの基本となるパッケージ
