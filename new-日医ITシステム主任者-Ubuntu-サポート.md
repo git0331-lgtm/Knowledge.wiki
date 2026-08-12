@@ -22,7 +22,7 @@ Ubuntuのセキュリティ警告文書（USN-1234-1）
 
 ★Ubuntu Pro（旧: Ubuntu Advantage）
 無料版（Personal）　- 個人利用の場合は最大5台まで無料
-有償版　　　　　　　- 法人・商用利用や無料枠を超える利用向け
+有償版             - 法人・商用利用や無料枠を超える利用向け
 
 ★ESM（Extended Security Maintenance）（Ubuntu Proに含まれるサービス）
 標準サポート終了後も【5年間】セキュリティアップデートを提供
