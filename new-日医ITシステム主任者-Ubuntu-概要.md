@@ -10,9 +10,7 @@ ex : 新しいUbuntuのカーネルを、古いLTSでも使えるように移植
 ★HWE(HardWare Enablement)
 Ubuntu LTSを維持したまま、新しいハードウェアに対応するため、後続のUbuntuリリースで採用された、
 新しいLinuxカーネルや表示・グラフィック関連パッケージを、そのLTS向けに提供する仕組み
-
 LTSリリースでのみ有効
-https://ubuntu.com/kernel/docs/reference/hwe-kernels/
 
 ★旧HWE方式
 Ubuntu 12.04・14.04世代の旧方式では、ポイントリリースごとに異なるHWEスタックを提供し、
