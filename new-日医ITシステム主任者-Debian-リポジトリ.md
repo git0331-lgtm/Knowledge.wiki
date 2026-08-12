@@ -12,7 +12,7 @@ non-free-firmware     ×            ×                  各パッケージのメ
    Debian Security Teamによる公式セキュリティサポート対象外
 
 ※ ただし、セキュリティ問題を修正可能で、パッケージメンテナ等が正しい修正版を提供した場合
-   Debian Security Teamがその更新を処理し、Security Advisoryを公開することがある
+   Debian Security Teamがその更新を処理し、Security Advisoryを公開することがある（順序逆）
 
 ★main
 機能するためにmain外のソフトウェアを必要としない
