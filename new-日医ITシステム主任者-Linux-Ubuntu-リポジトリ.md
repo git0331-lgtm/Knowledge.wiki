@@ -45,7 +45,7 @@ OSSかどうかについては、OSIのOSDに適合するかを重要な基準�
 OSDに適合しない（非OSS）ソフトウェアでもCanonicalが配布可能なものをRestricted等として提供する場合がある
 proprietary device drivers・firmwareなど
 
-★フリーライセンス
+★代表的なフリー／OSSライセンス
 GNU/GPL v2/V3
 https://www.gnu.org/copyleft/gpl.html
 
