@@ -8,9 +8,9 @@ UNIXライクなOSのカーネル
 作者名の保持
 
 ★GNU（GNU is Not Unix）
-GNU General Public License（GPL）などのフリーソフトウェアライセンスに基づいて配布（GNU/GPL）
 UNIX互換のオペレーティングシステムをフリーソフトウェアとして開発・配布するプロジェクト
 そのプロジェクトによって開発されたソフトウェア群の総称
+GPLのフリーソフトウェアライセンスに基づいて配布
 
 Coreutils（cp、mv、ls、rmなどの基本コマンド）
 GCC（C/C++などのコンパイラ）
