@@ -27,4 +27,7 @@ Legacy Support add-on：+5年 → 合計15年
   ・セキュリティ更新
   ・バグ修正
   ・安定版向け更新（SRU等）
+
+★SRU（Stable Release Update）
+現在サポート中のUbuntu安定版に対するパッケージ更新
 </pre>
