@@ -224,13 +224,13 @@
 
 * Linux
   * Linux
-    * [outline](https://github.com/git0331-lgtm/Knowledge/wiki/new-%E6%97%A5%E5%8C%BBIT%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%B8%BB%E4%BB%BB%E8%80%85-Linux)
+    * [概要](https://github.com/git0331-lgtm/Knowledge/wiki/new-%E6%97%A5%E5%8C%BBIT%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%B8%BB%E4%BB%BB%E8%80%85-Linux)
   * Debian
-    * [outline](https://github.com/git0331-lgtm/Knowledge/wiki/new-%E6%97%A5%E5%8C%BBIT%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%B8%BB%E4%BB%BB%E8%80%85-Debian)
+    * [概要](https://github.com/git0331-lgtm/Knowledge/wiki/new-%E6%97%A5%E5%8C%BBIT%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%B8%BB%E4%BB%BB%E8%80%85-Debian)
   * Ubuntu
-    * [outline](https://github.com/git0331-lgtm/Knowledge/wiki/new-%E6%97%A5%E5%8C%BBIT%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%B8%BB%E4%BB%BB%E8%80%85-Ubuntu)
+    * [概要](https://github.com/git0331-lgtm/Knowledge/wiki/new-%E6%97%A5%E5%8C%BBIT%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%B8%BB%E4%BB%BB%E8%80%85-Ubuntu)
     * [リポジトリ](https://github.com/git0331-lgtm/Knowledge/wiki/new-%E6%97%A5%E5%8C%BBIT%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%B8%BB%E4%BB%BB%E8%80%85-Linux-Ubuntu-%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA)
-    * [サポート](https://github.com/git0331-lgtm/Knowledge/wiki/new-%E6%97%A5%E5%8C%BBIT%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%B8%BB%E4%BB%BB%E8%80%85-Ubuntu)
+    * [サポート](https://github.com/git0331-lgtm/Knowledge/wiki/new-%E6%97%A5%E5%8C%BBIT%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%B8%BB%E4%BB%BB%E8%80%85-Ubuntu-%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88)
 
 * 日本医師会ORCA管理機構
   * WebORCA
