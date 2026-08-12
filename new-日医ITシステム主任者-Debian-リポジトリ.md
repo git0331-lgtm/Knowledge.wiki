@@ -3,10 +3,10 @@
 主に「DFSG適合性」・「Debian distribution」の観点で分類
 
                     | DFSG | Debian distribution |         通常保守         |   セキュリティサポート   |
-main                   ○            ○                 各パッケージのメンテナ       Debian Security Team
-contrib                ○            ×                 各パッケージのメンテナ               ×
-non-free               ×            ×                 各パッケージのメンテナ               ×
-non-free-firmware      ×            ×                 各パッケージのメンテナ               ×
+Main                   ○            ○                 各パッケージのメンテナ       Debian Security Team
+Contrib                ○            ×                 各パッケージのメンテナ               ×
+Non-free               ×            ×                 各パッケージのメンテナ               ×
+Non-free-firmware      ×            ×                 各パッケージのメンテナ               ×
 
 ※ contrib / non-free / non-free-firmware は
    Debian Security Teamによる公式セキュリティサポート対象外
@@ -14,17 +14,17 @@ non-free-firmware      ×            ×                 各パッケージのメ
 ※ ただし、セキュリティ問題を修正可能で、パッケージメンテナ等が正しい修正版を提供した場合
    Debian Security Teamがその更新を処理し、Security Advisoryを公開することがある（順序逆）
 
-★main
+★Main
 機能するためにmain外のソフトウェアを必要としない
 
-★contrib
+★Contrib
 機能するためにmain外のソフトウェアを必要とする
 
-★non-free
+★Non-free
 ソースコード利用・改変・再配布・用途に制限がある
 特許など法的問題がある
 
-★non-free-firmware
+★Non-free-firmware
 主にハードウェアを初期化・利用・更新するために必要な非フリーのファームウェアを収録
 
 ※ 2022年にISO・Liveイメージに非フリーファームウェアを含めることが決定
@@ -33,7 +33,6 @@ non-free-firmware      ×            ×                 各パッケージのメ
 </pre>
 
 <pre>
-
 ★フリーソフトウェア
 DFSG（Debian Free Software Guidline）に適合するパッケージ
 
