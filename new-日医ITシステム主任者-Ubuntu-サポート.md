@@ -19,7 +19,9 @@ https://launchpad.net/
 （※2）USN（Ubuntu Security Notice）
 Ubuntuのセキュリティ警告文書（USN-1234-1）
 どのソフトに問題があり、どのような影響を受け、どう更新すれば良いか記載されている
+</pre>
 
+<pre>
 ★Ubuntu Pro（旧: Ubuntu Advantage）
 無料版（Personal）　- 個人利用の場合は最大5台まで無料
 有償版             - 法人・商用利用や無料枠を超える利用向け
