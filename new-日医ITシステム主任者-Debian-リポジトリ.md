@@ -30,8 +30,20 @@ non-free-firmware     ×            ×                  各パッケージのメ
 ※ 2022年にISO・Liveイメージに非フリーファームウェアを含めることが決定
 ※ インストール用ISOに必要なファームウェアを含めてもよいという方針（今）
 ※ Wi-Fiが動かない → Wi-Fiのファームウェアがnon-free（昔）・non-free-firmware（今）
+</pre>
 
-※お金を取ること自体はDFSG違反ではない
+<pre>
+
+★フリーソフトウェア
+DFSG（Debian Free Software Guidline）に適合するパッケージ
+
+★DFSG（Debian Free Software Guideline）
+Debianがどのようなソフトウェアを「フリーソフトウェア」と認めるかを定めた10項目の基準（ガイドライン）
+ソフトウェアライセンスがDFSGを満たし、Debian本体（main）に含めることができるかを判断するために使用
+https://www.debian.org/social_contract.ja.html#guidelines
+
+※有料であることが非DFSGではない
+
 ① 0円、ソース公開、改変可能、再配布可能
    → DFSG適合
    → mainに入れる可能性がある
@@ -47,15 +59,4 @@ non-free-firmware     ×            ×                  各パッケージのメ
 ④ お金を取って販売されているが、
    DFSG上の利用・改変・再配布の自由を満たす
    → 「有料だからnon-free」とはならない
-
-</pre>
-
-<pre>
-★DFSG（Debian Free Software Guideline）
-Debianがどのようなソフトウェアを「フリーソフトウェア」と認めるかを定めた10項目の基準（ガイドライン）
-ソフトウェアライセンスがDFSGを満たし、Debian本体（main）に含めることができるかを判断するために使用
-https://www.debian.org/social_contract.ja.html#guidelines
-
-★フリーソフトウェア
-DFSG（Debian Free Software Guidline）に適合するパッケージ
 </pre>
