@@ -1,5 +1,7 @@
 <pre>
 ★コンポーネント（パッケージを分類したグループ）
+「Open/Closed source」×「Ubuntu base packages / Community packages」 の2軸
+
           | フリー／OSS | Canonical標準サポート |　   保守    |  意味
 Main             ○               ○               Canonical    OSS＋Ubuntu基本
 Universe         ○               ×               コミュニティ  OSS＋コミュニティ
