@@ -5,5 +5,6 @@ Debian GNU/Linuxの開発・保守するプロジェクト
 ★DFSG（Debian Free Software Guideline）
 どのようなソフトウェアをDebianは『フリーソフトウェア』と認めるかを定めた10項目の基準（ガイドライン）
 ソフトウェアライセンスがフリーソフトウェアライセンスであり、Debianの一部として含めることが可能か判定するために使用
+
 https://www.debian.org/social_contract.ja.html#guidelines
 </pre>
