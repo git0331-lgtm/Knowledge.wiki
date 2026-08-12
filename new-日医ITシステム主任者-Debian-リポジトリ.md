@@ -3,10 +3,10 @@
 主に「DFSG適合性」・「Debian distribution」の観点で分類
 
                     | DFSG | Debian distribution |         通常保守         |   セキュリティサポート   |
-Main                   ○            ○                 各パッケージのメンテナ       Debian Security Team
-Contrib                ○            ×                 各パッケージのメンテナ               ×
-Non-free               ×            ×                 各パッケージのメンテナ               ×
-Non-free-firmware      ×            ×                 各パッケージのメンテナ               ×
+Main                   ○            ○                各パッケージのメンテナ       Debian Security Team
+Contrib                ○            ×                各パッケージのメンテナ               ×
+Non-free               ×            ×                各パッケージのメンテナ               ×
+Non-free-firmware      ×            ×                各パッケージのメンテナ               ×
 
 ※ contrib / non-free / non-free-firmware は
    Debian Security Teamによる公式セキュリティサポート対象外
