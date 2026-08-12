@@ -3,8 +3,6 @@
 Debian ProjectのDebian GNU/LinuxをベースにしたLinuxディストリビューション
 Canonical Ltd.が支援しているUbuntuコミュニティが開発
 
-★（省略）2.3 Ubuntuの特徴～2.3.1 Ubuntuのバージョンとコードネーム
-
 ★ バックポート
 新しいソフトウェア、新機能または修正を、古いOS・ソフトウェアでも利用できるように適合させて提供
 ex : 新しいUbuntuのカーネルを、古いLTSでも使えるように移植
