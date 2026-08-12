@@ -16,8 +16,10 @@ OpenSSL・systemd・bash・aptなど
 標準サポートではUniverse/MultiverseはCanonical保守対象外
 
 ★Restricted
-proprietary device driversなど
+proprietary device drivers
+ファームウェアなど
 
 ★Multiverse
+ライセンス・再配布・法的制約などを含むことがある
 標準サポートではUniverse/MultiverseはCanonical保守対象外
 </pre>
