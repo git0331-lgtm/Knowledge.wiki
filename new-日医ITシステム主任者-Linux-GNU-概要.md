@@ -1,6 +1,6 @@
 <pre>
 ★GNU Project
-フリーなUNIX互換OSを開発・保守するプロジェクト
+フリーなUNIX互換OSを開発するプロジェクト
 成果物 : GNU
 
 ★GNU packages
