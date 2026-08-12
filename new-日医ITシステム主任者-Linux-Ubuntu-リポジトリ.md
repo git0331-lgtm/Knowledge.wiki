@@ -9,13 +9,13 @@ Restricted       ×               ○               Canonical     非OSS＋Ubunt
 Multiverse       ×               ×               コミュニティ   非OSS+コミュニティ+ライセンス・法的制約等があるものを含む
 
 ★Main
-
+Ubuntuの基本となるパッケージ
 ├─ Linuxカーネル
 ├─ OpenSSL
 ├─ systemd
 ├─ bash
 ├─ apt
-└─ Ubuntuの基本システムを構成するパッケージ
+└─ etc...
 
 ★Universe
 Ubuntuの基本部分に必要ない、OSSの要件を満たすコミュニティ側パッケージ
@@ -33,5 +33,4 @@ Ubuntuの基本部分に必要ない、OSSの要件を満たさないコミュ�
 
 ※標準サポートではUniverse/Multiverseは公式サポート・保守の対象外
 ※Ubuntu Proによる追加保でサポート・保守の対象になる
-
 </pre>
