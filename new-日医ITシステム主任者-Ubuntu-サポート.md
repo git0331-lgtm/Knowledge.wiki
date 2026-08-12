@@ -1,5 +1,5 @@
 <pre>
-★Ubuntuサポート（Canonical Ltd.が無償・有償サポートを提供）
+★Ubuntuサポート
 オフィシャルドキュメント
 https://help.ubuntu.com/
 
