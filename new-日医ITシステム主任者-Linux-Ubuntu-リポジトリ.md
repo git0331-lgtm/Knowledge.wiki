@@ -39,7 +39,9 @@ OSIはDFSGからDebian固有の部分などを修正してOSDを作成
 OSDの条件を満たすライセンス
 
 ★Ubuntuライセンスポリシー
-Ubuntuがソフトウェアを採用・配布するときのライセンスに関する方針（https://www.ubuntu.com/licensing）
+https://www.ubuntu.com/licensing
+
+Ubuntuがソフトウェアを採用・配布するときのライセンスに関する方針
 OSSかどうかについては、OSIのOSDに適合するかを重要な基準（ガイドライン）としている
 
 OSDに適合しない（非OSS）ソフトウェアでもCanonicalが配布可能なものをRestricted等として提供する場合がある
