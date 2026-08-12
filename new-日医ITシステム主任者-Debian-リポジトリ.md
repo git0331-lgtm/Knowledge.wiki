@@ -3,7 +3,7 @@
 主に「DFSG適合性」・「Debian distribution」の2軸で分類
 
                    | DFSG |　   Debian distribution　｜    保守     |  意味
-Main                  ○                 ○
+main                  ○                 ○
 contrib               ○                 ×
 non-free              ×                 ×
 non-free-firmware    ○/×                ×
