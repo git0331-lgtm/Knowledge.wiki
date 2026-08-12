@@ -2,7 +2,7 @@
 ★コンポーネント（パッケージを分類したグループ）
 主に「Open/Closed source」×「Ubuntu base packages / Community packages」 の2軸で分類
 
-              | OSS | Ubuntu base |　   保守     |  意味
+              | OSS | Ubuntu base |　   保守     |  　　  意味　　　　 |
 Main             ○         ○         Canonical     OSS＋Ubuntu base
 Universe         ○         ×         Community     OSS＋community
 Restricted       ×         ○         Canonical     非OSS＋Ubuntu base
