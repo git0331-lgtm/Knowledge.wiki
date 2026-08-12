@@ -18,7 +18,7 @@ Ubuntuの基本となるパッケージ
 └─ etc...
 
 ★Universe
-Ubuntuの基本部分に必要ない、OSSの要件を満たすコミュニティ側パッケージ
+Ubuntuの基本部分に含まれない、OSSの要件を満たすコミュニティ側パッケージ
 標準サポートではUniverse/MultiverseはCanonical保守対象外
 
 ★Restricted
