@@ -16,5 +16,5 @@ Legacy Support add-on：+5年 → 合計15年
 
 ★非LTS（Interim release）
 原則6か月ごとにリリース（4月・10月）
-サポート：9か月
+標準サポート：9か月
 </pre>
