@@ -37,7 +37,9 @@ OSIはDFSGからDebian固有の部分などを修正してOSDを作成
 
 ★OSS License（Open Source Software Licence）
 OSDの条件を満たすライセンス
+</pre>
 
+<pre>
 ★Ubuntuライセンスポリシー
 https://www.ubuntu.com/licensing
 
