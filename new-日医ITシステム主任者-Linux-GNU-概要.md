@@ -3,11 +3,10 @@
 フリーなUNIX互換OSを開発・保守するプロジェクト
 成果物 : GNU
 
-★GNU（GNU's Not Unix）
-GNU Projectが開発するUNIX互換のフリーなOS
-GNUシステムは、多数のGNUソフトウェア（GNU packages）などで構成される
+★GNU packages
+GNUは多数のGNU packagesで構成される
 
-主なGNUソフトウェア
+主なGNU packages
 ・Coreutils（cp、mv、ls、rmなどの基本コマンド）
 ・GCC（C/C++などのコンパイラ）
 ・glibc（標準Cライブラリ）
@@ -15,10 +14,9 @@ GNUシステムは、多数のGNUソフトウェア（GNU packages）などで�
 ・Bash（シェル）
 など
 
-GNUソフトウェアの多くはGPLで配布される
-
-※すべてのGNUソフトウェアがGPLというわけではない
-※LGPLなど他のフリーソフトウェアライセンスを使用するものもある
+GNU packagesの多くはGPLで配布される
+すべてのGNUソフトウェアがGPLというわけではない
+LGPLなど他のフリーソフトウェアライセンスを使用するものもある
 
 ★GPL（GNU General Public License）
 GNU Projectが作成したフリーソフトウェアライセンス・コピーレフト型ライセンス
