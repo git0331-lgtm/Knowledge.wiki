@@ -1,10 +1,10 @@
 <pre>
 ★コンポーネント（パッケージを分類したグループ）
-コンポーネント　　フリーソフト	Canonicalサポート
-Main                 〇　　　　　　 〇　　　　     ※Canonical公式サポート
-Universe　　　　　　  〇　　　　　　 ✕　　　　　    ※コミュニティサポート
-Restricted           ✕　　　　　   〇　　　　　    ※Canonical公式サポート（Ubuntuを動かすために必要）
-Multiverse           ✕　　　　　　 ✕　　　　　    ※Restrictedで代替可能（Ubuntuに必須ではない）
+          | フリー／OSS | Canonical標準サポート |　   保守    |  意味
+Main             ○               ○               Canonical    Ubuntuの基本部分を構成するOSS
+Universe         ○               ×               コミュニティ  OSS
+Restricted       ×               ○                            非OSS（Ubuntuの基本部分に必要と判断された主にドライバ・ファームウェア等）
+Multiverse       ×               ×                            OSSの要件を満たさないコミュニティ側パッケージでライセンス・法的制約等を含む
 
 mainコンポーネント
 ├─ Linuxカーネル
