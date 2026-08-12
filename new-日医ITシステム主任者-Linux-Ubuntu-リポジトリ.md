@@ -23,3 +23,26 @@ proprietary device drivers
 ライセンス・再配布・法的制約などを含むことがある
 標準サポートではUniverse/MultiverseはCanonical保守対象外
 </pre>
+
+<pre>
+★Ubuntuライセンスポリシー
+https://www.ubuntu.com/licensing
+ソフトウェアのライセンスがオープンソースとして認められる条件を満たすかどうかを基準に分類
+Ubuntuの考え方はDebianのDFSGと非常に近く、DFSGはOSIのOpen Source Definitionの基礎になっている
+
+★Ubuntuガイドライン
+一部例外を除きDFSGにほぼ準拠（非フリーのドライバーやファームウェアを利用しやすくしている）
+
+★フリーライセンス
+GNU/GPL v2/V3
+https://www.gnu.org/copyleft/gpl.html
+
+BSD Style License
+https://www.debian.org/misc/bsd.license)
+
+Artistic
+http://dev.perl.com/licenses/Artistic.html
+
+MIT
+https://opensource.org/licenses/MIT
+</pre>
