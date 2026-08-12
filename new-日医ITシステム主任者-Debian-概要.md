@@ -1,7 +1,6 @@
 <pre>
 ★Debian Project
-フリーなオペレーティングシステム開発の為のボランティア団体
-Debian GNU/Linuxの開発、メンテナンス
+Debian GNU/Linuxの開発・保守するプロジェクト
 
 ★DFSG（Debian Free Software Guideline）
 どのようなソフトウェアをDebianは『フリーソフトウェア』と認めるかを定めた10項目の基準（ガイドライン）
