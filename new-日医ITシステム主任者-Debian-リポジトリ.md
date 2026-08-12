@@ -1,12 +1,18 @@
 <pre>
 ★コンポーネント（パッケージを分類したグループ）
-主に「DFSG適合性」・「Debian distribution」の2軸で分類
+主に「DFSG適合性」・「Debian distribution」の観点で分類
 
-                   | DFSG |　  Debian distribution　 ｜　    通常保守     　 |   セキュリティサポート |
-main                  ○               ○　　　　　　　　 各パッケージのメンテナ    Debian Security Team
-contrib               ○               ×　　　　　　　　 各パッケージのメンテナ    ×（Security Advisoryを元にメンテナ等が修正版を提供することはある）
-non-free              ×               ×                各パッケージのメンテナ    ×（Security Advisoryを元にメンテナ等が修正版を提供することはある）
-non-free-firmware     ×               ×                各パッケージのメンテナ    ×（Security Advisoryを元にメンテナ等が修正版を提供することはある）
+                    | DFSG | Debian distribution |         通常保守            | セキュリティサポート   |
+main                  ○            ○                  各パッケージのメンテナ       Debian Security Team
+contrib               ○            ×                  各パッケージのメンテナ               ×
+non-free              ×            ×                  各パッケージのメンテナ               ×
+non-free-firmware     ×            ×                  各パッケージのメンテナ               ×
+
+※ contrib / non-free / non-free-firmware は
+   Debian Security Teamによる公式セキュリティサポート対象外
+
+※ ただし、セキュリティ問題を修正可能で、パッケージメンテナ等が正しい修正版を提供した場合
+   Debian Security Teamがその更新を処理し、Security Advisoryを公開することがある
 
 ★main
 機能するためにmain外のソフトウェアを必要としない
