@@ -10,6 +10,5 @@ https://www.debian.org/social_contract.ja.html#guidelines
 どのようなソフトウェアをDebianは『フリーソフトウェア』と認めるかを定めた10項目の基準
 
 ソフトウェアライセンスがフリーソフトウェアライセンスであり、
-Debianの一部として含めることが可能か判定するために、
-Debianプロジェクトが使用しているガイドライン
+Debianの一部として含めることが可能か判定するために使用
 </pre>
