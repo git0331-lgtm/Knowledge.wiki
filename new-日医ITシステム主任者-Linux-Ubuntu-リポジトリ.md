@@ -24,22 +24,6 @@ proprietary device drivers・firmwareなど
 </pre>
 
 <pre>
-★OSI（Open Source Initiative）
-オープンソースを推進する非営利団体
-OSDを管理・維持し、ライセンスがOSDに適合するかを審査・承認する組織
-
-★OSD（Open Source Definition）
-オープンソースと呼べるライセンスの条件を示す基準
-OSDに適合するライセンスの条件で提供されるソフトウェア = オープンソースソフトウェア
-
-OSDの基礎はDFSG（Debian Free Software Guidelines）
-OSIはDFSGからDebian固有の部分などを修正してOSDを作成
-
-★OSS License（Open Source Software Licence）
-OSDの条件を満たすライセンス
-</pre>
-
-<pre>
 ★Ubuntuライセンスポリシー
 https://www.ubuntu.com/licensing
 
@@ -61,4 +45,20 @@ http://dev.perl.com/licenses/Artistic.html
 
 MIT
 https://opensource.org/licenses/MIT
+</pre>
+
+<pre>
+★OSI（Open Source Initiative）
+オープンソースを推進する非営利団体
+OSDを管理・維持し、ライセンスがOSDに適合するかを審査・承認する組織
+
+★OSD（Open Source Definition）
+オープンソースと呼べるライセンスの条件を示す基準
+OSDに適合するライセンスの条件で提供されるソフトウェア = オープンソースソフトウェア
+
+OSDの基礎はDFSG（Debian Free Software Guidelines）
+OSIはDFSGからDebian固有の部分などを修正してOSDを作成
+
+★OSS License（Open Source Software Licence）
+OSDの条件を満たすライセンス
 </pre>
