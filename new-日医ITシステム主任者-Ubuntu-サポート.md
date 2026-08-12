@@ -1,6 +1,6 @@
 <pre>
 ★Ubuntuサポート（Canonical Ltd.が無償・有償サポートを提供）
- オフィシャルドキュメント
+オフィシャルドキュメント
 https://help.ubuntu.com/
 
 LaunchPadへの問い合わせ（※1）
