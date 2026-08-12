@@ -3,25 +3,6 @@
 Debian ProjectのDebian GNU/LinuxをベースにしたLinuxディストリビューション
 Canonical Ltd.が支援しているUbuntuコミュニティが開発
 
-★Ubuntuライセンスポリシー
-https://www.ubuntu.com/licensing
-
-ガイドライン（Ubuntuプロジェクトが使用）
-一部例外を除きDFSGにほぼ準拠（非フリーのドライバーやファームウェアを利用しやすくしている）
-
-★フリーライセンス（Ubuntuがフリーと認めているライセンス）
-GPL v2/V3
-https://www.gnu.org/copyleft/gpl.html)
-
-BSD
-https://www.debian.org/misc/bsd.license)
-
-Artistic
-http://dev.perl.com/licenses/Artistic.html
-
-MIT
-https://opensource.org/licenses/MIT
-
 ★（省略）2.3 Ubuntuの特徴～2.3.1 Ubuntuのバージョンとコードネーム
 
 ★ バックポート
