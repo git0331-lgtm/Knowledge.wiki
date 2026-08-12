@@ -17,7 +17,8 @@ OpenSSL・systemd・bash・aptなど
 
 ★Restricted
 proprietary device drivers
-ファームウェアなど
+firmware
+など
 
 ★Multiverse
 ライセンス・再配布・法的制約などを含むことがある
@@ -41,11 +42,11 @@ OSDの条件を満たすライセンス
 
 ★Ubuntuライセンスポリシー
 Ubuntuがソフトウェアを採用・配布するときのライセンスに関する方針（https://www.ubuntu.com/licensing）
-OSSかどうかについては、Open Source Initiative（OSI）のOpen Source Definition（OSD）に適合するかを重要な基準としている
-firmwareやproprietary driverなど、OSDに適合しないものでもCanonicalが配布可能なものをRestricted等として提供する場合がある
+OSSかどうかについては、OSIのOSDに適合するかを重要な基準（ガイドライン）としている
 
-★Ubuntuガイドライン
-OSDに適合するライセンスを原則とし、driver/firmware等に例外を認めている
+OSDに適合しない（非OSS）ソフトウェアでもCanonicalが配布可能なものをRestricted等として提供する場合がある
+proprietary device drivers・firmware
+など
 
 ★フリーライセンス
 GNU/GPL v2/V3
