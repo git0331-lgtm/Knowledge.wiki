@@ -3,10 +3,10 @@
 主に「Open/Closed source」×「Ubuntu base packages / Community packages」 の2軸で分類
 
              |  OSS | Ubuntu base |　   保守     |  意味
-Main             ○         ○        Canonical     OSS＋Ubuntu base
-Universe         ○         ×        コミュニティ   OSS＋community
-Restricted       ×         ○        Canonical     非OSS＋Ubuntu base（主にドライバ・ファームウェア等）
-Multiverse       ×         ×        コミュニティ   非OSS+community+proprietary（ライセンス・法的制約等があるものを含む）
+Main             ○         ○         Canonical     OSS＋Ubuntu base
+Universe         ○         ×         Community     OSS＋community
+Restricted       ×         ○         Canonical     非OSS＋Ubuntu base（主にドライバ・ファームウェア等）
+Multiverse       ×         ×         Community     非OSS+community+proprietary（ライセンス・法的制約等があるものを含む）
 
 ★Main
 Ubuntu base packages
