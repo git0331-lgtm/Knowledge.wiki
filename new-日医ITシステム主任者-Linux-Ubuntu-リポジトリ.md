@@ -26,20 +26,27 @@ proprietary device drivers
 
 <pre>
 ★OSI（Open Source Initiative）
-DFSGはOSIのOpen Source Definitionの基礎になっている
+オープンソースを推進する非営利団体
+OSDを管理・維持し、ライセンスがOSDに適合するかを審査・承認する組織
 
 ★OSD（Open Source Definition）
 オープンソースと呼べるライセンスの条件を示す基準
-OSIのOSDに適合する条件でライセンスされたソフトウェア = オープンソースソフトウェア
+OSDに適合するライセンスの条件で提供されるソフトウェア = オープンソースソフトウェア
+
+OSDの基礎はDFSG（Debian Free Software Guidelines）
+OSIはDFSGからDebian固有の部分などを修正してOSDを作成
+
+★OSS License（Open Source Software Licence）
+OSDの条件を満たすライセンス
 
 ★Ubuntuライセンスポリシー
 https://www.ubuntu.com/licensing
 Ubuntuがソフトウェアを採用・配布するときのライセンスに関する方針
-OSSかどうかについてはOpen Source Initiative（OSI）のOpen Source Definition（OSD）に適合するかを重要な基準としている。
+OSSかどうかについては、Open Source Initiative（OSI）のOpen Source Definition（OSD）に適合するかを重要な基準としている。
 ただし、firmwareやproprietary driverなど、OSDに適合しないものでもCanonicalが配布可能なものをRestricted等として提供する場合がある。
 
 ★Ubuntuガイドライン
-一部例外を除きDFSGにほぼ準拠（非フリーのドライバーやファームウェアを利用しやすくしている）
+OSDに適合するライセンスを原則とし、driver/firmware等に例外を認めている
 
 ★フリーライセンス
 GNU/GPL v2/V3
