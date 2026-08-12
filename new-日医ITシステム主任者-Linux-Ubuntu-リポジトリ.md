@@ -16,9 +16,7 @@ OpenSSL・systemd・bash・aptなど
 標準サポートではUniverse/MultiverseはCanonical保守対象外
 
 ★Restricted
-proprietary device drivers
-firmware
-など
+proprietary device drivers・firmwareなど
 
 ★Multiverse
 ライセンス・再配布・法的制約などを含むことがある
@@ -45,8 +43,7 @@ Ubuntuがソフトウェアを採用・配布するときのライセンスに�
 OSSかどうかについては、OSIのOSDに適合するかを重要な基準（ガイドライン）としている
 
 OSDに適合しない（非OSS）ソフトウェアでもCanonicalが配布可能なものをRestricted等として提供する場合がある
-proprietary device drivers・firmware
-など
+proprietary device drivers・firmwareなど
 
 ★フリーライセンス
 GNU/GPL v2/V3
