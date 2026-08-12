@@ -2,11 +2,11 @@
 ★コンポーネント（パッケージを分類したグループ）
 主に「DFSG適合性」・「Debian distribution」の2軸で分類
 
-                   | DFSG |　   Debian distribution　｜    保守     |  意味
-main                  ○                 ○
-contrib               ○                 ×
-non-free              ×                 ×
-non-free-firmware    ○/×                ×
+                   | DFSG |　  Debian distribution　 ｜　       通常保守     　   |   セキュリティサポート
+main                  ○               ○　　　　　　　　    各パッケージのメンテナ      Debian Security Team
+contrib               ○               ×　　　　　　　　    各パッケージのメンテナ      ×（Security Advisoryを元にメンテナ等が修正版を提供することはある）
+non-free              ×               ×                   各パッケージのメンテナ      ×（Security Advisoryを元にメンテナ等が修正版を提供することはある）
+non-free-firmware     ×               ×                   各パッケージのメンテナ      ×（Security Advisoryを元にメンテナ等が修正版を提供することはある）
 
 ★main
 機能するためにmain外のソフトウェアを必要としない
@@ -19,8 +19,7 @@ non-free-firmware    ○/×                ×
 特許など法的問題がある
 
 ★non-free-firmware
-ハードウェアを初期化・利用・更新するために必要な非フリーのファームウェアを主に収録する
-DFSGに適合しない場合がある（ソースコードが提供されない・改変制限がある）
+主にハードウェアを初期化・利用・更新するために必要な非フリーのファームウェアを収録
 
 ※ 2022年にISO・Liveイメージに非フリーファームウェアを含めることが決定
 ※ インストール用ISOに必要なファームウェアを含めてもよいという方針（今）
