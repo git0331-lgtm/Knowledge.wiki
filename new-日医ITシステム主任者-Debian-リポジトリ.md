@@ -1,5 +1,7 @@
 <pre>
 ★コンポーネント（パッケージを分類したグループ）
+主にDFSG適合性や依存関係で分類
+
 main　　 - 完全にフリーソフトウェア・正式なDebian（bash・gcc・vim）
 contrib　- ソフトウェア自体はフリーソフトウェアだが動作には非フリーソフトウェア要素がある（steam）
 non-free - 完全に非フリーソフトウェア（Google Chrome・NVIDIA Driver）
