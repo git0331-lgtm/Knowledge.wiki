@@ -1,3 +1,4 @@
+<pre>
 ★Ubuntuサポート（Canonical Ltd.が無償・有償サポートを提供）
  オフィシャルドキュメント
 https://help.ubuntu.com/
@@ -37,3 +38,4 @@ Ubuntu Proの10年間が終了した後、さらに5年間セキュリティ保�
 
 ★Livepatch（Ubuntu Proに含まれるサービス）
 カーネルの一部セキュリティ更新を再起動なしで適用
+</pre>
