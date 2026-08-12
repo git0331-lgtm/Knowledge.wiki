@@ -14,6 +14,8 @@ Legacy Support add-on：+5年 → 合計15年
 リリース : 原則3か月後（初回）、その後は6か月ごと
 
 標準サポート : 元LTSと同じ
+Ubuntu Pro：+5年 → 合計10年
+Legacy Support add-on：+5年 → 合計15年
 
 セキュリティ更新
 重要なバグ修正
