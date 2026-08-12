@@ -26,9 +26,6 @@ DFSGに適合しない場合がある（ソースコードが提供されない�
 ※ インストール用ISOに必要なファームウェアを含めてもよいという方針（今）
 ※ Wi-Fiが動かない → Wi-Fiのファームウェアがnon-free（昔）・non-free-firmware（今）
 
-※フリーソフトウェア
-※DFSG（Debian Free Software Guidline）に適合するパッケージのことを指している
-
 ※お金を取ること自体はDFSG違反ではない
 ① 0円、ソース公開、改変可能、再配布可能
    → DFSG適合
@@ -53,4 +50,7 @@ DFSGに適合しない場合がある（ソースコードが提供されない�
 Debianがどのようなソフトウェアを「フリーソフトウェア」と認めるかを定めた10項目の基準（ガイドライン）
 ソフトウェアライセンスがDFSGを満たし、Debian本体（main）に含めることができるかを判断するために使用
 https://www.debian.org/social_contract.ja.html#guidelines
+
+★フリーソフトウェア
+DFSG（Debian Free Software Guidline）に適合するパッケージ
 </pre>
