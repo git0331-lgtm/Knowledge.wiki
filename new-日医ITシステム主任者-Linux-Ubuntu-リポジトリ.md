@@ -2,11 +2,11 @@
 ★コンポーネント（パッケージを分類したグループ）
 主に「Open/Closed source」×「Ubuntu base packages / Community packages」 の2軸で分類
 
-          | フリー／OSS | Canonical標準サポート |　   保守     |  意味
-Main             ○               ○               Canonical     OSS＋Ubuntu基本
-Universe         ○               ×               コミュニティ   OSS＋コミュニティ
-Restricted       ×               ○               Canonical     非OSS＋Ubuntu基本（主にドライバ・ファームウェア等）
-Multiverse       ×               ×               コミュニティ   非OSS+コミュニティ+ライセンス・法的制約等があるものを含む
+          | フリー／OSS | Ubuntu base |　   保守     |  意味
+Main             ○             ○        Canonical     OSS＋Ubuntu基本
+Universe         ○             ×        コミュニティ   OSS＋コミュニティ
+Restricted       ×             ○        Canonical     非OSS＋Ubuntu基本（主にドライバ・ファームウェア等）
+Multiverse       ×             ×        コミュニティ   非OSS+コミュニティ+ライセンス・法的制約等があるものを含む
 
 ★Main
 Ubuntuの基本となるパッケージ
@@ -19,18 +19,13 @@ Ubuntuの基本となるパッケージ
 
 ★Universe
 Ubuntuの基本部分に必要ない、OSSの要件を満たすコミュニティ側パッケージ
-
-※標準サポートではUniverse/Multiverseは公式サポート・保守の対象外
-※Ubuntu Proによる追加保でサポート・保守の対象になる
+標準サポートではUniverse/MultiverseはCanonical保守対象外
 
 ★Restricted
-Ubuntuの基本部分に必要ある、OSSの要件を満たさないコミュニティ側パッケージ
+Ubuntuの基本部分に含まれる、OSSの要件を満たさないコミュニティ側パッケージ
 主にproprietary device driversなど
 
 ★Multiverse
-Ubuntuの基本部分に必要ない、OSSの要件を満たさないコミュニティ側パッケージ
-ライセンス・法的制約等があるものを含む
-
-※標準サポートではUniverse/Multiverseは公式サポート・保守の対象外
-※Ubuntu Proによる追加保でサポート・保守の対象になる
+Ubuntuの基本部分に必要ない、OSSの要件を満たさないコミュニティ側パッケージ（ライセンス・法的制約等があるものを含む）
+標準サポートではUniverse/MultiverseはCanonical保守対象外
 </pre>
