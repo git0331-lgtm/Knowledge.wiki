@@ -226,17 +226,180 @@
     * [リポジトリ](https://github.com/git0331-lgtm/Knowledge/wiki/new-%E6%97%A5%E5%8C%BBIT%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%B8%BB%E4%BB%BB%E8%80%85-Debian-%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA)
   * Ubuntu
     * [概要](https://github.com/git0331-lgtm/Knowledge/wiki/new-%E6%97%A5%E5%8C%BBIT%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%B8%BB%E4%BB%BB%E8%80%85-Ubuntu-%E6%A6%82%E8%A6%81)
-    * [リポジトリ](https://github.com/git0331-lgtm/Knowledge/wiki/new-%E6%97%A5%E5%8C%BBIT%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%B8%BB%E4%BB%BB%E8%80%85-Linux-Ubuntu-%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA)
     * [リリース](https://github.com/git0331-lgtm/Knowledge/wiki/new-%E6%97%A5%E5%8C%BBIT%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%B8%BB%E4%BB%BB%E8%80%85-Ubuntu-%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9)
     * [サポート](https://github.com/git0331-lgtm/Knowledge/wiki/new-%E6%97%A5%E5%8C%BBIT%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%B8%BB%E4%BB%BB%E8%80%85-Ubuntu-%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88)
-    * <details>
-      <summary>ハードウェア</summary>
+    * [リポジトリ](https://github.com/git0331-lgtm/Knowledge/wiki/new-%E6%97%A5%E5%8C%BBIT%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%B8%BB%E4%BB%BB%E8%80%85-Linux-Ubuntu-%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA)
 
-       * [grub]()
-       * [カーネル]()
-       * [GUI]()
-       * [キーボード]()
-       * [udev]()
+    * <details>
+      <summary>起動・カーネル</summary>
+
+      * [起動処理]()
+      * [GRUB]()
+      * [カーネル]()
+      * [initramfs]()
+
+      </details>
+
+    * <details>
+      <summary>systemd・サービス</summary>
+
+      * [systemd]()
+      * [unit]()
+      * [target]()
+      * [service]()
+      * [systemctl]()
+
+      </details>
+
+    * <details>
+      <summary>デバイス・ハードウェア</summary>
+
+      * [udev]()
+      * [デバイスファイル]()
+      * [PCI]()
+      * [USB]()
+      * [キーボード]()
+
+      </details>
+
+    * <details>
+      <summary>ストレージ</summary>
+
+      * [ディスク]()
+      * [lsblk]()
+      * [パーティション]()
+      * [LVM]()
+      * [swap]()
+
+      </details>
+
+    * <details>
+      <summary>ファイル・ファイルシステム</summary>
+
+      * [ファイルシステム]()
+      * [マウント]()
+      * [iノード]()
+      * [ハードリンク]()
+      * [シンボリックリンク]()
+
+      </details>
+
+    * <details>
+      <summary>ネットワーク</summary>
+
+      * [Netplan]()
+      * [NetworkManager]()
+      * [systemd-networkd]()
+
+      * [ifupdown]()
+        * [networking.service]()
+        * [ifup]()
+        * [ifdown]()
+        * [ifquery]()
+        * [/etc/network/interfaces]()
+
+      * [systemd-resolved]()
+
+      * [iproute2]()
+        * [ip]()
+        * [ss]()
+        * [tc]()
+
+      * [DNS]()
+      * [ルーティング]()
+
+      </details>
+
+    * <details>
+      <summary>ユーザー・権限</summary>
+
+      * [ユーザー]()
+      * [グループ]()
+      * [パーミッション]()
+      * [sudo]()
+      * [chmod]()
+      * [chown]()
+      * [umask]()
+
+      </details>
+
+    * <details>
+      <summary>GUI・デスクトップ</summary>
+
+      * [GUI]()
+      * [ディスプレイマネージャ]()
+      * [GNOME]()
+      * [Wayland]()
+      * [X11]()
+
+      </details>
+
+    * <details>
+      <summary>プロセス・ジョブ</summary>
+
+      * [プロセス]()
+      * [ps]()
+      * [top]()
+      * [kill]()
+      * [cron]()
+      * [at]()
+
+      </details>
+
+    * <details>
+      <summary>ログ</summary>
+
+      * [systemd-journald]()
+      * [journalctl]()
+      * [/var/log]()
+      * [logrotate]()
+
+      </details>
+
+    * <details>
+      <summary>セキュリティ</summary>
+
+      * [AppArmor]()
+      * [firewall]()
+      * [SSH]()
+
+      </details>
+
+    * <details>
+      <summary>パッケージ管理</summary>
+
+      * [パッケージ]()
+      * [apt]()
+      * [apt-get]()
+      * [dpkg]()
+      * [snap]()
+
+      </details>
+
+    * <details>
+      <summary>シェル・コマンド</summary>
+
+      * ファイル検索
+        * [find]()
+
+      * テキスト処理
+        * [grep]()
+
+      * コマンド連携
+        * [パイプ]()
+        * [xargs]()
+        * [リダイレクト]()
+
+      * シェル機能
+        * [ワイルドカード]()
+        * [環境変数]()
+
+      </details>
+
+    * <details>
+      <summary>その他</summary>
+
+      * [その他]()
 
       </details>
 
