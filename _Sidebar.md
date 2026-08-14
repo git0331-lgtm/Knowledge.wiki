@@ -1,17 +1,3 @@
-
-
-
-DB API
-https://d2t000000ethreaq.lightning.force.com/lightning/r/Case/500Q900002EP9QSIA1/view
-
-電子処方箋
-https://d2t000000ethreaq.lightning.force.com/lightning/r/Case/500Q900002MGOVKIA5/view
-
-Canon（第2世代）
-https://d2t000000ethreaq.lightning.force.com/lightning/r/500Q900002NgeVpIAJ/view
-
-
-
 <!-- ============================================================ -->
 <!-- TOP：開始 -->
 <!-- ============================================================ -->
