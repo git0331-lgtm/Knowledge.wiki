@@ -282,8 +282,8 @@
     * <details>
       <summary>概要</summary>
 
-      * [概要](https://github.com/git0331-lgtm/Knowledge/wiki/Debian-%E6%A6%82%E8%A6%81)
-      * [リポジトリ](https://github.com/git0331-lgtm/Knowledge/wiki/Debian-%E6%A6%82%E8%A6%81-%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA)
+      * [概要](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Debian-%E6%A6%82%E8%A6%81)
+      * [リポジトリ](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Debian-%E6%A6%82%E8%A6%81-%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA)
 
       </details>
 
