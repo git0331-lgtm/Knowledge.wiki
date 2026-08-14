@@ -264,7 +264,7 @@
     * <details>
       <summary>概要</summary>
 
-      * [概要](https://github.com/git0331-lgtm/Knowledge/wiki/new-%E6%97%A5%E5%8C%BBIT%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%B8%BB%E4%BB%BB%E8%80%85-Linux-%E6%A6%82%E8%A6%81)
+      * [概要](https://github.com/git0331-lgtm/Knowledge/wiki/new-Linux-%E6%A6%82%E8%A6%81-%E6%A6%82%E8%A6%81)
 
       </details>
 
@@ -277,7 +277,7 @@
     * <details>
       <summary>概要</summary>
 
-      * [概要](https://github.com/git0331-lgtm/Knowledge/wiki/new-%E6%97%A5%E5%8C%BBIT%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%B8%BB%E4%BB%BB%E8%80%85-Linux-GNU-%E6%A6%82%E8%A6%81)
+      * [概要](https://github.com/git0331-lgtm/Knowledge/wiki/new-Linux-GNU-%E6%A6%82%E8%A6%81-%E6%A6%82%E8%A6%81)
 
       </details>
 
@@ -290,8 +290,8 @@
     * <details>
       <summary>概要</summary>
 
-      * [概要](https://github.com/git0331-lgtm/Knowledge/wiki/new-%E6%97%A5%E5%8C%BBIT%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%B8%BB%E4%BB%BB%E8%80%85-Debian-%E6%A6%82%E8%A6%81)
-      * [リポジトリ](https://github.com/git0331-lgtm/Knowledge/wiki/new-%E6%97%A5%E5%8C%BBIT%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%B8%BB%E4%BB%BB%E8%80%85-Debian-%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA)
+      * [概要](https://github.com/git0331-lgtm/Knowledge/wiki/new-Debian-%E6%A6%82%E8%A6%81-%E6%A6%82%E8%A6%81)
+      * [リポジトリ](https://github.com/git0331-lgtm/Knowledge/wiki/new-Debian-%E6%A6%82%E8%A6%81-%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA)
 
       </details>
 
