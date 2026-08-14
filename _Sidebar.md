@@ -214,7 +214,7 @@
 
 
 <details>
-<summary>日医ITシステム主任者</summary>
+<summary>Linux</summary>
 
 * Linux
     * <details>
@@ -437,34 +437,38 @@
 
       </details>
 
-* 日本医師会ORCA管理機構
-  * WebORCA
-    * オンプレ版
-      * サーバ構築()
-      * クライアント設定()
-    * クラウド版
-      * クライアント設定()
+</details>
 
-  * 医療DX
-    * オンプレ版
-      * オンライン資格確認()
-    * クラウド版
-      * オンライン資格確認()
+<details>
+<summary>日本医師会ORCA管理機構</summary>
 
-  * その他
-    * WebQKAN
-      * クライアント設定()
-    * 日医特定健康診査システム
-      * noname
-    * 医見書（意見書・指示書作成ソフト）
-      * noname
-    * DiedAi（死亡診断書（検案書）作成ソフト）
-      * noname
-    * MI_CAN（紹介状作成プログラム for 地域医療連携）
-      * noname
+* WebORCA
+  * オンプレ版
+    * サーバ構築()
+    * クライアント設定()
+  * クラウド版
+    * クライアント設定()
 
-  * PostgreSQL
+* 医療DX
+  * オンプレ版
+    * オンライン資格確認()
+  * クラウド版
+    * オンライン資格確認()
+
+* その他
+  * WebQKAN
+    * クライアント設定()
+  * 日医特定健康診査システム
     * noname
+  * 医見書（意見書・指示書作成ソフト）
+    * noname
+  * DiedAi（死亡診断書（検案書）作成ソフト）
+    * noname
+  * MI_CAN（紹介状作成プログラム for 地域医療連携）
+    * noname
+
+* PostgreSQL
+  * noname
 
 </details>
 <!-- ↑ 日医IT主任者の締め -->
