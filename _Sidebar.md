@@ -406,7 +406,7 @@
         * [ifquery]()
         * [/etc/network/interfaces]()
 
-      * [systemd-resolved]()
+      * [systemd-resolved](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-systemd%E2%80%90resolved)
 
       * [iproute2](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-iproute2)
         * [ip]()
