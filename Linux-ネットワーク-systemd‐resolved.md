@@ -48,40 +48,51 @@ DNS情報が一切ない場合の最終手段
 
 <pre>
 ★NSS（Name Service Switch）
-名前解決を「どの情報源に聞くか」振り分ける案内係
-NSSモジュールへ処理を振り分ける仕組み
+名前サービス情報を「どの情報源から、どの順番で取得するか」振り分けるglibcの仕組み
+NSSサービス／NSSモジュールへ処理を振り分ける案内係
 
-Linux上のアプリケーションがの情報源をどの順番で調べるか決定
-ホスト名・ユーザー名・グループ名・サービス名・ネットワーク名など
+対象となる情報の例：
+・ホスト名とIPアドレス
+・ユーザー名とUID
+・グループ名とGID
+・ネットワークサービス名とポート番号
+  例：ssh → 22/tcp
+・ネットワーク名
+など
 
-常駐デーモンではない
-DNS専用ではない
+※ systemdの常駐デーモンではない
+※ DNS専用の仕組みではない
+※ NSSを利用しないアプリケーションも存在する
 
-1.アプリケーションがgetent、ping、sshを実行し、glibcの公開関数でNSSを呼び出し
-2.NSSは/etc/nsswitch.confを基に、どの情報源・　NSSサービス名（プラグインの識別名・登録名）へ処理を渡すか決定
+【処理の流れ】
 
-ex.
-/etc/nsswitch.conに書くNSSサービス名 resolve
-モジュールの実体である共有ライブラリ   libnss_resolve.so.2
+1. ユーザーがgetent・ping・sshなどのプログラムを実行
+2. プログラムがホスト名解決を必要とした場合、getaddrinfo()などのglibc公開関数を呼び出し
+3. glibc内部のNSS機構が/etc/nsswitch.confを確認
+4. /etc/nsswitch.confに記載されたNSSサービスを指定された順番で呼び出し
+
+機能・manページ上の名称 → nss-resolve
+/etc/nsswitch.confに書くNSSサービス名 → resolve
+モジュールの実体である共有ライブラリ    → libnss_resolve.so.2
 
 lib
 → ライブラリ
 
 .so
-→ Shared Object、共有ライブラリ
+→ Shared Object・共有ライブラリ
 
 .2
-→ NSSモジュールのインターフェース／ABIバージョン
+→ 共有ライブラリのABIメジャー番号・SONAMEに含まれる互換性の世代番号
 
-★nss-dns
+★設定例
 /etc/nsswitch.conf
 
 hosts:          files mdns4_minimal [NOTFOUND=return] dns
 
 files           　　　　　　　　　　  → /etc/hosts
 mdns4_minimal [NOTFOUND=return]     → mDNS（※1） + 結果状態がNOTFOUNDなら検索終了（※2）
-dns                                 → libnss_dns.so.2 → /etc/resolv.conf → 127.0.0.53 → systemd-resolved
-resolve                             → libnss_resolve.so.2 → AF_UNIXソケット（/run/systemd/resolve/io.systemd.Resolve）→ systemd-resolved
+dns                                 → dns（NSSサービス名）→ libnss_dns.so.2 → /etc/resolv.conf → 127.0.0.53 → systemd-resolved
+resolve                             → resolve（NSSサービス名）libnss_resolve.so.2 → AF_UNIXソケット（/run/systemd/resolve/io.systemd.Resolve）→ systemd-resolved
 
 （※1）
 mDNS（Multicast DNS）
@@ -91,10 +102,10 @@ mDNS（Multicast DNS）
 一般的な対象 → host.local
 
 （※2）
-SUCCESS  → 見つかった
+SUCCESS  → 該当情報が見つかった
 NOTFOUND → 情報源は利用できたが、該当項目が見つからなかった
-UNAVAIL  → 情報源・サービスが利用できない
-TRYAGAIN → 一時的に利用できない
+UNAVAIL  → 情報源またはNSSサービスを利用できなかった
+TRYAGAIN → 一時的な問題のため、現在は結果を取得できなかった
 </pre>
 
 <pre>
