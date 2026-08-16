@@ -13,4 +13,3 @@ Netplanが「実際のネットワーク設定をどのバックエンドに任�
 render は「描画する」「具体的な形にする」という意味
 実際に使えるバックエンド向け設定へ変換・反映
 </pre>
-[01-network-manager-all.yaml](https://github.com/user-attachments/files/31115124/01-network-manager-all.yaml)
