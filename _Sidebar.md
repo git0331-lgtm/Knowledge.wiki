@@ -317,7 +317,6 @@
     * <details>
       <summary>起動・カーネル</summary>
 
-      * [概要]()
       * [GRUB]()
       * [カーネル]()
       * [initramfs]()
@@ -332,7 +331,6 @@
     * <details>
       <summary>systemd・サービス</summary>
 
-      * [概要]()
       * [systemd]()
       * [unit]()
       * [target]()
@@ -349,7 +347,6 @@
     * <details>
       <summary>デバイス・ハードウェア</summary>
 
-      * [概要]()
       * [udev]()
       * [デバイスファイル]()
       * [PCI]()
@@ -366,7 +363,6 @@
     * <details>
       <summary>ストレージ</summary>
 
-      * [概要]()
       * [ディスク]()
       * [lsblk]()
       * [パーティション]()
@@ -383,7 +379,6 @@
     * <details>
       <summary>ファイル・ファイルシステム</summary>
 
-      * [概要]()
       * [ファイルシステム]()
       * [マウント]()
       * [iノード]()
@@ -399,8 +394,6 @@
 
     * <details>
       <summary>ネットワーク</summary>
-
-      * [概要]()
 
       * [Netplan](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-Netplan)
       * [NetworkManager](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-NetWorkManager)
@@ -433,7 +426,6 @@
     * <details>
       <summary>ユーザー・権限</summary>
 
-      * [概要]()
       * [ユーザー]()
       * [グループ]()
       * [パーミッション]()
@@ -452,7 +444,6 @@
     * <details>
       <summary>GUI・デスクトップ</summary>
 
-      * [概要]()
       * [GUI]()
       * [ディスプレイマネージャ]()
       * [GNOME]()
@@ -469,7 +460,6 @@
     * <details>
       <summary>プロセス・ジョブ</summary>
 
-      * [概要]()
       * [プロセス]()
       * [ps]()
       * [top]()
@@ -487,7 +477,6 @@
     * <details>
       <summary>ログ</summary>
 
-      * [概要]()
       * [systemd-journald]()
       * [journalctl]()
       * [/var/log]()
@@ -503,7 +492,6 @@
     * <details>
       <summary>セキュリティ</summary>
 
-      * [概要]()
       * [AppArmor]()
       * [firewall]()
       * [SSH]()
@@ -518,7 +506,6 @@
     * <details>
       <summary>パッケージ管理</summary>
 
-      * [概要]()
       * [パッケージ]()
       * [apt]()
       * [apt-get]()
