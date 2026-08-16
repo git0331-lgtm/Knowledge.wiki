@@ -56,6 +56,7 @@ full    = Internet到達性を確認できた
 
 IPv4 / IPv6ごとの結果表示はない
 NetWorkManagerは設定を別設定として保持している
+これは、このプロファイルで使用する設定情報である
 
 ipv4.method
 ipv4.addresses
