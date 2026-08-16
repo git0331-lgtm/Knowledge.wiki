@@ -21,13 +21,13 @@ nmcli -f connection.id,ipv4.method,ipv4.addresses,ipv4.gateway,ipv4.dns connecti
 ★基本設定ファイル
 /etc/NetworkManager/NetworkManager.conf
 
-★接続設定（永続的）
+★接続プロファイル（永続的）
 /etc/NetworkManager/system-connections/XXXXX.nmconnection
 
-★接続設定（一時的・実行中のみ）
+★接続プロファイル（一時的・実行中のみ）
 /run/NetworkManager/system-connections/XXXXX.nmconnection
 
-★接続設定（システムやパッケージが用意）
+★接続プロファイル（システムやパッケージが用意）
 /usr/lib/NetworkManager/system-connections/XXXXX.nmconnection
 </pre>
 
