@@ -44,18 +44,23 @@ nmcli networking connectivity
 NetworkManagerが見たネットワーク／Internet到達性の状態を5段階で表示するコマンド
 grep -R -n "^\s*\(uri\|enabled\|interval\|response\)"/etc/NetworkManager /usr/lib/NetworkManager 2>/dev/null
 
-unknown = 判定不能・未判定
+unknown
+→ 判定不能・未判定
 
-none    = ネットワーク自体に接続していない
+none
+→ ネットワーク自体に接続していない
 
-portal  = キャプティブポータル等に捕まっている
-         （ホテルWi-Fiのログイン画面、認証画面、利用規約画面など）
+portal
+→ キャプティブポータル等に捕まっている
+  ホテルWi-Fiのログイン画面、認証画面、利用規約画面など
 
-limited = LAN等には接続している
-          portalとは判定されていない
-          しかしInternet到達性を確認できない
+limited
+→ LAN等には接続している
+  portalとは判定されていない
+  しかしインターネット到達性を確認できない
 
-full    = Internet到達性を確認できた
+full
+→ Internet到達性を確認できた
 
 ---
 
