@@ -85,6 +85,5 @@ getent ahostsv6 ubuntu.tokyo.macarne.com
 /etc/hosts に書いた設定が通常の名前解決で有効か
 getent hosts ubuntu.tokyo.macarne.com
 </pre>
-
 ![NetworkManager conf](https://github.com/user-attachments/assets/84975e39-6ddb-4ffc-b570-8660ed920695)
 ![有線接続 1 nmconnection](https://github.com/user-attachments/assets/90882406-ae6d-4efd-96b7-3996076c2b23)
