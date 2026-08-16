@@ -8,6 +8,19 @@ nmcli device status
 ★詳細表示（@NIC名）
 nmcli device show（@NIC名）
 
+（※1）
+--active
+現在アクティブになっている接続プロファイルだけ表示
+
+-f
+表示する項目を指定
+nmcli -f connection.id,ipv4.method,ipv4.addresses,ipv4.gateway,ipv4.dns connection show "有線接続 1"
+</pre>
+
+<pre>
+★基本設定ファイル
+/etc/NetworkManager/NetworkManager.conf
+
 ★接続設定（永続的）
 /etc/NetworkManager/system-connections/XXXXX.nmconnection
 
@@ -16,14 +29,6 @@ nmcli device show（@NIC名）
 
 ★接続設定（システムやパッケージが用意）
 /usr/lib/NetworkManager/system-connections/XXXXX.nmconnection
-
-（※1）
---active
-現在アクティブになっている接続プロファイルだけ表示
-
--f
-表示する項目を指定
-nmcli -f connection.id,ipv4.method,ipv4.addresses,ipv4.gateway,ipv4.dns connection show "有線接続 1"
 </pre>
 
 <pre>
@@ -71,17 +76,4 @@ ping -6 google.com
 
 curl -4 https://example.com
 curl -6 https://example.com
-
----
-
-files・mDNS・DNSなどの検索順を定義するファイル
-/etc/nsswitch.conf
-
-以下の方法で名前解決の結果を確認できる
-
-getent ahostsv4 ubuntu.tokyo.macarne.com
-getent ahostsv6 ubuntu.tokyo.macarne.com
-
-/etc/hosts に書いた設定が通常の名前解決で有効か
-getent hosts ubuntu.tokyo.macarne.com
 </pre>
