@@ -37,7 +37,7 @@ nmcli -f connection.id,ipv4.method,ipv4.addresses,ipv4.gateway,ipv4.dns connecti
 </pre>
 
 <pre>
-★Internet到達性確認（※1）
+★インターネット到達性確認（※1）
 nmcli networking connectivity
 
 （※1）
