@@ -1,3 +1,4 @@
+<pre>
 ★一覧表示（接続プロファイル）（※1）
 nmcli connection show （@NIC名）
 
@@ -6,9 +7,6 @@ nmcli device status
 
 ★詳細表示（@NIC名）
 nmcli device show（@NIC名）
-
-★Internet到達性確認（※2）
-nmcli networking connectivity
 
 ★接続設定（永続的）
 /etc/NetworkManager/system-connections/XXXXX.nmconnection
@@ -26,8 +24,13 @@ nmcli networking connectivity
 -f
 表示する項目を指定
 nmcli -f connection.id,ipv4.method,ipv4.addresses,ipv4.gateway,ipv4.dns connection show "有線接続 1"
+</pre>
 
-（※2）
+<pre>
+★Internet到達性確認（※1）
+nmcli networking connectivity
+
+（※1）
 NetworkManagerが見たネットワーク／Internet到達性の状態を5段階で表示するコマンド
 grep -R -n "^\s*\(uri\|enabled\|interval\|response\)"/etc/NetworkManager /usr/lib/NetworkManager 2>/dev/null
 
@@ -81,6 +84,7 @@ getent ahostsv6 ubuntu.tokyo.macarne.com
 
 /etc/hosts に書いた設定が通常の名前解決で有効か
 getent hosts ubuntu.tokyo.macarne.com
+</pre>
 
 ![NetworkManager conf](https://github.com/user-attachments/assets/84975e39-6ddb-4ffc-b570-8660ed920695)
 ![有線接続 1 nmconnection](https://github.com/user-attachments/assets/90882406-ae6d-4efd-96b7-3996076c2b23)
