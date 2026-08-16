@@ -57,6 +57,26 @@ Linux上のアプリケーションがの情報源をどの順番で調べるか
 常駐デーモンではない
 DNS専用ではない
 
+1.アプリケーションがglibcの公開関数でNSSを呼び出し
+2.NSSは/etc/nsswitch.confを基に、どの情報源・　NSSサービス名（プラグインの識別名・登録名）へ処理を渡すか決定
+
+ex.
+設定上の指定名     　　　　　　　resolve
+プラグインの識別名・登録名       nss-resolve
+実際のファイル     　　　　　　　libnss_resolve.so.2
+
+lib
+→ ライブラリ
+
+nss_resolve
+→ NSSのresolve用実装
+
+.so
+→ Shared Object、共有ライブラリ
+
+.2
+→ NSSモジュールのインターフェース／ABIバージョン
+
 ★nss-dns
 /etc/nsswitch.conf
 
