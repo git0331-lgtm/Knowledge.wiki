@@ -64,12 +64,10 @@ NSSサービス／NSSモジュールへ処理を振り分ける案内係
 ※ DNS専用の仕組みではない
 ※ NSSを利用しないアプリケーションも存在する
 
-【処理の流れ】
-
 1. ユーザーがgetent・ping・sshなどのプログラムを実行
-2. プログラムがホスト名解決を必要とした場合、getaddrinfo()などのglibc公開関数を呼び出し
+2. プログラムがホスト名解決を必要とした場合、getaddrinfo()などのglibc公開関数を呼び出す
 3. glibc内部のNSS機構が/etc/nsswitch.confを確認
-4. /etc/nsswitch.confに記載されたNSSサービスを指定された順番で呼び出し
+4. /etc/nsswitch.confから今回の問い合わせに合致するデータべース名の行から指定された順番でNSSサービスを呼び出す
 
 機能・manページ上の名称
 → nss-resolve
@@ -89,10 +87,13 @@ lib
 .2
 → 共有ライブラリのABIメジャー番号・SONAMEに含まれる互換性の世代番号
 
-★設定例
+★設定例（hosts）
 /etc/nsswitch.conf
 
 hosts:          files mdns4_minimal [NOTFOUND=return] dns
+
+hosts:
+→ データべース名
 
 files
 → /etc/hosts
@@ -125,6 +126,29 @@ UNAVAIL
 
 TRYAGAIN
 → 一時的な問題のため、現在は結果を取得できなかった
+
+★設定例（その他）
+passwdデータベース ＋ files
+→ /etc/passwd
+
+groupデータベース ＋ files
+→ /etc/group
+
+hostsデータベース ＋ files
+→ /etc/hosts
+
+servicesデータベース ＋ files
+→ /etc/services
+
+libnss_files.so.2
+├─ hosts用の検索機能
+├─ passwd用の検索機能
+├─ group用の検索機能
+├─ services用の検索機能
+└─ その他
+
+モジュール内関数の命名規則
+_nss_サービス名_処理名
 </pre>
 
 <pre>
