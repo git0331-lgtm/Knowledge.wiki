@@ -71,9 +71,14 @@ NSSサービス／NSSモジュールへ処理を振り分ける案内係
 3. glibc内部のNSS機構が/etc/nsswitch.confを確認
 4. /etc/nsswitch.confに記載されたNSSサービスを指定された順番で呼び出し
 
-機能・manページ上の名称 → nss-resolve
-/etc/nsswitch.confに書くNSSサービス名 → resolve
-モジュールの実体である共有ライブラリ    → libnss_resolve.so.2
+機能・manページ上の名称
+→ nss-resolve
+
+/etc/nsswitch.confに書くNSSサービス名
+→ resolve
+
+モジュールの実体である共有ライブラリ
+→ libnss_resolve.so.2
 
 lib
 → ライブラリ
@@ -89,10 +94,17 @@ lib
 
 hosts:          files mdns4_minimal [NOTFOUND=return] dns
 
-files           　　　　　　　　　　  → /etc/hosts
-mdns4_minimal [NOTFOUND=return]     → mDNS（※1） + 結果状態がNOTFOUNDなら検索終了（※2）
-dns                                 → dns（NSSサービス名）→ libnss_dns.so.2 → /etc/resolv.conf → 127.0.0.53 → systemd-resolved
-resolve                             → resolve（NSSサービス名）libnss_resolve.so.2 → AF_UNIXソケット（/run/systemd/resolve/io.systemd.Resolve）→ systemd-resolved
+files
+→ /etc/hosts
+
+mdns4_minimal [NOTFOUND=return]
+→ mDNS（※1）+ 結果状態がNOTFOUNDなら検索終了（※2）
+
+dns
+→ dns（NSSサービス名）→ libnss_dns.so.2 → /etc/resolv.conf → 127.0.0.53 → systemd-resolved
+
+resolve
+→ resolve（NSSサービス名）→ libnss_resolve.so.2 → AF_UNIXソケット（/run/systemd/resolve/io.systemd.Resolve）→ systemd-resolved
 
 （※1）
 mDNS（Multicast DNS）
@@ -102,10 +114,17 @@ mDNS（Multicast DNS）
 一般的な対象 → host.local
 
 （※2）
-SUCCESS  → 該当情報が見つかった
-NOTFOUND → 情報源は利用できたが、該当項目が見つからなかった
-UNAVAIL  → 情報源またはNSSサービスを利用できなかった
-TRYAGAIN → 一時的な問題のため、現在は結果を取得できなかった
+SUCCESS
+→ 該当情報が見つかった
+
+NOTFOUND
+→ 情報源は利用できたが、該当項目が見つからなかった
+
+UNAVAIL
+→ 情報源またはNSSサービスを利用できなかった
+
+TRYAGAIN
+→ 一時的な問題のため、現在は結果を取得できなかった
 </pre>
 
 <pre>
