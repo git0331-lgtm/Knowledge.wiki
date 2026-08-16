@@ -403,7 +403,7 @@
       * [概要]()
 
       * [Netplan](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-Netplan)
-      * [NetworkManager]()
+      * [NetworkManager](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-NetWorkManager)
       * [systemd-networkd]()
 
       * [ifupdown]()
