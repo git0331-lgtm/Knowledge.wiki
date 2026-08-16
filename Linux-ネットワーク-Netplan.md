@@ -5,7 +5,9 @@ NetworkManager or systemd-networkdを共通のYAML形式で設定するための
 </pre>
 
 <pre>
-★/etc/netplan/01-network-manager-all.yaml
+★レンダラー指定
+/etc/netplan/01-network-manager-all.yaml
+
 Netplanが「実際のネットワーク設定をどのバックエンドに任せるか」レンダラーを指定
 render は「描画する」「具体的な形にする」という意味
 実際に使えるバックエンド向け設定へ変換・反映
