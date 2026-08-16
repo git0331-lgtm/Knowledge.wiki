@@ -64,6 +64,7 @@ NSSサービス／NSSモジュールへ処理を振り分ける案内係
 ※ DNS専用の仕組みではない
 ※ NSSを利用しないアプリケーションも存在する
 
+★処理の流れ
 1. ユーザーがgetent・ping・sshなどのプログラムを実行
 2. プログラムがホスト名解決を必要とした場合、getaddrinfo()などのglibc公開関数を呼び出す
 3. glibc内部のNSS機構が/etc/nsswitch.confを確認
