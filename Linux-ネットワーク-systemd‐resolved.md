@@ -4,10 +4,9 @@ NICごとのDNSサーバー情報はNetwrokManager・systemd-networkdから渡�
 </pre>
 
 <pre>
-★状態確認（※1）
+★状態確認
 resolvectl status （@NIC名）
 
-（※1）
 NetworkManager・systemd-networkd・ifupdownなどから渡されたリンク単位のDNS
 それらがsystemd-resolved側へ渡ったか確認
 
@@ -21,6 +20,7 @@ Fallback DNS
 ★グローバルDNS
 /etc/systemd/resolved.conf
 
+systemd-resolved自身のグローバルDNS設定
 </pre>
 
 <pre>
