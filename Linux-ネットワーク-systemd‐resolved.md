@@ -57,19 +57,15 @@ Linux上のアプリケーションがの情報源をどの順番で調べるか
 常駐デーモンではない
 DNS専用ではない
 
-1.アプリケーションがglibcの公開関数でNSSを呼び出し
+1.アプリケーションがgetent、ping、sshを実行し、glibcの公開関数でNSSを呼び出し
 2.NSSは/etc/nsswitch.confを基に、どの情報源・　NSSサービス名（プラグインの識別名・登録名）へ処理を渡すか決定
 
 ex.
-設定上の指定名     　　　　　　　resolve
-プラグインの識別名・登録名       nss-resolve
-実際のファイル     　　　　　　　libnss_resolve.so.2
+/etc/nsswitch.conに書くNSSサービス名 resolve
+モジュールの実体である共有ライブラリ   libnss_resolve.so.2
 
 lib
 → ライブラリ
-
-nss_resolve
-→ NSSのresolve用実装
 
 .so
 → Shared Object、共有ライブラリ
@@ -82,15 +78,23 @@ nss_resolve
 
 hosts:          files mdns4_minimal [NOTFOUND=return] dns
 
-files             → /etc/hosts を見る
-mdns4_minimal     → mDNSを使う（※1）
-[NOTFOUND=return] → 条件によってここで検索を打ち切る
-dns               → nss-dns → libnss_dns.so.2 → /etc/resolv.conf → 127.0.0.53 → systemd-resolved
-resolve           → nss-resolve → libnss_resolve.so.2 → 127.0.0.53 → systemd-resolved
+files           　　　　　　　　　　  → /etc/hosts
+mdns4_minimal [NOTFOUND=return]     → mDNS（※1） + 結果状態がNOTFOUNDなら検索終了（※2）
+dns                                 → libnss_dns.so.2 → /etc/resolv.conf → 127.0.0.53 → systemd-resolved
+resolve                             → libnss_resolve.so.2 → AF_UNIXソケット（/run/systemd/resolve/io.systemd.Resolve）→ systemd-resolved
 
 （※1）
 mDNS（Multicast DNS）
-通常のDNSサーバを使わず、同一LAN内の端末同士で名前解決する仕組み
+
+通常のユニキャストDNSサーバーを使わず、同一リンク内へマルチキャストで問い合わせる名前解決方式
+実際のmDNS通信やキャッシュには通常 avahi-daemon が利用
+一般的な対象 → host.local
+
+（※2）
+SUCCESS  → 見つかった
+NOTFOUND → 情報源は利用できたが、該当項目が見つからなかった
+UNAVAIL  → 情報源・サービスが利用できない
+TRYAGAIN → 一時的に利用できない
 </pre>
 
 <pre>
