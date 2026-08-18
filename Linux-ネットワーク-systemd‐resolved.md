@@ -179,7 +179,6 @@ _nss_サービス名_処理名
 
 <pre>
 ★dns-priority
-
 NetworkManagerの設定
 
 ipv4.dns-priority
