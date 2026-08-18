@@ -164,17 +164,16 @@ _nss_サービス名_処理名
 
 <pre>
 ★DNS選択
-基本
+最長サフィックス一致（一つ）
 問い合わせ対象 : 最長サフィックス一致を選択する
 
-最長サフィックス一致（複数リンクまたはGlobal設定が持つ場合）
+最長サフィックス一致（複数）
 問い合わせ対象 : それらのDNSスコープ（並行問い合わせ）
 
-一致なし（どの検索／routing domainにも一致しない場合）
-問い合わせ対象 : DefaultRoute=yesのリンクDNS
-　　　　　　　　 Global DNS
+一致なし
+問い合わせ対象 : Link DNS（DefaultRoute=yes）・Global DNS
 
-★routing-only domain（~.）
+※routing-only domain（~.）
 すべてのDNS名に一致する
 
 </pre>
