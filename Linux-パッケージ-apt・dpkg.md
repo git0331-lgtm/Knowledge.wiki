@@ -155,7 +155,7 @@ sudo apt -f install <パッケージ名>
 
 <pre>
 ★一覧表示
-apt list <パッケージ名>
+apt list <オプション> <パッケージ名>
 
 --all-versions / -a
 利用可能な全バージョン
@@ -173,7 +173,7 @@ apt list <パッケージ名>
 APTでmanualマークされているパッケージ
 
 
-★apt list -v -a
+★apt list -v -a <パッケージ名>
 
 orcauser@ubuntu2204:~$ sudo apt list -v -a network-manager
 一覧表示... 完了
@@ -210,26 +210,79 @@ Ubuntu 22.04の元リリース用Archiveであるjammyに
 
 <pre>
 ★検索
-apt search
+apt search  <検索文字列>
 
-APTが持っているパッケージ情報から、パッケージ名や説明分に一致するものを検索
-リポジトリに存在する未インストールのパッケージも検索対象
+使用場面 : 関連パッケージ名・不特定パッケージなど
+検索範囲 : 主にAPTが持っているパッケージ情報のパッケージ名や説明分
+検索対象 : インストール済みパッケージ・未インストールパッケージ
+備考　　 : 正規表現を使用可
 
+--names-only
+主にパッケージ名を検索対象にする
 
-LC_ALL=C 
-
-コマンド出力を英語ロケールに固定
-日本語環境でも [インストール済み] ではなく [installed] として検索
-
-
+★apt serach --names-only '^network-manager$'
 ★apt search '^linux-generic' | grep '\[installed'
+</pre>
 
+<pre>
 ★確認
 apt policy <パッケージ名>
 apt-cache policy <パッケージ名>
 
-apt 候補バージョン・利用可能なバージョン・取得元
-dpkg インストール済みバージョン
+使用場面 : パッケージ名が分かっている時 - 「現在・候補・利用可能バージョン・取得元・優先度」など
+検索範囲 : 主にAPTが持っているパッケージ情報のパッケージ名や説明分
+検索対象 : インストール済みパッケージ・未インストールパッケージ
+備考　　 : 正規表現、使用可
+
+Installed
+→ 現在このPCにインストールされているバージョン
+
+Candidate
+→ 今apt installやapt upgradeを行った場合に
+  APTが選択する候補バージョン
+
+Version table
+→ APTが認識している利用可能な各バージョン
+
+取得元
+→ どのリポジトリ・Archiveから提供されるか
+
+APT優先度
+→ どのバージョンを候補として選ぶかの判断材料
+
+★apt policy network-manager
+
+network-manager:
+  Installed: 1.36.6-0ubuntu2.4
+  Candidate: 1.36.6-0ubuntu2.4
+  Version table:
+ *** 1.36.6-0ubuntu2.4 500
+        500 http://jp.archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages
+        100 /var/lib/dpkg/status
+     1.36.4-2ubuntu1 500
+        500 http://jp.archive.ubuntu.com/ubuntu jammy/main amd64 Packages
+
+Installed: 1.36.6-0ubuntu2.4
+→ 現在インストール済み
+
+Candidate: 1.36.6-0ubuntu2.4
+→ APTが現在選ぶ候補も同じ
+→ 現時点では、この候補への更新は不要
+
+jammy-updates
+→ 更新用Archiveに1.36.6-0ubuntu2.4が存在
+
+jammy
+→ Ubuntu 22.04の元リリースArchiveに
+  1.36.4-2ubuntu1が存在
+</pre>
+
+<pre>
+★英語ロケール
+LC_ALL=C 
+
+コマンド出力を英語ロケールに固定
+日本語環境でも [インストール済み] ではなく [installed] として検索
 </pre>
 
 <pre>
