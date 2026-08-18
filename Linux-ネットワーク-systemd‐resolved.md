@@ -38,6 +38,9 @@ getent hosts google.com
 </pre>
 
 <pre>
+★Link DNS
+
+
 ★Global DNS
 /etc/systemd/resolved.conf
 
@@ -157,74 +160,6 @@ libnss_files.so.2
 
 モジュール内関数の命名規則
 _nss_サービス名_処理名
-</pre>
-
-<pre>
-★Link DNS・Global DNS
-
-前提：
-
-Link enp0s3
-・DNS Server: 192.168.150.1
-・DefaultRoute: yes
-
-Global
-・DNS Server: 8.8.8.8
-
-
-google.comが、
-リンク単位・グローバルのどの検索／routing domainにも
-一致しない場合：
-
-192.168.150.1
-→ enp0s3のLink DNS
-
-8.8.8.8
-→ Global DNS
-
-両方のDNSスコープが問い合わせ対象となり、
-この例では両DNSへ並行して問い合わせる。
-
-
-（※1）DNSルーティングの選択
-
-問い合わせ名が検索／routing domainに一致する場合、
-一致するものの中から、ドメインラベル数が最も多い
-最長サフィックス一致を選択する。
-
-例：
-
-問い合わせ名：
-mail.google.com
-
-routing domain：
-~com
-~google.com
-~mail.google.com
-
-最長一致：
-~mail.google.com
-
-
-同じ最長一致ドメインを複数リンクまたはGlobal設定が
-持つ場合、それらのDNSスコープへ並行して問い合わせる。
-
-
-どの検索／routing domainにも一致しない場合：
-
-・DefaultRoute=yesのリンクDNS
-・Global DNS
-
-が問い合わせ対象となる。
-
-
-注意：
-
-~. はすべてのDNS名に一致するrouting-only domain。
-
-~.が設定されている場合は、
-「どのrouting domainにも一致しない場合」には該当せず、
-~.に関連付けられたDNSが問い合わせ対象となる。
 </pre>
 
 <pre>
