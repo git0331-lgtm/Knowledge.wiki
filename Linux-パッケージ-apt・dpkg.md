@@ -153,13 +153,6 @@ sudo apt -f install <パッケージ名>
 </pre>
 
 <pre>
-★確認
-apt policy <パッケージ名>
-apt-cache policy <パッケージ名>
-
-apt 候補バージョン・利用可能なバージョン・取得元
-dpkg インストール済みバージョン
-
 ★一覧表示
 apt list <パッケージ名>
 
@@ -229,6 +222,13 @@ LC_ALL=C
 
 
 ★apt search '^linux-generic' | grep '\[installed'
+
+★確認
+apt policy <パッケージ名>
+apt-cache policy <パッケージ名>
+
+apt 候補バージョン・利用可能なバージョン・取得元
+dpkg インストール済みバージョン
 </pre>
 
 <pre>
