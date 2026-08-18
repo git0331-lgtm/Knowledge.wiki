@@ -129,7 +129,7 @@ sudo apt remove <パッケージ名>
 
 
 ★削除（基本的に残存なし）
-sudo apt purge @パッケージ名
+sudo apt purge <パッケージ名>
 
 パッケージ本体を削除
 パッケージ管理対象の設定ファイルも削除
