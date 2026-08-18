@@ -157,10 +157,6 @@ sudo apt -f install @パッケージ名
 
 未完了の依存関係を調査し、
 不足パッケージの導入や設定完了を試みる
-
-
-★展開済み・未設定パッケージの設定
-sudo dpkg --configure -a
 </pre>
 
 <pre>
@@ -246,6 +242,9 @@ sudo dpkg -i ./XXXXX.deb
 
 指定した.debをdpkgが直接展開・設定
 不足している依存パッケージをリポジトリから自動取得しない
+
+★展開済み・未設定パッケージの設定
+sudo dpkg --configure -a
 
 ★確認（パッケージ状態）
 dpkg -s <パッケージ名>
