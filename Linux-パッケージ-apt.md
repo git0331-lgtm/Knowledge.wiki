@@ -49,8 +49,32 @@ apt dist-upgrade / apt full-upgrade
 
 依存関係を満たすために必要な新規パッケージを追加
 依存関係の解決に必要であれば、既存パッケージを削除することがある
+</pre>
+
+<pre>
+★インストール（メタパッケージ）
+apt install @パッケージ名
 
 
+★インストール（ローカルパッケージ）
+apt install ./XXXXX.deb
+
+./XXXXX.deb
+リポジトリから取得できる依存パッケージ
+
+
+★インストール（ローカルパッケージ）
+sudo dpkg -i ./XXXXX.deb
+
+./XXXXX.deb
+
+
+★依存関係の修復
+sudo apt --fix-broken install @パッケージ名
+sudo apt -f install @パッケージ名
+</pre>
+
+<pre>
 ★バージョン情報・インストール状況・利用可能リポジトリ
 apt policy @パッケージ名
 → リポジトリにはどんなバージョンが存在するか
