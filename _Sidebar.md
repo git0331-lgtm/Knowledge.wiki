@@ -503,7 +503,7 @@
     * <details>
       <summary>パッケージ管理</summary>
 
-      * [apt](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8-apt%E3%83%BBdpkg)
+      * [apt](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8-apt)
       * [dpkg]()
       * [snap]()
 
