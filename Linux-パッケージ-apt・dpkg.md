@@ -144,8 +144,8 @@ sudo apt autoremove
 
 
 ★依存関係の修復
-sudo apt --fix-broken install @パッケージ名
-sudo apt -f install @パッケージ名
+sudo apt --fix-broken install <パッケージ名>
+sudo apt -f install <パッケージ名>
 
 未完了の依存関係を調査し、
 不足パッケージの導入や設定完了を試みる
