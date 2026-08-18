@@ -3,6 +3,21 @@
 Debian系で使用されるパッケージ管理システム全体
 リポジトリ、パッケージ情報、依存関係、候補バージョンなどを管理
 
+apt
+対話操作向け
+apt-getとapt-cacheの主要機能を統合
+
+apt-get
+後方互換性を重視
+スクリプト・自動処理向け
+情報検索はapt-cacheと組み合わせる
+
+aptitude
+高度な検索・依存関係処理が可能
+コマンドラインと文字画面UI
+</pre>
+
+<pre>
 ★apt
 何をどこから取得し、どのように導入するかを計画・調整する
 APTを人が端末から操作するための上位コマンド
@@ -119,6 +134,25 @@ sudo apt-get dist-upgrade
 ★更新（OS）
 sudo do-release-upgrade
 Ubuntu 22.04から24.04などへOSをアップグレード
+
+---
+sudo apt upgrade
+新規依存パッケージを追加可能
+既存パッケージは削除しない
+
+sudo apt-get upgrade
+標準では新規パッケージを追加しない
+既存パッケージも削除しない
+
+sudo aptitude safe-upgrade
+新規依存パッケージを追加可能
+原則、既存パッケージを削除しない
+
+sudo apt full-upgrade
+sudo apt-get dist-upgrade
+sudo aptitude full-upgrade
+必要ならパッケージの追加・削除を伴って更新
+---
 </pre>
 
 <pre>
