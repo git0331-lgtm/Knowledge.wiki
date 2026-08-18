@@ -179,6 +179,9 @@ sudo apt autoremove
 </pre>
 
 <pre>
+★確認
+apt depends ssh
+
 ★依存関係の修復
 sudo apt --fix-broken install <パッケージ名>
 sudo apt -f install <パッケージ名>
