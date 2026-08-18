@@ -36,13 +36,11 @@ apt update
 登録リポジトリから利用可能なパッケージの名前・バージョン・依存関係などの情報をダウンロード
 パッケージ本体の更新しない
 
-
 ★インストール済みパッケージ更新
 apt upgrade
 
 依存関係を満たすために必要な新規パッケージを追加
 既存パッケージは削除せず、削除が必要なパッケージ更新は保留される
-
 
 ★インストール済みパッケージ更新
 apt dist-upgrade / apt full-upgrade
@@ -55,19 +53,16 @@ apt dist-upgrade / apt full-upgrade
 ★インストール（メタパッケージ）
 apt install @パッケージ名
 
-
 ★インストール（ローカルパッケージ）
 apt install ./XXXXX.deb
 
 ./XXXXX.deb
 リポジトリから取得できる依存パッケージ
 
-
 ★インストール（ローカルパッケージ）
 sudo dpkg -i ./XXXXX.deb
 
 ./XXXXX.deb
-
 
 ★依存関係の修復
 sudo apt --fix-broken install @パッケージ名
