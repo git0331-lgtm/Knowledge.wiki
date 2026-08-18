@@ -324,6 +324,17 @@ LC_ALL=C
 </pre>
 
 <pre>
+★リポジトリ情報
+/etc/apt/sources.list/
+/etc/apt/sources.list.d/
+
+deb URI DISTRIBUTION [COMPONENT]・・・
+
+★apt-cdrom
+
+★apt-key
+
+★dpkg-reconfigure
 
 </pre>
 
