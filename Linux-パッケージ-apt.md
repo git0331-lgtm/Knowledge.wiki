@@ -1,19 +1,19 @@
 <pre>
-★登録リポジトリからパッケージリスト更新（※1）
+★パッケージリスト更新
 apt update
 
-利用可能なパッケージの名前・バージョン・依存関係などの情報をダウンロードする
-パッケージ本体は更新しない
+登録リポジトリから利用可能なパッケージの名前・バージョン・依存関係などの情報をダウンロード
+パッケージ本体の更新しない
 
 
-★インストール済みパッケージ更新（※2）
+★インストール済みパッケージ更新
 apt upgrade
 
 依存関係を満たすために必要な新規パッケージを追加
 既存パッケージは削除せず、削除が必要なパッケージ更新は保留される
 
 
-★インストール済みパッケージ更新（※3）
+★インストール済みパッケージ更新
 apt dist-upgrade / apt full-upgrade
 
 依存関係を満たすために必要な新規パッケージを追加
@@ -22,6 +22,14 @@ apt dist-upgrade / apt full-upgrade
 
 ★バージョン情報・インストール状況・利用可能リポジトリ
 apt policy @パッケージ名
+→ リポジトリにはどんなバージョンが存在するか
+
+dpkg.log
+→ このPCで実際に何がインストール・更新されたか
+
+zgrep -hE ' (install|upgrade) network-manager(:amd64)? ' /var/log/dpkg.log* 2>/dev/null | sort
+2024-09-11 14:20:40 install network-manager:amd64 <none> 1.36.6-0ubuntu2
+2026-08-07 13:41:45 upgrade network-manager:amd64 1.36.6-0ubuntu2 1.36.6-0ubuntu2.4
 
 
 ★一覧表示
@@ -94,16 +102,4 @@ LC_ALL=C apt search '^linux-generic' | grep '\[installed'
 LC_ALL=C
 コマンド出力を英語ロケールに固定
 日本語環境でも [インストール済み] ではなく [installed] として検索
-
-★
-orcauser@ubuntu2204:~$ zgrep -hE ' (install|upgrade) network-manager(:amd64)? ' /var/log/dpkg.log* 2>/dev/null | sort
-2024-09-11 14:20:40 install network-manager:amd64 <none> 1.36.6-0ubuntu2
-2026-08-07 13:41:45 upgrade network-manager:amd64 1.36.6-0ubuntu2 1.36.6-0ubuntu2.4
-
-apt policy
-→ リポジトリにはどんなバージョンが存在するか
-
-dpkg.log
-→ このPCで実際に何がインストール・更新されたか
-
 </pre>
