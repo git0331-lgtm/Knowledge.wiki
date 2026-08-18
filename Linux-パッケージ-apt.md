@@ -62,13 +62,27 @@ apt install @パッケージ名
 ★インストール（ローカルパッケージ）
 apt install ./XXXXX.deb
 
-./XXXXX.deb
-リポジトリから取得できる依存パッケージ
+./XXXXX.deb + リポジトリから取得できる依存パッケージ
 
 ★インストール（ローカルパッケージ）
 sudo dpkg -i ./XXXXX.deb
 
-./XXXXX.deb
+./XXXXX.debのみ
+
+★アンインストール
+apt remove @パッケージ名
+
+設定ファイルを一部残す
+
+★アンインストール
+apt purge @パッケージ名
+
+パッケージ管理対象の設定ファイルも削除
+
+★アンインストール
+apt autoremove
+
+不要になった自動導入パッケージを削除
 
 ★依存関係の修復
 sudo apt --fix-broken install @パッケージ名
@@ -76,17 +90,17 @@ sudo apt -f install @パッケージ名
 </pre>
 
 <pre>
-★バージョン情報・インストール状況・利用可能リポジトリ
+★確認（apt 候補バージョン・利用可能なバージョン・取得元 / dpkg インストール済みバージョン）
 apt policy @パッケージ名
-→ リポジトリにはどんなバージョンが存在するか
 
-dpkg.log
-→ このPCで実際に何がインストール・更新されたか
+★確認（dpkgデータベース）
+dpkg -s @パッケージ名
 
+★確認（dpkg.log）
 zgrep -hE ' (install|upgrade) network-manager(:amd64)? ' /var/log/dpkg.log* 2>/dev/null | sort
 2024-09-11 14:20:40 install network-manager:amd64 <none> 1.36.6-0ubuntu2
 2026-08-07 13:41:45 upgrade network-manager:amd64 1.36.6-0ubuntu2 1.36.6-0ubuntu2.4
-
+</pre>
 
 ★一覧表示
 apt list @パッケージ名
