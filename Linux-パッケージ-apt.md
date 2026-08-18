@@ -180,7 +180,7 @@ sudo apt autoremove
 
 <pre>
 ★確認
-apt depends ssh
+apt depends <パッケージ名>
 
 ★依存関係の修復
 sudo apt --fix-broken install <パッケージ名>
