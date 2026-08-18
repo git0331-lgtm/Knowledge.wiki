@@ -175,7 +175,6 @@ _nss_サービス名_処理名
 
 ※routing-only domain（~.）
 すべてのDNS名に一致する
-
 </pre>
 
 <pre>
