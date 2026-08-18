@@ -4,6 +4,25 @@ Link DNSはNetwrokManager・systemd-networkdから渡される
 </pre>
 
 <pre>
+★Link DNS
+
+
+★Global DNS
+/etc/systemd/resolved.conf
+
+systemd-resolved自身のGlobal DNS設定
+
+★FallbackDNS
+/etc/systemd/resolved.conf
+
+systemd-resolved自身のFallbackDNS設定
+DNS情報が一切ない場合の最終手段
+
+最後に追加で問い合わせる「予備DNS」ではない
+設定済みDNSで名前解決に失敗したときには使用しない
+</pre>
+
+<pre>
 ★状態確認
 resolvectl status （@NIC名）
 
@@ -35,25 +54,6 @@ getent hosts google.com
 
 ※nssを使用
 ※/etc/systemd/resolved.confを参照
-</pre>
-
-<pre>
-★Link DNS
-
-
-★Global DNS
-/etc/systemd/resolved.conf
-
-systemd-resolved自身のGlobal DNS設定
-
-★FallbackDNS
-/etc/systemd/resolved.conf
-
-systemd-resolved自身のFallbackDNS設定
-DNS情報が一切ない場合の最終手段
-
-最後に追加で問い合わせる「予備DNS」ではない
-設定済みDNSで名前解決に失敗したときには使用しない
 </pre>
 
 <pre>
