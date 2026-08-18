@@ -87,7 +87,7 @@ sudo apt update
 インストール済みソフトウェアも更新しない
 
 
-★更新（現在インストール済みのパッケージ）
+★更新（削除なし）
 sudo apt upgrade
 
 依存関係を満たすために必要な場合
@@ -97,7 +97,7 @@ sudo apt upgrade
 そのパッケージの更新は保留される（既存パッケージは削除しない）
 
 
-★更新（現在インストール済みのパッケージ）
+★更新（削除あり）
 sudo apt full-upgrade
 sudo apt-get dist-upgrade
 
