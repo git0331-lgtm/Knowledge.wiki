@@ -111,7 +111,7 @@ Ubuntu 22.04から24.04などへOSをアップグレード
 </pre>
 
 <pre>
-★インストール（一般パッケージ名・メタパッケージ名）
+★インストール（一般パッケージ・メタパッケージ）
 sudo apt install <パッケージ名>
 
 
@@ -227,19 +227,23 @@ amd64
 2行目
 Ubuntu 22.04の元リリース用Archiveであるjammyに
 1.36.4-2ubuntu1が存在する
+</pre>
 
-
+<pre>
 ★検索
 apt search
 
-APTが持っているパッケージ情報の中から、名前や説明に一致するパッケージを検索
+APTが持っているパッケージ情報から、パッケージ名や説明分に一致するものを検索
 リポジトリに存在する未インストールのパッケージも検索対象
 
-LC_ALL=C apt search '^linux-generic' | grep '\[installed'
 
-LC_ALL=C
+LC_ALL=C 
+
 コマンド出力を英語ロケールに固定
 日本語環境でも [インストール済み] ではなく [installed] として検索
+
+
+★apt search '^linux-generic' | grep '\[installed'
 </pre>
 
 <pre>
@@ -259,8 +263,28 @@ dpkg -L <パッケージ名>
 ★確認（ファイルが属するパッケージ）
 dpkg -S <ファイルパス>
 
-★確認（時系列）
+★dpkg.log
+/var/log/dpkg.log
+
+APTから操作した場合でも、最後にdpkgが実行した個々のパッケージ処理は dpkg.log に記録
+・install
+・upgrade
+・configure
+・remove
+・purge
+など
+
+★時系列
 zgrep -hE ' (install|upgrade) network-manager(:amd64)? ' /var/log/dpkg.log* 2>/dev/null | sort
+
 2024-09-11 14:20:40 install network-manager:amd64 <none> 1.36.6-0ubuntu2
 2026-08-07 13:41:45 upgrade network-manager:amd64 1.36.6-0ubuntu2 1.36.6-0ubuntu2.4
+
+1行名
+未インストール状態から1.36.6-0ubuntu2をインストール
+<none> → <install>
+
+2行名
+バージョンアップ
+2.0 → 2.4
 </pre>
