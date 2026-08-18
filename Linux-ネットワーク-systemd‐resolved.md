@@ -163,7 +163,7 @@ _nss_サービス名_処理名
 </pre>
 
 <pre>
-★DNS選択
+★DNS問い合わせ先スコープ選択
 最長サフィックス一致（一つ）
 問い合わせ対象 : 最長サフィックス一致を選択する
 
@@ -175,6 +175,69 @@ _nss_サービス名_処理名
 
 ※routing-only domain（~.）
 すべてのDNS名に一致する
+</pre>
+
+<pre>
+★dns-priority
+
+NetworkManagerの設定
+
+ipv4.dns-priority
+ipv6.dns-priority
+
+接続プロファイル由来のDNS設定全体の優先度
+DNSサーバー1台ごとの優先度ではない
+
+数値が小さい
+→ 高優先度
+
+数値が大きい
+→ 低優先度
+
+0
+→ NetworkManagerの既定値を使用（VPN 50 / その他 100）
+
+
+同じrouting domainを複数プロファイルが担当する場合
+→ dns-priorityが小さいプロファイルを優先
+
+異なるrouting domainの場合
+→ routing domainの最長一致が先
+→ dns-priorityだけで全ドメインの問い合わせ先を決めない
+
+負のdns-priorityが存在する場合
+→ 最も小さい負の値を持つ接続由来DNSだけを使用
+→ それより大きな値の接続由来DNSを除外可能
+
+dns-priorityが同じ場合
+VPN → 最も低いroute-metricのデフォルトルート接続 → その他
+</pre>
+
+<pre>
+同一プロファイル内の複数DNS
+
+例：
+
+ipv4.dns:
+192.168.150.1
+8.8.8.8
+
+ipv4.dns-priority:
+100
+
+→ 2台とも同じプロファイルのDNS設定
+→ 2台ともdns-priority=100として扱う
+→ DNSごとに別のdns-priorityは設定しない
+
+2台の候補順は記載順で表す
+
+systemd-resolvedはCurrent DNS Serverを保持
+毎回、必ず先頭DNSから開始するとは限らない
+</pre>
+
+<pre>
+★route-metric
+IPパケットをどの経路・NICへ流すかの優先度
 </pre>
 
 <pre>
