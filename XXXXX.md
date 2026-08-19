@@ -1,4 +1,10 @@
 <pre>
+
+PID　　　　　　　　通常の利用者視点でのプロセスID
+PPID　　　　　　　 親プロセスのPID
+TGID　　　　　　　 同じプロセスに属するスレッドの共通番号
+TID = LWP = SPID　個々のスレッドID
+
 systemd（通常はPID 1）
 │
 ├─ Unit
@@ -128,14 +134,6 @@ PPIDに親プロセスのPIDが入る
 </pre>
 
 <pre>
-PID	通常の利用者視点でのプロセスID
-PPID	親プロセスのPID
-
-TGID　　　　　　　 同じプロセスに属するスレッドの共通番号
-TID = LWP = SPID　個々のスレッドID
-</pre>
-
-<pre>
 ★確認
 systemctl show <サービス名> -p MainPID
 
@@ -144,5 +142,5 @@ systemctl show <サービス名> -p MainPID
 ★確認
 ps -L -p <PID> -o pid,tgid,ppid,lwp,spid,comm
 
-<PID>内のスレッド
+PID内のスレッド
 </pre>
