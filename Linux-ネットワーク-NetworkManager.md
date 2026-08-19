@@ -16,16 +16,15 @@ nmcli connection show <NIC名>
 表示する項目を指定
 nmcli -f connection.id,ipv4.method,ipv4.addresses,ipv4.gateway,ipv4.dns connection show "有線接続 1"
 
-
 ★一覧表示
 nmcli device status
 
-状態を一覧表示
+現在の状態を一覧表示
 
 ★詳細表示
 nmcli device show <NIC名>
 
-状態を詳細表示
+デバイスの状態を詳細表示
 </pre>
 
 <pre>
