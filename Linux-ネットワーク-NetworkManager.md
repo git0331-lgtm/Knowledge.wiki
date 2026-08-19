@@ -28,7 +28,7 @@ nmcli device show <NIC名>
 </pre>
 
 <pre>
-★基本設定ファイル
+★設定ファイル
 /etc/NetworkManager/NetworkManager.conf
 
 ★接続プロファイル
