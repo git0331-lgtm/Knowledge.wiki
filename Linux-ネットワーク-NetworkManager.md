@@ -52,7 +52,7 @@ nmcli device show <NIC名>
 nmcli networking connectivity
 
 NetworkManagerが見たネットワーク／Internet到達性の状態を5段階で表示
-grep -R -n "^\s*\(uri\|enabled\|interval\|response\)"/etc/NetworkManager /usr/lib/NetworkManager 2>/dev/null
+★grep -R -n "^\s*\(uri\|enabled\|interval\|response\)"/etc/NetworkManager /usr/lib/NetworkManager 2>/dev/null
 
 unknown
 → 判定不能・未判定
@@ -73,7 +73,6 @@ full
 → Internet到達性を確認できた
 
 ---
-
 IPv4 / IPv6ごとの結果表示はない
 NetWorkManagerは設定を別設定として保持している
 これは、このプロファイルで使用する設定情報である
@@ -87,9 +86,7 @@ ipv6.method
 ipv6.addresses
 ipv6.gateway
 ipv6.dns
-
 ---
-
 以下の方法で区別して確認できる
 
 ping -4 google.com
@@ -97,4 +94,5 @@ ping -6 google.com
 
 curl -4 https://example.com
 curl -6 https://example.com
+---
 </pre>
