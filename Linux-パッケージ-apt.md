@@ -93,11 +93,11 @@ sudo apt install <.deb>
 </pre>
 
 <pre>
-★更新（パッケージリスト）
+★更新
 sudo apt update
 
-登録リポジトリから、
-利用可能なパッケージの情報をダウンロードする
+パッケージリスト更新
+登録リポジトリから、利用可能なパッケージの情報をダウンロードする
 
 ・パッケージ名
 ・バージョン
@@ -108,7 +108,7 @@ sudo apt update
 パッケージ本体は更新しない
 インストール済みソフトウェアも更新しない
 
-★更新（削除なし）
+★更新
 sudo apt upgrade
 
 依存関係を満たすために必要な場合
@@ -117,7 +117,7 @@ sudo apt upgrade
 更新に既存パッケージの削除が必要な場合
 そのパッケージの更新は保留される（既存パッケージは削除しない）
 
-★更新（削除あり）
+★更新
 sudo apt full-upgrade
 sudo apt-get dist-upgrade
 
@@ -127,12 +127,12 @@ sudo apt-get dist-upgrade
 ★シミュレーション
 -s
 
-★更新（OS）
+★更新
 sudo do-release-upgrade
 Ubuntu 22.04から24.04などへOSをアップグレード
 
 ---
-★更新（apt・apt-get・aptitude）
+★apt・apt-get・aptitude
 sudo apt upgrade
 新規依存パッケージを追加可能
 既存パッケージは削除しない
@@ -153,13 +153,13 @@ sudo aptitude full-upgrade
 </pre>
 
 <pre>
-★削除（残存あり）
+★削除
 sudo apt remove <パッケージ名>
 
 パッケージ本体を削除
 パッケージ管理対象の設定ファイルの一部（conf）は通常残る
 
-★削除（基本的に残存なし）
+★削除
 sudo apt purge <パッケージ名>
 
 パッケージ本体を削除
@@ -322,13 +322,17 @@ LC_ALL=C
 </pre>
 
 <pre>
-★ファイル（主要取得元）
+★ファイル
 /etc/apt/sources.list
 
-★ディレクトリ（取得元を個別ファイルへ分けて追加）
+主要取得元
+
+★ディレクトリ
 /etc/apt/sources.list.d/
 
-★形式（*.list）
+取得元を個別ファイルへ分けて追加
+
+★*.list形式
 従来の1行形式
 
 deb [signed-by=path] URI DISTRIBUTION(SUITE) [COMPONENT]...
@@ -363,15 +367,18 @@ restricted
 universe
 multiverse
 
-★形式（*.sources）
+★*.sources形式
 deb822形式
 
-★登録（CD-ROM・DVD・USBメディアなど）
+★登録
 apt-cdrom
+
+CD-ROM・DVD・USBメディアなど
 
 メディアの構造を調査
 パッケージ索引を検査・取り込み
 cdrom:形式の取得元をsource listへ追加
+
 APTからメディア内パッケージを利用可能にする
 ネットワークに接続できない環境でパッケージメディアをAPTへ登録するための仕組み
 
