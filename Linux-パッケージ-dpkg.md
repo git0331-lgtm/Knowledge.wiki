@@ -13,7 +13,7 @@ sudo dpkg-reconfigure <パッケージ名>
 初回インストール時と同様の設定質問を再実行
 
 ★設定完了（展開済み・未設定パッケージ）
-sudo dpkg --configure -a
+sudo dpkg --configure -a <パッケージ名>
 
 未設定のまま残っているパッケージの設定をまとめて行う
 </pre>
