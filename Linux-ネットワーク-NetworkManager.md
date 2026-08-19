@@ -4,6 +4,26 @@ NICのIPアドレス、ゲートウェイ、DNS、接続状態などを管理す
 </pre>
 
 <pre>
+★設定ファイル
+/etc/NetworkManager/NetworkManager.conf
+
+★接続プロファイル
+/etc/NetworkManager/system-connections/XXXXX.nmconnection
+
+永続的
+
+★接続プロファイル
+/run/NetworkManager/system-connections/XXXXX.nmconnection
+
+一時的・実行中のみ
+
+★接続プロファイル
+/usr/lib/NetworkManager/system-connections/XXXXX.nmconnection
+
+システムやパッケージが用意
+</pre>
+
+<pre>
 ★一覧表示
 nmcli connection show <NIC名>
 
@@ -25,26 +45,6 @@ nmcli device status
 nmcli device show <NIC名>
 
 デバイスの状態を詳細表示
-</pre>
-
-<pre>
-★設定ファイル
-/etc/NetworkManager/NetworkManager.conf
-
-★接続プロファイル
-/etc/NetworkManager/system-connections/XXXXX.nmconnection
-
-永続的
-
-★接続プロファイル
-/run/NetworkManager/system-connections/XXXXX.nmconnection
-
-一時的・実行中のみ
-
-★接続プロファイル
-/usr/lib/NetworkManager/system-connections/XXXXX.nmconnection
-
-システムやパッケージが用意
 </pre>
 
 <pre>
