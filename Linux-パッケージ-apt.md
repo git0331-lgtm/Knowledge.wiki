@@ -132,7 +132,6 @@ sudo apt-get dist-upgrade
 sudo do-release-upgrade
 Ubuntu 22.04から24.04などへOSをアップグレード
 
----
 ★apt・apt-get・aptitude
 sudo apt upgrade
 新規依存パッケージを追加可能
@@ -150,7 +149,6 @@ sudo apt full-upgrade
 sudo apt-get dist-upgrade
 sudo aptitude full-upgrade
 必要ならパッケージの追加・削除を伴って更新
----
 </pre>
 
 <pre>
