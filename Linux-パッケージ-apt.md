@@ -376,12 +376,19 @@ apt-cdrom ident
 
 現在挿入されているメディアの識別情報を表示
 
-★apt-key
+★信頼鍵管理（旧）
+apt-key
 
-★dpkg-reconfigure
+APTがリポジトリの署名確認に使用する信頼鍵を管理する旧コマンド
+登録鍵が広い範囲のリポジトリで信頼され得るため非推奨
+信頼鍵を登録・削除・一覧表示する
 
-</pre>
+APT / apt-secure
 
-<pre>
+登録された鍵を使って
+リポジトリのInReleaseやRelease署名を検証する
 
+★信頼鍵管理（新）
+/etc/apt/keyrings/ に鍵を保存
+source設定で signed-by= を指定
 </pre>
