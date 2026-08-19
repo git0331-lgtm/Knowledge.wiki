@@ -173,15 +173,15 @@ _nss_サービス名_処理名
 <pre>
 ★DNS問い合わせ先スコープ選択
 最長サフィックス一致（一つ）
-問い合わせ対象 : 最長サフィックス一致を選択する
+一つのDNSアドレスに問い合わせ
 
 最長サフィックス一致（複数）
-問い合わせ対象 : それらのDNSスコープ（並行問い合わせ）
+複数のDNSアドレスに並行問い合わせ
 
 一致なし
-問い合わせ対象 : Link DNS（DefaultRoute=yes）・Global DNS
+Link DNS（DefaultRoute=yes）・Global DNSに問い合わせ
 
-※routing-only domain（~.）
+★routing-only domain（~.）
 すべてのDNS名に一致する
 </pre>
 
