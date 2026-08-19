@@ -23,41 +23,30 @@ sudo dpkg --configure -a <パッケージ名>
 
 <pre>
 ★確認（パッケージ状態）
-dpkg -s <パッケージ名>
+dpkg -s <パッケージ名> or <検索パターン>
 
-・Status
-・Version
-・Architecture
-・Depends
-・Description
-など
+dpkgデータベースに登録されている指定パッケージの詳細な状態を表示
+Status: install ok installed（インストール対象として選択されている・重大な異常状態ではない・展開・設定が完了している）
 
 ★確認
 apkg -l <パッケージ名>
 
-・名前
-・バージョン
-・アーキテクチャ
-・説明
+パッケージの簡易状態を一覧形式で表示
+パッケージ名・バージョン・アーキテクチャ・説明
+ii（インストールを希望・現在も正常にインストール済み）
 
 ★確認（パッケージ配置ファイル）
 dpkg -L <パッケージ名>
 
 ★確認（ファイルが属するパッケージ）
-dpkg -S <ファイルパス>
+dpkg -S <ファイルパス> or <検索パターン>
 </pre>
 
 <pre>
-★dpkg.log
+★ログ
 /var/log/dpkg.log
 
-APTから操作した場合でも、最後にdpkgが実行した個々のパッケージ処理は dpkg.log に記録
-・install
-・upgrade
-・configure
-・remove
-・purge
-など
+APTから操作した場合でも、最後にdpkgが実行した個々のパッケージ処理のログ
 
 ★時系列
 zgrep -hE ' (install|upgrade) network-manager(:amd64)? ' /var/log/dpkg.log* 2>/dev/null | sort
