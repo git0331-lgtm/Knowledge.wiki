@@ -7,8 +7,15 @@ sudo dpkg -i ./XXXXX.deb
 </pre>
 
 <pre>
-★展開済み・未設定パッケージの設定
+★debconf再設定（インストール済みパッケージ）
+sudo dpkg-reconfigure <パッケージ名>
+
+初回インストール時と同様の設定質問を再実行
+
+★設定完了（展開済み・未設定パッケージ）
 sudo dpkg --configure -a
+
+未設定のまま残っているパッケージの設定をまとめて行う
 </pre>
 
 <pre>
