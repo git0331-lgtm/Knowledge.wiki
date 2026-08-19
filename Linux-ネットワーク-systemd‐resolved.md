@@ -34,15 +34,6 @@ NetworkManager・systemd-networkdなどから渡されたLink DNS
 resolvectlで一時的に設定されたDNS
 Fallback DNS
 
-★確認
-systemd-resolve -status | head -n 3
-
-systemd-resolveの参照元を確認
-
-DHCPの場合
-dhclientコマンドを利用する場合
-DHCPサーバから受信したDNS参照するようになるため、この限りではない
-
 ★名前解決
 resolvectl query google.com
 
