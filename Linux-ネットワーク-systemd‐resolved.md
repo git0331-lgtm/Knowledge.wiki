@@ -23,8 +23,8 @@ DNS情報が一切ない場合の最終手段
 </pre>
 
 <pre>
-★状態確認
-resolvectl status （@NIC名）
+★確認
+resolvectl status <NIC名>
 
 NetworkManager・systemd-networkd・ifupdownなどから渡されたLink DNS
 それらがsystemd-resolved側へ渡ったか確認
@@ -34,26 +34,28 @@ NetworkManager・systemd-networkdなどから渡されたLink DNS
 resolvectlで一時的に設定されたDNS
 Fallback DNS
 
-★参照元確認
+★確認
 systemd-resolve -status | head -n 3
 
-※DHCPの場合
-※dhclientコマンドを利用する場合
-※DHCPサーバから受信したDNS参照するようになるため、この限りではない
+systemd-resolveの参照元を確認
+
+DHCPの場合
+dhclientコマンドを利用する場合
+DHCPサーバから受信したDNS参照するようになるため、この限りではない
 
 ★名前解決
 resolvectl query google.com
 
-※nss不使用
-※ReadEtcHosts=yesになっているので、/etc/hostsを参照
+nss不使用
+ReadEtcHosts=yesになっているので、/etc/hostsを参照
 
 ★名前解決
 getent ahostsv4 google.com
 getent ahostsv6 google.com
 getent hosts google.com
 
-※nssを使用
-※/etc/systemd/resolved.confを参照
+nss使用
+/etc/systemd/resolved.confを参照
 </pre>
 
 <pre>
