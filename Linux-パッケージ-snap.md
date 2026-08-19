@@ -35,7 +35,7 @@ Cgroups
 </pre>
 
 <pre>
-★一覧（インストール済みSnap）
+★一覧表示
 snap list
 
 ★検索
@@ -50,7 +50,7 @@ sudo snap install <Snap名>
 ★更新
 sudo snap refresh
 
-★更新（特定Snap）
+★更新
 sudo snap refresh <Snap名>
 
 ★削除
