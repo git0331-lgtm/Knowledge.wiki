@@ -1,0 +1,148 @@
+<pre>
+systemd（通常はPID 1）
+│
+├─ Unit
+│   └─ systemdが管理する対象・設定単位
+│
+├─ systemd Job
+│   └─ Unitに対するstart・stop・restart等の一時的な処理
+│
+└─ Service Unit
+    └─ プロセスを起動・停止・監視
+        │
+        ├─ Main Process
+        │   ├─ Thread
+        │   ├─ Thread
+        │   ├─ Child Process
+        │   │   ├─ Thread
+        │   │   └─ Thread
+        │   └─ Child Process
+        │
+        └─ cgroup
+            └─ そのサービスに属するプロセス群を管理
+
+
+Bash Job
+└─ Bashが管理するプロセスまたはプロセス群
+   ※systemd Jobとは別物
+
+
+journalctl
+└─ systemd-journaldに記録されたログを検索・表示
+   ※プロセスやUnitを操作するコマンドではない
+</pre>
+
+<pre>
+★プログラム
+ディスク上に保存されている実行ファイル
+ファイルとして存在するだけなら、まだプロセスではない
+
+★プロセス
+実行中のプログラム
+プログラムを動かすための実行環境
+実行に必要な資源をまとめて管理する単位
+
+プロセス PID 1000
+│
+├─ 仮想メモリ空間
+│   ├─ プログラムコード
+│   ├─ データ
+│   ├─ ヒープ
+│   ├─ スタック
+│   └─ 共有ライブラリ
+│
+├─ ファイルディスクリプタ
+├─ ソケット
+├─ UID・GIDなどの資格情報
+├─ シグナル情報
+├─ スケジューリング情報
+│
+├─ スレッド TID 1000
+├─ スレッド TID 1001
+└─ スレッド TID 1002
+
+★スレッド
+プロセス内部の実行の流れ
+CPUによる実行・スケジューリングの単位
+メモリ空間やファイルディスクリプタなど、多くの資源を共有
+
+同じプロセス内のスレッド
+プロセスのPID/TGIDを共有
+個別のTID/LWPを持つ
+
+プロセス PID 1000
+├─ Thread TID 1000
+├─ Thread TID 1001
+└─ Thread TID 1002
+
+★デーモン
+バックグラウンドで継続的にサービスを提供
+プロセスの用途・動作形態を表す言葉
+</pre>
+
+<pre>
+★メインプロセス
+systemdから見た、サービスの代表プロセス
+MainPID として管理される
+
+サービス内に存在するプロセスがメインプロセス1個だけとは限らない
+複数のプロセスが同じサービスに属する場合がある
+
+メインプロセス
+子プロセス
+補助プロセス
+
+systemdはMainPIDだけでなく、
+同じUnitのcgroupに属するプロセス全体も把握する
+
+★メインスレッド
+各プロセスの中で最初に作られた代表スレッド
+1つのプロセスが作られたとき、最初に作られるスレッド
+
+Linuxでは「スレッドグループリーダー」とも呼ばれる
+
+メインスレッドのTIDはTGIDと同じ
+同じプロセス内の全スレッドが同じTGIDを共有
+
+各スレッドには個別のTIDが割り当てられる
+
+★子プロセス
+別のプロセス
+別のPIDを持つ
+PPIDに親プロセスのPIDが入る
+
+サービス
+│
+└─ Main Process PID 100
+   │
+   ├─ Thread TID 100
+   ├─ Thread TID 101
+   │
+   ├─ Child Process PID 200 / PPID 100
+   │   ├─ Thread TID 200
+   │   └─ Thread TID 201
+   │
+   └─ Child Process PID 300 / PPID 100
+       ├─ Thread TID 300
+       └─ Thread TID 301
+</pre>
+
+<pre>
+PID	通常の利用者視点でのプロセスID
+PPID	親プロセスのPID
+
+TGID　　　　　　　 同じプロセスに属するスレッドの共通番号
+TID = LWP = SPID　個々のスレッドID
+</pre>
+
+<pre>
+★確認
+systemctl show <サービス名> -p MainPID
+
+指定サービスのメインプロセスID
+
+★確認
+ps -L -p <PID> -o pid,tgid,ppid,lwp,spid,comm
+
+<PID>内のスレッド
+</pre>
