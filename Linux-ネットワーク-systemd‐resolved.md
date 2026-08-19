@@ -58,14 +58,10 @@ getent hosts <ドメイン>
 NSSの hosts: 行に従って名前解決できるか確認
 参照 : /etc/systemd/resolved.conf
 
-★名前解決
 getent ahostsv4 <ドメイン>
 getent ahostsv6 <ドメイン>
 
 IPv4とIPv6を分けて実施
-
-NSSの hosts: 行に従って名前解決できるか確認
-参照 : /etc/systemd/resolved.conf
 </pre>
 
 <pre>
