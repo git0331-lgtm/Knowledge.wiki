@@ -263,9 +263,7 @@ apt search <検索パターン>
 
 ★apt serach --names-only '^network-manager$'
 ★apt search '^linux-generic' | grep '\[installed'
-</pre>
 
-<pre>
 ★検索
 apt policy <パッケージ名>
 apt-cache policy <パッケージ名>
@@ -314,9 +312,7 @@ jammy-updates
 jammy
 → Ubuntu 22.04の元リリースArchiveに
   1.36.4-2ubuntu1が存在
-</pre>
 
-<pre>
 ★検索
 apt show <パッケージ名>
 
