@@ -73,19 +73,6 @@ full
 
 ---
 IPv4 / IPv6ごとの結果表示はない
-NetWorkManagerは設定を別設定として保持している
-これは、このプロファイルで使用する設定情報である
-
-ipv4.method
-ipv4.addresses
-ipv4.gateway
-ipv4.dns
-
-ipv6.method
-ipv6.addresses
-ipv6.gateway
-ipv6.dns
----
 以下の方法で区別して確認できる
 
 ping -4 google.com
