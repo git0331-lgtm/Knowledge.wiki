@@ -327,13 +327,62 @@ LC_ALL=C
 </pre>
 
 <pre>
-★リポジトリ情報
-/etc/apt/sources.list/
+★ファイル（主要取得元）
+/etc/apt/sources.list
+
+★ディレクトリ（取得元を個別ファイルへ分けて追加）
 /etc/apt/sources.list.d/
 
-deb URI DISTRIBUTION [COMPONENT]・・・
+★形式（*.list）
+従来の1行形式
+deb [signed-by=path] URI DISTRIBUTION(SUITE) [COMPONENT]...
 
-★apt-cdrom
+・deb
+・deb-srv
+インストール用のバイナリパッケージ
+ソースコードを取得するためのソースパッケージ
+
+・[signed-by=path] 
+署名確認に使う鍵を限定
+
+・URL
+https
+http
+ftp
+など
+
+・DISTRIBUTION(SUITE)
+ディストリビューションのコードネームや更新区分
+
+jammy
+jammy-updates
+jammy-security
+jammy-backports
+
+・COMPONENT
+リポジトリ内のパッケージ分類
+
+main
+restricted
+universe
+multiverse
+
+★形式（*.sources）
+deb822形式
+
+★登録（CD-ROM・DVD・USBメディアなど）
+apt-cdrom
+
+メディアの構造を調査
+パッケージ索引を検査・取り込み
+cdrom:形式の取得元をsource listへ追加
+APTからメディア内パッケージを利用可能にする
+ネットワークに接続できない環境でパッケージメディアをAPTへ登録するための仕組み
+
+apt-cdrom ident
+/var/lib/apt/cdroms.list
+
+現在挿入されているメディアの識別情報を表示
 
 ★apt-key
 
