@@ -37,16 +37,35 @@ Fallback DNS
 ★名前解決
 resolvectl query google.com
 
-nss不使用
-ReadEtcHosts=yesになっているので、/etc/hostsを参照
+IPv4とIPv6を同時に実施
+
+resolvectl -4 query ubuntu.tokyo.macarne.com
+resolvectl -6 query ubuntu.tokyo.macarne.com
+
+IPv4とIPv6を分けて実施
+
+resolvectl query --cache=no ubuntu.tokyo.macarne.com
+
+キャッシュ不使用
+
+sudo resolvectl flush-caches
+
+キャッシュ削除
+
+★名前解決
+getent hosts google.com
+
+NSSの hosts: 行に従って名前解決できるか確認
+参照 : /etc/systemd/resolved.conf
 
 ★名前解決
 getent ahostsv4 google.com
 getent ahostsv6 google.com
-getent hosts google.com
 
-nss使用
-/etc/systemd/resolved.confを参照
+IPv4とIPv6を分けて実施
+
+NSSの hosts: 行に従って名前解決できるか確認
+参照 : /etc/systemd/resolved.conf
 </pre>
 
 <pre>
