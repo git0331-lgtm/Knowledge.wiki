@@ -178,12 +178,14 @@ sudo apt autoremove
 ★確認
 apt depends <パッケージ名>
 
-★依存関係の修復
+依存関係の確認
+
+★修復
 sudo apt --fix-broken install <パッケージ名>
 sudo apt -f install <パッケージ名>
 
 未完了の依存関係を調査
-不足パッケージの導入や設定完了を試行
+依存関係の修復のため、不足パッケージの導入や設定完了を試行
 </pre>
 
 <pre>
@@ -388,7 +390,7 @@ apt-cdrom ident
 
 現在挿入されているメディアの識別情報を表示
 
-★信頼鍵管理（旧）
+★信頼鍵（旧）
 apt-key
 
 APTがリポジトリの署名確認に使用する信頼鍵を管理する旧コマンド
@@ -400,7 +402,9 @@ APT / apt-secure
 登録された鍵を使って
 リポジトリのInReleaseやRelease署名を検証する
 
-★信頼鍵管理（新）
-/etc/apt/keyrings/ に鍵を保存
+★信頼鍵（新）
+/etc/apt/keyrings/
+
+保存先に鍵を保存
 source設定で signed-by= を指定
 </pre>
