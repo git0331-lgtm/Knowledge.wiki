@@ -52,7 +52,6 @@ nmcli device show <NIC名>
 nmcli networking connectivity
 
 NetworkManagerが見たネットワーク／Internet到達性の状態を5段階で表示
-grep -R -n "^\s*\(uri\|enabled\|interval\|response\)"/etc/NetworkManager /usr/lib/NetworkManager 2>/dev/null
 
 unknown
 → 判定不能・未判定
