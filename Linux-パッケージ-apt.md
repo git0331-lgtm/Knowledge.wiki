@@ -216,7 +216,6 @@ apt list <オプション> <パッケージ名>
 --manual-installed / -m
 APTでmanualマークされているパッケージ
 
-
 ★apt list -v -a <パッケージ名>
 
 orcauser@ubuntu2204:~$ sudo apt list -v -a network-manager
@@ -382,23 +381,6 @@ multiverse
 ★*.sources形式
 deb822形式
 
-★登録
-apt-cdrom
-
-CD-ROM・DVD・USBメディアなど
-
-メディアの構造を調査
-パッケージ索引を検査・取り込み
-cdrom:形式の取得元をsource listへ追加
-
-APTからメディア内パッケージを利用可能にする
-ネットワークに接続できない環境でパッケージメディアをAPTへ登録するための仕組み
-
-apt-cdrom ident
-/var/lib/apt/cdroms.list
-
-現在挿入されているメディアの識別情報を表示
-
 ★信頼鍵（旧）
 apt-key
 
@@ -416,4 +398,23 @@ APT / apt-secure
 
 保存先に鍵を保存
 source設定で signed-by= を指定
+</pre>
+
+<pre>
+★登録
+apt-cdrom
+
+CD-ROM・DVD・USBメディアなどをリポジトリに追加
+
+メディアの構造を調査
+パッケージ索引を検査・取り込み
+cdrom:形式の取得元をsource listへ追加
+
+APTからメディア内パッケージを利用可能にする
+ネットワークに接続できない環境でパッケージメディアをAPTへ登録するための仕組み
+
+apt-cdrom ident
+/var/lib/apt/cdroms.list
+
+現在挿入されているメディアの識別情報を表示
 </pre>
