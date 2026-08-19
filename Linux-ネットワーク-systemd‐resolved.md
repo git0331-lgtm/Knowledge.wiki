@@ -35,16 +35,16 @@ resolvectlで一時的に設定されたDNS
 Fallback DNS
 
 ★名前解決
-resolvectl query google.com
+resolvectl query <ドメイン>
 
 IPv4とIPv6を同時に実施
 
-resolvectl -4 query ubuntu.tokyo.macarne.com
-resolvectl -6 query ubuntu.tokyo.macarne.com
+resolvectl -4 query <ドメイン>
+resolvectl -6 query <ドメイン>
 
 IPv4とIPv6を分けて実施
 
-resolvectl query --cache=no ubuntu.tokyo.macarne.com
+resolvectl query --cache=no <ドメイン>
 
 キャッシュ不使用
 
@@ -53,14 +53,14 @@ sudo resolvectl flush-caches
 キャッシュ削除
 
 ★名前解決
-getent hosts google.com
+getent hosts <ドメイン>
 
 NSSの hosts: 行に従って名前解決できるか確認
 参照 : /etc/systemd/resolved.conf
 
 ★名前解決
-getent ahostsv4 google.com
-getent ahostsv6 google.com
+getent ahostsv4 <ドメイン>
+getent ahostsv6 <ドメイン>
 
 IPv4とIPv6を分けて実施
 
