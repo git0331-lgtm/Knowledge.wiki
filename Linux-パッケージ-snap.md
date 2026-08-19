@@ -39,7 +39,7 @@ Cgroups
 snap list
 
 ★検索
-snap find <検索語>
+snap find <検索パターン>
 
 ★詳細情報
 snap info <Snap名>
