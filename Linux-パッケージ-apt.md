@@ -263,7 +263,9 @@ apt search <検索パターン>
 
 ★apt serach --names-only '^network-manager$'
 ★apt search '^linux-generic' | grep '\[installed'
+</pre>
 
+<pre>
 ★検索
 apt policy <パッケージ名>
 apt-cache policy <パッケージ名>
@@ -312,7 +314,9 @@ jammy-updates
 jammy
 → Ubuntu 22.04の元リリースArchiveに
   1.36.4-2ubuntu1が存在
+</pre>
 
+<pre>
 ★検索
 apt show <パッケージ名>
 
@@ -394,9 +398,7 @@ APT / apt-secure
 
 保存先に鍵を保存
 source設定で signed-by= を指定
-</pre>
 
-<pre>
 ★登録
 apt-cdrom
 
