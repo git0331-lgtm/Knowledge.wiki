@@ -144,7 +144,7 @@ systemctl show <サービス名> -p MainPID
 指定サービスのメインプロセスID
 
 ★確認
-ps -L -p <PID> -o pid,tgid,ppid,lwp,spid,comm
+ps -L -p "PID" -o pid,tgid,ppid,lwp,spid,comm
 
 PID内のスレッド
 </pre>
