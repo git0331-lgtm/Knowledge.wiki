@@ -5,6 +5,10 @@ PPID　　　　　　　 親プロセスのPID
 TGID　　　　　　　 同じプロセスに属するスレッドの共通番号
 TID = LWP = SPID　個々のスレッドID
 
+systemd
+Ubuntu 22.04で使用されるシステム・サービス管理機構
+通常、PID 1で動作し、Unitを基にサービス、ソケット、マウント、タイマーなどを管理
+
 systemd（通常はPID 1）
 │
 ├─ Unit
@@ -143,4 +147,17 @@ systemctl show <サービス名> -p MainPID
 ps -L -p <PID> -o pid,tgid,ppid,lwp,spid,comm
 
 PID内のスレッド
+</pre>
+
+<pre>
+★終了
+exit_group()
+同じスレッドグループ内の全スレッドを終了
+
+★終了
+pthread_exit()
+呼び出したスレッドだけを終了
+
+★終了
+プロセスそのものが終了すれば、そのプロセスに所属するすべてのスレッドも終了
 </pre>
