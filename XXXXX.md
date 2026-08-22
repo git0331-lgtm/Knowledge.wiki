@@ -1,5 +1,4 @@
 <pre>
-
 PID　　　　　　　　通常の利用者視点でのプロセスID
 PPID　　　　　　　 親プロセスのPID
 TGID　　　　　　　 同じプロセスに属するスレッドの共通番号
@@ -40,6 +39,83 @@ Bash Job
 journalctl
 └─ systemd-journaldに記録されたログを検索・表示
    ※プロセスやUnitを操作するコマンドではない
+</pre>
+
+<pre>
+★Unit
+systemdが管理する対象・設定の単位
+Unitファイルは、サービスやソケットなどをsystemdが管理するためのINI形式の設定ファイル
+
+.service
+→ systemdがプロセスなどを
+  起動・停止・監視するための管理単位
+　systemdによって制御・監視されるプロセスの情報を記述
+　
+　ssh.service
+　　→ Unit・設定
+
+　sshd
+　　→ 実際に動作するプロセス
+
+systemd（PID 1）
+   │
+   │ ssh.serviceを読み込む
+   │ ExecStart=を確認
+   │
+   ├─ ssh.service用cgroupを用意
+   │
+   └─ プロセスを起動
+       │
+       ├─ PIDを持つ
+       ├─ 仮想メモリ空間を持つ
+       ├─ ファイルディスクリプタを持つ
+       ├─ UID/GIDなどの資格情報を持つ
+       ├─ スケジューリング情報を持つ
+       └─ 最初のスレッドを持つ
+              ↓
+         /usr/sbin/sshdを実行
+              ↓
+         ssh.serviceのMain Process
+
+systemd PID 1
+     │
+     │ ssh.service用cgroup
+     ↓
+┌──────── /system.slice/ssh.service ────────┐
+│                                           │
+│ sshd PID 717 ← MainPID                    │
+│   │                                       │
+│   ├─ fork → PID 3310                      │
+│   │           └─ fork → PID 3390          │
+│   │                                       │
+│   └─ fork → PID 3495                      │
+│               └─ fork → PID 3532          │
+│                                           │
+└───────────────────────────────────────────┘
+
+systemctl show ssh.service \
+  -p MainPID \
+  -p ControlGroup \
+  -p KillMode
+
+MainPID=717
+ControlGroup=/system.slice/ssh.service
+KillMode=process
+
+.target
+→ 複数Unitをまとめる同期点・グループ
+
+.socket
+→ ソケットによる起動
+
+.timer
+→ 時刻・間隔による起動
+
+.mount
+→ マウントポイント
+
+.path
+→ ファイルやディレクトリの変化を監視
 </pre>
 
 <pre>
@@ -159,5 +235,6 @@ pthread_exit()
 呼び出したスレッドだけを終了
 
 ★終了
-プロセスそのものが終了すれば、そのプロセスに所属するすべてのスレッドも終了
+基本的にはプロセスそのものが終了すれば、そのプロセスに所属するすべてのスレッドも終了
 </pre>
+
