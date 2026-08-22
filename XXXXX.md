@@ -236,5 +236,13 @@ pthread_exit()
 
 ★終了
 基本的にはプロセスそのものが終了すれば、そのプロセスに所属するすべてのスレッドも終了
+
+★KillMode
+Unit停止時に、どのプロセスを終了対象にするか
+
+control-group  cgroup内の残存プロセス全体
+mixed	　　　　最初のSIGTERMはMainPID、最終SIGKILLはcgroup全体
+process	　　　　MainPIDだけ
+none	　　　　systemdはプロセスをkillしない
 </pre>
 
