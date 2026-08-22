@@ -116,6 +116,62 @@ KillMode=process
 
 .path
 → ファイルやディレクトリの変化を監視
+
+★ファイル構成
+一般的な.serviceファイルは、主に次の3セクションを持つ
+
+[Unit]
+Unit共通情報・依存関係・起動順序
+
+[Service]
+プロセスの起動・停止・監視方法
+
+[Install]
+enable時に作成する依存関係
+[Install] セクションは通常動作時に直接評価されるのではない
+systemctl enable がシンボリックリンクを作るために使用
+
+
+Requires=<Service名>
+ → <Service名>を強い依存関係として起動対象にする
+   A requires <Service名>
+
+After=<Service名> / Before=<Service名>
+ → A start After/Before <Service名> have started
+
+Wants=<Service名>
+ → <Service名>を弱い依存関係として起動対象にする（Wants=<Service名>が失敗しても、要求元Unitを必ず失敗させない。）
+   A wants <Service名> 
+
+Conflicts=<Service名>
+ → <Service名>を同時にactiveにしない（一方を起動すると、競合するもう一方は停止対象になる。）
+
+WantedBy=<service名>
+ →　systemctl enable時に、<service名>からこのUnitがWantsされる関係を作る
+    A is wanted by <service名>
+    
+   シンボリックリンクが作られる
+   /etc/systemd/system/multi-user.target.wants/
+   
+Type=oneshot
+ → 一度処理を行い、コマンドが終了するタイプ
+   長時間常駐するデーモンではなく、設定を適用・処理を実行・準備を完了する処理に向く
+　 Type=oneshot は、ExecStart= が終了するまで起動処理中として扱う
+
+ExecStart=<処理>/ExecStop=<処理>
+ → 起動・停止時に<処理>を実行
+
+RemainAfterExit=true
+ → ExecStartのプロセスが終了しても、Unitをactiveとして扱い続ける
+
+   そのため、ifup実行中 → activating
+   ifup正常終了 → active (exited)
+
+   Type=oneshot と組み合わせる代表的な設定
+
+TimeoutStartSec=<時間>
+ → 起動処理の完了を<時間>待つ
+   <時間>以内に起動処理が完了しなければ、タイムアウトとして扱われる
 </pre>
 
 <pre>
