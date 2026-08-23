@@ -331,7 +331,7 @@
     * <details>
       <summary>systemd・サービス・プロセス</summary>
 
-      * [systemd]()
+      * [systemd](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-systemd%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%83%BB%E3%83%97%E3%83%AD%E3%82%BB%E3%82%B9-systemd)
 
       </details>
 
