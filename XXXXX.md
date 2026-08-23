@@ -443,6 +443,17 @@ ps -ef
 全プロセス・全スレッド
 ps -eLf
 
+UID	プロセスを実行しているユーザー
+PID	プロセスID・スレッドグループID
+PPID	親プロセスのPID
+LWP	スレッドID
+C	CPU利用に関係する整数値
+NLWP	そのプロセスが持つスレッド数
+STIME	プロセス開始時刻
+TTY	関連付けられた制御端末
+TIME	使用したCPU時間の累計
+CMD	実行コマンド
+
 親子関係を表示
 ps -ef --forest
 ps auxf
@@ -457,4 +468,44 @@ ps -p <PID> -f
 ps -C sshd -f
 
 実効ユーザーで選択
+ps -u root
+
+long format
+ps -el
+
+F	プロセスのフラグ
+S	プロセス状態
+UID	実効ユーザーID
+PID	プロセスID
+PPID	親プロセスID
+C	CPU使用度を整数化した値
+PRI	スケジューリング優先度
+NI	nice値
+ADDR	メモリアドレス関連情報
+SZ	プロセスの仮想メモリサイズに関係する値
+WCHAN	スリープ中に待機しているカーネル関数
+TTY	制御端末
+TIME	累積CPU時間
+CMD	実行ファイル名
+
+表示列を自分で指定
+ps -eo pid,ppid,lwp,nlwp,user,stat,comm
+
+grepを使い、ヘッダーも残す
+ps aux | grep -E '(^USER|[s]sh)'
+
+awkを使い、本当の1行目を残す
+ps aux | awk 'NR==1 || /[s]sh/'
+
+ps自身の選択機能
+ps -C sshd -f
+
+CPU使用率上位10プロセス
+ps aux --sort=-%cpu | head -n 11
+
+メモリ使用率上位10プロセス
+ps aux --sort=-%mem | head -n 11
+
+
+
 </pre>
