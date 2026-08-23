@@ -336,6 +336,23 @@ systemctl list-dependencies --reverse <Unit名>
 </pre>
 
 <pre>
+sudo systemctl enable <Unit名>
+sudo systemctl disable <Unit名>
+
+sudo systemctl enable --now <Unit名>
+sudo systemctl disable --now <Unit名>
+
+sudo systemctl mask <Unit名>
+sudo systemctl unmask <Unit名>
+
+sudo systemctl reset-failed <Unit名>
+sudo systemctl reset-failed
+
+sudo systemctl daemon-reload
+systemctl reload <Unit名>
+</pre>
+
+<pre>
 ★終了
 exit_group()
 同じスレッドグループ内の全スレッドを終了
