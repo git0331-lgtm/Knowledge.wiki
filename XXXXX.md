@@ -433,3 +433,28 @@ f
 → 親子関係をASCIIツリー表示
 </pre>
 
+<pre>
+ps aux
+全体をCPU・メモリ込みで表示
+
+ps -ef
+全プロセスをPID・PPID込みで表示
+
+全プロセス・全スレッド
+ps -eLf
+
+親子関係を表示
+ps -ef --forest
+ps auxf
+
+特定プロセスのスレッド
+ps -T -p <PID>
+
+特定PIDを詳細表示
+ps -p <PID> -f
+
+実行ファイル名で選択（grep自身が混ざらず、列名も表示）
+ps -C sshd -f
+
+実効ユーザーで選択
+</pre>
