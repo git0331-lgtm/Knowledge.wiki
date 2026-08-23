@@ -271,14 +271,55 @@ TimeoutStartSec=<時間>
 
 <pre>
 ★確認
-systemctl show <サービス名> -p MainPID
+systemctl cat <Unit名>
 
-指定サービスのメインプロセスID
+Unit本体とdrop-inのファイルを表示
+
+systemctl show <Unit名> -p FragmentPath -p DropInPaths
+
+FragmentPath
+→ メインのUnitファイル
+
+DropInPaths
+→ 追加・上書き設定ファイル
+
+★確認
+systemctl show <サービス名> -p MainPID,ControlGroup,KillMode,ActiveState,SubState
+
+内部プロパティを表示
+
+MainPID
+→ メインプロセスID
+
+ControlGroup
+→ Cgroup
+
+KillMode
+→ KillMode
+
+ActiveState
+→ activeなどの大分類
+
+SubState
+→ running、exited、deadなどの詳細状態
+
+★確認
+systemctl list-units --failed
+systemctl list-units --all
+
+失敗・起動（メモリ上にロード）しているUnit表示
+
+systemctl list-unit-files --type=<Unit種類> --state=<enabled等の状態>
+
+指定項目で表示
 
 ★確認
 ps -L -p "PID" -o pid,tgid,ppid,lwp,spid,comm
 
 PID内のスレッド
+
+★確認
+
 </pre>
 
 <pre>
