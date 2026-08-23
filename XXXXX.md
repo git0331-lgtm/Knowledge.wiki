@@ -505,7 +505,4 @@ ps aux --sort=-%cpu | head -n 11
 
 メモリ使用率上位10プロセス
 ps aux --sort=-%mem | head -n 11
-
-
-
 </pre>
