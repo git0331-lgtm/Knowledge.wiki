@@ -437,11 +437,8 @@
     * <details>
       <summary>GUI・デスクトップ</summary>
 
-      * [GUI]()
-      * [ディスプレイマネージャ]()
-      * [GNOME]()
-      * [Wayland]()
       * [X11]()
+      * [Wayland]()
 
       </details>
 
@@ -452,10 +449,8 @@
     * <details>
       <summary>ログ</summary>
 
-      * [systemd-journald]()
-      * [journalctl]()
+      * [systemd-journald](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%AD%E3%82%B0-systemd%E2%80%90journald)
       * [/var/log]()
-      * [logrotate]()
 
       </details>
 
@@ -467,8 +462,8 @@
     * <details>
       <summary>セキュリティ</summary>
 
-      * [AppArmor]()
-      * [firewall]()
+      * [iptables]()
+      * [ufw]()
       * [SSH]()
 
       </details>
