@@ -329,13 +329,9 @@
     <!-- ---------- Ubuntu / systemd・サービス：開始 ---------- -->
 
     * <details>
-      <summary>systemd・サービス</summary>
+      <summary>systemd・サービス・プロセス</summary>
 
       * [systemd]()
-      * [unit]()
-      * [target]()
-      * [service]()
-      * [systemctl]()
 
       </details>
 
@@ -450,24 +446,6 @@
       </details>
 
     <!-- ---------- Ubuntu / GUI・デスクトップ：終了 ---------- -->
-
-
-    <!-- ---------- Ubuntu / プロセス・ジョブ：開始 ---------- -->
-
-    * <details>
-      <summary>プロセス・ジョブ</summary>
-
-      * [プロセス]()
-      * [ps]()
-      * [top]()
-      * [kill]()
-      * [cron]()
-      * [at]()
-
-      </details>
-
-    <!-- ---------- Ubuntu / プロセス・ジョブ：終了 ---------- -->
-
 
     <!-- ---------- Ubuntu / ログ：開始 ---------- -->
 
