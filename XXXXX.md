@@ -247,6 +247,8 @@ WantedBy=<service名>
     
    シンボリックリンクが作られる
    /etc/systemd/system/multi-user.target.wants/
+
+　enable,static,masked
    
 Type=oneshot
  → 一度処理を行い、コマンドが終了するタイプ
