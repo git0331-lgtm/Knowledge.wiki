@@ -321,7 +321,19 @@ ps -L -p "PID" -o pid,tgid,ppid,lwp,spid,comm
 PID内のスレッド
 
 ★確認
+systemctl list-dependencies <Unit名>
 
+<Unit名>が何をRequires/Wantsしているか
+
+systemctl list-dependencies --reverse <Unit名>
+
+どのUnitが<Unit名>をRequires/Wantsしているか
+
+
+・主にUnitとして設定された固定依存関係を確認する
+・実行時のすべての起動契機を完全に表すものではない
+・udevが実行時にsystemctl startした場合などは
+  固定依存関係として表示されないことがある
 </pre>
 
 <pre>
