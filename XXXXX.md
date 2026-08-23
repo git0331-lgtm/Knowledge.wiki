@@ -350,6 +350,9 @@ sudo systemctl reset-failed
 
 sudo systemctl daemon-reload
 systemctl reload <Unit名>
+
+systemctl list-jobs
+sudo systemctl cancel <Job ID>
 </pre>
 
 <pre>
