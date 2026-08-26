@@ -165,6 +165,8 @@
         * [ss]()
         * [tc]()
 
+      * [共有](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-%E5%85%B1%E6%9C%89)
+
       </details>
 
     <!-- ---------- Ubuntu / ネットワーク：終了 ---------- -->
