@@ -344,10 +344,10 @@
 <details>
 <summary><strong>old</strong></summary>
 
-<!-- ---------- ORCA（システム）：開始 ---------- -->
+<!-- ---------- ORCA：開始 ---------- -->
 
 <details>
-<summary>ORCA（システム）</summary>
+<summary>ORCA</summary>
 
 * 基本コマンド
   * [WebORCAオンプレ版](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89-%E5%9F%BA%E6%9C%AC%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-WebORCA%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E7%89%88)
@@ -410,47 +410,16 @@
 
 </details>
 
-<!-- ---------- ORCA（システム）：終了 ---------- -->
-
-
-<!-- ---------- 医療DX：開始 ---------- -->
-
-<details>
-<summary>医療DX</summary>
-
-* オンライン資格確認
-   * [MPKI Tasktrayformエラー](https://github.com/git0331-lgtm/Knowledge/wiki/%E5%8C%BB%E7%99%82DX-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D-%E4%B8%8D%E5%85%B7%E5%90%88-MPKI-Tasktrayform%E3%82%A8%E3%83%A9%E3%83%BC)
-   * [runningバグ](https://github.com/git0331-lgtm/Knowledge/wiki/%E5%8C%BB%E7%99%82DX-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D-%E4%B8%8D%E5%85%B7%E5%90%88-running%E3%83%90%E3%82%B0)
-</details>
-
-<!-- ---------- 医療DX：終了 ---------- -->
-
-
-<!-- ---------- Linux：開始 ---------- -->
-
-<details>
-<summary>Linux</summary>
-
-* インストール
-  * [Ubuntu22](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB-Ubuntu22)
-
-* コマンド
-  * ネットワーク
-    * [ftp](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-ftp)
-    * [lsof](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-lsof)
-
-* スクリプト
-  * [メール通知](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88-%E3%83%A1%E3%83%BC%E3%83%AB%E9%80%9A%E7%9F%A5)
-
-</details>
-
-<!-- ---------- Linux：終了 ---------- -->
+<!-- ---------- ORCA：終了 ---------- -->
 
 
 <!-- ---------- プログラム：開始 ---------- -->
 
 <details>
 <summary>プログラム</summary>
+
+* シェルスクリプト
+  * [メール通知](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88-%E3%83%A1%E3%83%BC%E3%83%AB%E9%80%9A%E7%9F%A5)
 
 * C#
   * [まとめ](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-C%23-%E3%81%BE%E3%81%A8%E3%82%81)
