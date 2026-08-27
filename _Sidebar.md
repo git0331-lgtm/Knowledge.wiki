@@ -344,19 +344,6 @@
 <details>
 <summary><strong>old</strong></summary>
 
-
-<!-- ---------- ORCA（管理）：開始 ---------- -->
-
-<details>
-<summary>ORCA（管理）</summary>
-
-* [URL一覧](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA%EF%BC%88%E7%AE%A1%E7%90%86%EF%BC%89-URL%E4%B8%80%E8%A6%A7)
-
-</details>
-
-<!-- ---------- ORCA（管理）：終了 ---------- -->
-
-
 <!-- ---------- ORCA（システム）：開始 ---------- -->
 
 <details>
@@ -432,20 +419,8 @@
 <summary>医療DX</summary>
 
 * オンライン資格確認
-  * 不具合
-    * [MPKI Tasktrayformエラー](https://github.com/git0331-lgtm/Knowledge/wiki/%E5%8C%BB%E7%99%82DX-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D-%E4%B8%8D%E5%85%B7%E5%90%88-MPKI-Tasktrayform%E3%82%A8%E3%83%A9%E3%83%BC)
-    * [runningバグ](https://github.com/git0331-lgtm/Knowledge/wiki/%E5%8C%BB%E7%99%82DX-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D-%E4%B8%8D%E5%85%B7%E5%90%88-running%E3%83%90%E3%82%B0)
-
-* オンライン請求
-  * 不具合
-    * [レセ電読み込み中止](https://github.com/git0331-lgtm/Knowledge/wiki/%E5%8C%BB%E7%99%82DX-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%AB%8B%E6%B1%82-%E4%B8%8D%E5%85%B7%E5%90%88-%E3%83%AC%E3%82%BB%E9%9B%BB%E8%AA%AD%E3%81%BF%E8%BE%BC%E3%81%BF%E4%B8%AD%E6%AD%A2)
-    * [ASPポップアップ永続表示](https://github.com/git0331-lgtm/Knowledge/wiki/%E5%8C%BB%E7%99%82DX-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%AB%8B%E6%B1%82-%E4%B8%8D%E5%85%B7%E5%90%88-ASP%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E6%B0%B8%E7%B6%9A%E8%A1%A8%E7%A4%BA)
-    * [電子証明書DLエラー](https://github.com/git0331-lgtm/Knowledge/wiki/%E5%8C%BB%E7%99%82DX-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%AB%8B%E6%B1%82-%E4%B8%8D%E5%85%B7%E5%90%88-%E9%9B%BB%E5%AD%90%E8%A8%BC%E6%98%8E%E6%9B%B8DL%E3%82%A8%E3%83%A9%E3%83%BC)
-
-* 電子処方箋
-* 医療扶助
-* PMH
-
+   * [MPKI Tasktrayformエラー](https://github.com/git0331-lgtm/Knowledge/wiki/%E5%8C%BB%E7%99%82DX-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D-%E4%B8%8D%E5%85%B7%E5%90%88-MPKI-Tasktrayform%E3%82%A8%E3%83%A9%E3%83%BC)
+   * [runningバグ](https://github.com/git0331-lgtm/Knowledge/wiki/%E5%8C%BB%E7%99%82DX-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D-%E4%B8%8D%E5%85%B7%E5%90%88-running%E3%83%90%E3%82%B0)
 </details>
 
 <!-- ---------- 医療DX：終了 ---------- -->
