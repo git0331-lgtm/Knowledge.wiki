@@ -453,25 +453,6 @@
 <!-- ---------- Linux：終了 ---------- -->
 
 
-<!-- ---------- Windows：開始 ---------- -->
-
-<details>
-<summary>Windows</summary>
-
-* コマンド
-  * システム
-    * [スクリーンショット](https://github.com/git0331-lgtm/Knowledge/wiki/Windows-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0-%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88)
-
-  * ネットワーク
-    * [IP再取得 from DHCPサーバ](https://github.com/git0331-lgtm/Knowledge/wiki/Windows-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-IP%E5%86%8D%E5%8F%96%E5%BE%97-from-DHCP%E3%82%B5%E3%83%BC%E3%83%90)
-
-* スクリプト
-
-</details>
-
-<!-- ---------- Windows：終了 ---------- -->
-
-
 <!-- ---------- ネットワーク：開始 ---------- -->
 
 <details>
