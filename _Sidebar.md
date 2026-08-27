@@ -442,12 +442,6 @@
 * スクリプト
   * [メール通知](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88-%E3%83%A1%E3%83%BC%E3%83%AB%E9%80%9A%E7%9F%A5)
 
-* 設定
-  * ネットワーク
-    * [/etc/network/interfaces](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E8%A8%AD%E5%AE%9A-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-etc-network-interfaces)
-    * [/etc/netplan/*.yaml](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E8%A8%AD%E5%AE%9A-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-etc-netplan-*.yaml)
-    * [/etc/hosts](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E8%A8%AD%E5%AE%9A-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-etc-hosts)
-
 </details>
 
 <!-- ---------- Linux：終了 ---------- -->
@@ -471,8 +465,7 @@
       * [ODBC](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-C%23-%E3%82%AF%E3%83%A9%E3%82%B9-DB%E6%8E%A5%E7%B6%9A-ODBC)
 
 * SQL
-  * [SQL Server系](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-SQL-SQL%20Server%E7%B3%BB)
-  * [Postgre SQL系](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%83%A9%E3%83%A0-SQL-Postgre-SQL%E7%B3%BB)
+  * [SQL Server](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-SQL-SQL%20Server%E7%B3%BB)
 
 </details>
 
