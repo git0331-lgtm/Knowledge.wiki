@@ -1,6 +1,6 @@
 <pre>
 journalctl
-＝ systemd-journaldが収集したjournalを検索・表示するコマンド
+systemd-journaldが収集したjournalを検索・表示するコマンド
 
 systemctl status は直近のログを一部表示
 詳細な調査には journalctl を使用
