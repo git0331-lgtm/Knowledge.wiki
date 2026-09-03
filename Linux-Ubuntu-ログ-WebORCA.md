@@ -8,7 +8,7 @@ sudo tail -n 100 /opt/jma/weborca/log/jma-receipt-weborca.log
 </pre>
 
 <pre>
-orca-db-patch.log
+/opt/jma/weborca/log/orca-db-patch.log
 
 WebORCA起動時に実行される、日レセDBのスキーマパッチ処理を確認
 
