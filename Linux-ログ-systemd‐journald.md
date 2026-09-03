@@ -40,21 +40,15 @@ Unit名指定
 6 info
 7 debug
 
--k
-カーネルログ
-
-ドライバエラー
-デバイス認識
-NIC名変更
-など
-
-NIC名変更やネットワークデバイス認識を探す例：
-sudo journalctl -b -k |
-grep -Ei 'eth|enp|rename'
-
 -n
 件数指定
 
 -f
 リアルタイム表示
+
+-k
+カーネルログ
+
+ドライバエラー・デバイス認識・NIC名変更など
+sudo journalctl -b -k | grep -Ei 'eth|enp|rename'
 </pre>
