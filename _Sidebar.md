@@ -117,6 +117,7 @@
 
       * [systemd-journald](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%AD%E3%82%B0-systemd%E2%80%90journald)
       * [/var/log]()
+      * [WebORCA](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%AD%E3%82%B0-WebORCA)
 
       </details>
 
