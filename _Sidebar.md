@@ -115,8 +115,9 @@
     * <details>
       <summary>ログ</summary>
 
-      * [/var/log]()
+      * [/var/log](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%AD%E3%82%B0--var-log)
       * [journalctl](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%AD%E3%82%B0-journalctl)
+      * [カーネル]()
       * [WebORCA](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%AD%E3%82%B0-WebORCA)
 
       </details>
