@@ -58,3 +58,21 @@ sudo grep -HnEi 'FATAL|ERROR|Error|failed|does not exist|connection|refused|shut
 どのプログラムが各ログ名を使用しているか検索
 for f in jma-receipt-weborca.log orca-db-install-5.2.0.log orca-db-install-thistime.log orca-db-patch.log version-info.log; do printf '\n===== %s =====\n' "$f"; sudo grep -RniF "$f" /opt/jma/weborca/app /opt/jma/weborca/mw /usr/bin /usr/sbin 2>/dev/null; done
 </pre>
+
+<pre>
+push-exchnager
+/var/log/push-exchanger/push-exchanger.log
+
+onshi-tools
+/var/log/onshi-tools/onshi-receiver.log
+/var/log/onshi-tools/onshi-shell.log
+
+bak
+/mnt/onshi/bak/req
+/mnt/onshi/bak/res
+</pre>
+
+<pre>
+orca-catool
+/home/orcauser/.orca_catool/log/ca.log
+</pre>
