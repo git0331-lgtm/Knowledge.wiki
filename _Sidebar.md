@@ -67,18 +67,6 @@
     <!-- ---------- Ubuntu / 概要：終了 ---------- -->
 
 
-    <!-- ---------- Ubuntu / サービス・プロセス：開始 ---------- -->
-
-    * <details>
-      <summary>サービス・プロセス</summary>
-
-      * [systemd](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-systemd%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%83%BB%E3%83%97%E3%83%AD%E3%82%BB%E3%82%B9-systemd)
-
-      </details>
-
-    <!-- ---------- Ubuntu / サービス・プロセス：終了 ---------- -->
-
-
     <!-- ---------- Ubuntu / ネットワーク：開始 ---------- -->
 
     * <details>
@@ -93,7 +81,33 @@
 
       </details>
 
-    <!-- ---------- Ubuntu / ネットワーク：終了 ---------- -->
+   <!-- ---------- Ubuntu / ネットワーク：終了 ---------- -->
+
+
+   <!-- ---------- Ubuntu / パッケージ管理：開始 ---------- -->
+
+    * <details>
+      <summary>パッケージ</summary>
+
+      * [apt](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8-apt)
+      * [dpkg](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8-dpkg)
+      * [snap](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8-snap)
+
+      </details>
+
+   <!-- ---------- Ubuntu / パッケージ管理：終了 ---------- -->
+
+
+   <!-- ---------- Ubuntu / サービス・プロセス：開始 ---------- -->
+
+    * <details>
+      <summary>サービス・プロセス</summary>
+
+      * [systemd](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-systemd%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%83%BB%E3%83%97%E3%83%AD%E3%82%BB%E3%82%B9-systemd)
+
+      </details>
+
+    <!-- ---------- Ubuntu / サービス・プロセス：終了 ---------- -->
 
 
     <!-- ---------- Ubuntu / ログ：開始 ---------- -->
@@ -107,20 +121,6 @@
       </details>
 
     <!-- ---------- Ubuntu / ログ：終了 ---------- -->
-
-
-    <!-- ---------- Ubuntu / パッケージ管理：開始 ---------- -->
-
-    * <details>
-      <summary>パッケージ</summary>
-
-      * [apt](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8-apt)
-      * [dpkg](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8-dpkg)
-      * [snap](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8-snap)
-
-      </details>
-
-    <!-- ---------- Ubuntu / パッケージ管理：終了 ---------- -->
 
 
 <!-- ============================================================ -->
