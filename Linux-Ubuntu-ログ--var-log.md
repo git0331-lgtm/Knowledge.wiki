@@ -1,8 +1,11 @@
 <pre>
 rsyslog
 
+ログ保存先の振り分けを実施
+
 sudo vi /etc/rsyslog.d/<XXXXX.conf>
 sudo vi /etc/rsyslog.conf
+</pre>
 
 <pre>
 /var/log/syslog
