@@ -66,16 +66,16 @@
 
   <!-- ---------- Ubuntu / パッケージ：終了 ---------- -->
 
-  <!-- ---------- Ubuntu / サービス・プロセス：開始 ---------- -->
+  <!-- ---------- Ubuntu / プロセス：開始 ---------- -->
 
   * <details>
-    <summary>サービス・プロセス</summary>
+    <summary>プロセス</summary>
 
-    * [systemd](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%83%BB%E3%83%97%E3%83%AD%E3%82%BB%E3%82%B9-systemd)
+    * [systemd](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%97%E3%83%AD%E3%82%BB%E3%82%B9-systemd)
 
     </details>
 
-  <!-- ---------- Ubuntu / サービス・プロセス：終了 ---------- -->
+  <!-- ---------- Ubuntu / プロセス：終了 ---------- -->
 
   <!-- ---------- Ubuntu / ログ：開始 ---------- -->
 
