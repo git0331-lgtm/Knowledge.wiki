@@ -30,75 +30,72 @@
 
 <!-- ---------- Linux / 概要：終了 ---------- -->
 
-
 <!-- ============================================================ -->
 <!-- Linux / Ubuntu：開始 -->
 <!-- ============================================================ -->
 
-* Ubuntu
+* <details>
+  <summary><strong>Ubuntu</strong></summary>
 
-    <!-- ---------- Ubuntu / ネットワーク：開始 ---------- -->
+  <!-- ---------- Ubuntu / ネットワーク：開始 ---------- -->
 
-    * <details>
-      <summary>ネットワーク</summary>
+  * <details>
+    <summary>ネットワーク</summary>
 
-      * [Netplan](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-Netplan)
-      * [NetworkManager](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-NetworkManager)
-      * [ifupdown]()
-      * [systemd-resolved](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-systemd%E2%80%90resolved)
-      * [iproute2](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-iproute2)
-      * [共有](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-%E5%85%B1%E6%9C%89)
+    * [Netplan](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-Netplan)
+    * [NetworkManager](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-NetworkManager)
+    * [ifupdown]()
+    * [systemd-resolved](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-systemd%E2%80%90resolved)
+    * [iproute2](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-iproute2)
+    * [共有](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-%E5%85%B1%E6%9C%89)
 
-      </details>
+    </details>
 
-    <!-- ---------- Ubuntu / ネットワーク：終了 ---------- -->
+  <!-- ---------- Ubuntu / ネットワーク：終了 ---------- -->
 
+  <!-- ---------- Ubuntu / パッケージ：開始 ---------- -->
 
-    <!-- ---------- Ubuntu / パッケージ：開始 ---------- -->
+  * <details>
+    <summary>パッケージ</summary>
 
-    * <details>
-      <summary>パッケージ</summary>
+    * [apt](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8-apt)
+    * [dpkg](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8-dpkg)
+    * [snap](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8-snap)
 
-      * [apt](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8-apt)
-      * [dpkg](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8-dpkg)
-      * [snap](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8-snap)
+    </details>
 
-      </details>
+  <!-- ---------- Ubuntu / パッケージ：終了 ---------- -->
 
-    <!-- ---------- Ubuntu / パッケージ：終了 ---------- -->
+  <!-- ---------- Ubuntu / サービス・プロセス：開始 ---------- -->
 
+  * <details>
+    <summary>サービス・プロセス</summary>
 
-    <!-- ---------- Ubuntu / サービス・プロセス：開始 ---------- -->
+    * [systemd](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-systemd%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%83%BB%E3%83%97%E3%83%AD%E3%82%BB%E3%82%B9-systemd)
 
-    * <details>
-      <summary>サービス・プロセス</summary>
+    </details>
 
-      * [systemd](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-systemd%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%83%BB%E3%83%97%E3%83%AD%E3%82%BB%E3%82%B9-systemd)
+  <!-- ---------- Ubuntu / サービス・プロセス：終了 ---------- -->
 
-      </details>
+  <!-- ---------- Ubuntu / ログ：開始 ---------- -->
 
-    <!-- ---------- Ubuntu / サービス・プロセス：終了 ---------- -->
+  * <details>
+    <summary>ログ</summary>
 
+    * [journalctl](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%AD%E3%82%B0-journalctl)
+    * [/var/log](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%AD%E3%82%B0--var-log)
+    * [カーネル](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%AD%E3%82%B0-%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AB)
+    * [WebORCA](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%AD%E3%82%B0-WebORCA)
 
-    <!-- ---------- Ubuntu / ログ：開始 ---------- -->
+    </details>
 
-    * <details>
-      <summary>ログ</summary>
+  <!-- ---------- Ubuntu / ログ：終了 ---------- -->
 
-      * [journalctl](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%AD%E3%82%B0-journalctl)
-      * [/var/log](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%AD%E3%82%B0--var-log)
-      * [カーネル](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%AD%E3%82%B0-%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AB)
-      * [WebORCA](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%AD%E3%82%B0-WebORCA)
-
-      </details>
-
-    <!-- ---------- Ubuntu / ログ：終了 ---------- -->
-
+  </details>
 
 <!-- ============================================================ -->
 <!-- Linux / Ubuntu：終了 -->
 <!-- ============================================================ -->
-
 
 </details>
 
@@ -106,15 +103,12 @@
 <!-- Linux：終了 -->
 <!-- ============================================================ -->
 
-
-
 <!-- ============================================================ -->
 <!-- ORCA：開始 -->
 <!-- ============================================================ -->
 
 <details>
 <summary>ORCA</summary>
-
 
 <!-- ---------- ORCA / 主任者試験：開始 ---------- -->
 
@@ -125,7 +119,6 @@
   * [etc...](https://github.com/git0331-lgtm/Knowledge/wiki/%E6%97%A5%E6%9C%AC%E5%8C%BB%E5%B8%AB%E4%BC%9AORCA%E7%AE%A1%E7%90%86%E6%A9%9F%E6%A7%8B-etc...)
 
 <!-- ---------- ORCA / 主任者試験：終了 ---------- -->
-
 
 <!-- ---------- ORCA / コマンド：開始 ---------- -->
 
@@ -143,7 +136,6 @@
 
 <!-- ---------- ORCA / コマンド：終了 ---------- -->
 
-
 <!-- ---------- ORCA / 帳票：開始 ---------- -->
 
 * <details>
@@ -157,7 +149,6 @@
 
 <!-- ---------- ORCA / 帳票：終了 ---------- -->
 
-
 <!-- ---------- ORCA / 連携：開始 ---------- -->
 
 * <details>
@@ -168,7 +159,6 @@
   </details>
 
 <!-- ---------- ORCA / 連携：終了 ---------- -->
-
 
 <!-- ---------- ORCA / 移行：開始 ---------- -->
 
@@ -184,7 +174,6 @@
 
 <!-- ---------- ORCA / 移行：終了 ---------- -->
 
-
 <!-- ---------- ORCA / PostgreSQL：開始 ---------- -->
 
 * <details>
@@ -196,14 +185,11 @@
 
 <!-- ---------- ORCA / PostgreSQL：終了 ---------- -->
 
-
 </details>
 
 <!-- ============================================================ -->
 <!-- ORCA：終了 -->
 <!-- ============================================================ -->
-
-
 
 <!-- ============================================================ -->
 <!-- プログラム：開始 -->
@@ -212,10 +198,22 @@
 <details>
 <summary>プログラム</summary>
 
-* シェルスクリプト
+<!-- ---------- プログラム / シェルスクリプト：開始 ---------- -->
+
+* <details>
+  <summary>シェルスクリプト</summary>
+
   * [メール通知](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88-%E3%83%A1%E3%83%BC%E3%83%AB%E9%80%9A%E7%9F%A5)
 
-* C#
+  </details>
+
+<!-- ---------- プログラム / シェルスクリプト：終了 ---------- -->
+
+<!-- ---------- プログラム / C#：開始 ---------- -->
+
+* <details>
+  <summary>C#</summary>
+
   * [まとめ](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-C%23-%E3%81%BE%E3%81%A8%E3%82%81)
 
   * クラス
@@ -227,8 +225,20 @@
       * [SQLServer](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-C%23-%E3%82%AF%E3%83%A9%E3%82%B9-DB%E6%8E%A5%E7%B6%9A-SQLServer)
       * [ODBC](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-C%23-%E3%82%AF%E3%83%A9%E3%82%B9-DB%E6%8E%A5%E7%B6%9A-ODBC)
 
-* SQL
+  </details>
+
+<!-- ---------- プログラム / C#：終了 ---------- -->
+
+<!-- ---------- プログラム / SQL：開始 ---------- -->
+
+* <details>
+  <summary>SQL</summary>
+
   * [SQL Server](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-SQL-SQL%20Server%E7%B3%BB)
+
+  </details>
+
+<!-- ---------- プログラム / SQL：終了 ---------- -->
 
 </details>
 
