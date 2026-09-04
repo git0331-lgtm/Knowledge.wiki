@@ -1,4 +1,4 @@
-```csharp
+<pre>
 --- 移行元サーバ ---
 
 【患者数】
@@ -128,3 +128,4 @@ sudo systemctl restart jma-receipt-weborca.service
 
 【同期状態】
 sudo -u postgres psql -c "SELECT pg_last_xact_replay_timestamp();" 
+</pre>
