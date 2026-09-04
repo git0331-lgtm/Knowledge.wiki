@@ -10,18 +10,11 @@
 * <details>
   <summary>概要</summary>
 
-  * Linux
-    * [概要](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E6%A6%82%E8%A6%81-Linux)
-
-  * GNU
-    * [概要](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-GNU-%E6%A6%82%E8%A6%81)
-
-  * Debian
-    * [概要](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Debian-%E6%A6%82%E8%A6%81)
+  * [Linux](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E6%A6%82%E8%A6%81-Linux)
+  * [GNU](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-GNU-%E6%A6%82%E8%A6%81)
+  * [Debian](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Debian-%E6%A6%82%E8%A6%81)
     * [リポジトリ](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Debian-%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA)
-
-  * Ubuntu
-    * [概要](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E6%A6%82%E8%A6%81)
+  * [Ubuntu](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E6%A6%82%E8%A6%81)
     * [リリース](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9)
     * [サポート](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88)
     * [リポジトリ](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA)
