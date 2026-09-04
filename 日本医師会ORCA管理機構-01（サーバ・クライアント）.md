@@ -310,4 +310,4 @@ doctor doctor doctor
 
 21診療行為
 登録 → 印刷
-<pre>
+</pre>
