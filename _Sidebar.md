@@ -42,6 +42,7 @@
   * <details>
     <summary>ユーザー</summary>
 
+    * [入力フレームワーク](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E5%85%A5%E5%8A%9B%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%AF%E3%83%BC%E3%82%AF)
     * [sudo](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC-sudo)
 
     </details>
