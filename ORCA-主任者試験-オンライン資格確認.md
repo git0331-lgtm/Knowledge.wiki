@@ -1,5 +1,4 @@
 <pre>
-
 コマンド
 sudo apt -y update && sudo apt -y upgrade && sudo apt -y install onshi-tools
 state=$(systemctl is-enabled onshi-receiver.service); printf '現在の設定: %s\n' "$state"; [ "$state" = "disabled" ] && sudo systemctl enable onshi-receiver.service
@@ -120,4 +119,3 @@ sudo vi /etc/onshi-receiver/onshi-receiver.yml
 :use_weborca:     true
 :ruby:            /opt/onshi-tools/bin/ruby
 :alm_dir:         
-</pre>
