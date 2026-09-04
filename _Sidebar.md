@@ -90,7 +90,6 @@
     * [journalctl](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%AD%E3%82%B0-journalctl)
     * [/var/log](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%AD%E3%82%B0--var-log)
     * [カーネル](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%AD%E3%82%B0-%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AB)
-    * [WebORCA](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%AD%E3%82%B0-WebORCA)
 
     </details>
 
@@ -123,6 +122,7 @@
   * [オンライン資格確認](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D)
   * [主従同期](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-%E4%B8%BB%E5%BE%93%E5%90%8C%E6%9C%9F)
   * [SSL・TLS](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-SSL%E3%83%BBTLS)
+  * [ログ](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-%E3%83%AD%E3%82%B0)
   * [etc...](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-etc...)
 
 <!-- ---------- ORCA / 主任者試験：終了 ---------- -->
