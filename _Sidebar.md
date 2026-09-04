@@ -35,7 +35,7 @@
 <!-- ============================================================ -->
 
 * <details>
-  <summary><strong>Ubuntu</strong></summary>
+  <summary>Ubuntu</summary>
 
   <!-- ---------- Ubuntu / ユーザー：開始 ---------- -->
 
