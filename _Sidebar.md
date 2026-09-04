@@ -37,6 +37,18 @@
 * <details>
   <summary><strong>Ubuntu</strong></summary>
 
+  <!-- ---------- Ubuntu / ユーザー：開始 ---------- -->
+
+  * <details>
+    <summary>ユーザー</summary>
+
+    * [sudo](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC-sudo)
+
+    </details>
+
+  <!-- ---------- Ubuntu / ユーザー：終了 ---------- -->
+
+
   <!-- ---------- Ubuntu / ネットワーク：開始 ---------- -->
 
   * <details>
