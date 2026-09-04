@@ -11,20 +11,20 @@
   <summary>概要</summary>
 
   * Linux
-    * [概要](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Linux-%E6%A6%82%E8%A6%81)
+    * [概要](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E6%A6%82%E8%A6%81-Linux)
 
   * GNU
     * [概要](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-GNU-%E6%A6%82%E8%A6%81)
 
   * Debian
     * [概要](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Debian-%E6%A6%82%E8%A6%81)
-    * [リポジトリ](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Debian-%E6%A6%82%E8%A6%81-%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA)
+    * [リポジトリ](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Debian-%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA)
 
   * Ubuntu
     * [概要](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E6%A6%82%E8%A6%81)
-    * [リリース](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E6%A6%82%E8%A6%81-%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9)
-    * [サポート](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E6%A6%82%E8%A6%81-%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88)
-    * [リポジトリ](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E6%A6%82%E8%A6%81-%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA)
+    * [リリース](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9)
+    * [サポート](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88)
+    * [リポジトリ](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA)
 
   </details>
 
@@ -42,12 +42,12 @@
   * <details>
     <summary>ネットワーク</summary>
 
-    * [Netplan](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-Netplan)
-    * [NetworkManager](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-NetworkManager)
+    * [Netplan](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-Netplan)
+    * [NetworkManager](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-NetworkManager)
     * [ifupdown]()
-    * [systemd-resolved](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-systemd%E2%80%90resolved)
-    * [iproute2](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-iproute2)
-    * [共有](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-%E5%85%B1%E6%9C%89)
+    * [systemd-resolved](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-systemd%E2%80%90resolved)
+    * [iproute2](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-iproute2)
+    * [共有](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-%E5%85%B1%E6%9C%89)
 
     </details>
 
@@ -58,9 +58,9 @@
   * <details>
     <summary>パッケージ</summary>
 
-    * [apt](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8-apt)
-    * [dpkg](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8-dpkg)
-    * [snap](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8-snap)
+    * [apt](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8-apt)
+    * [dpkg](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8-dpkg)
+    * [snap](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8-snap)
 
     </details>
 
@@ -71,7 +71,7 @@
   * <details>
     <summary>サービス・プロセス</summary>
 
-    * [systemd](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-systemd%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%83%BB%E3%83%97%E3%83%AD%E3%82%BB%E3%82%B9-systemd)
+    * [systemd](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-Ubuntu-%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%83%BB%E3%83%97%E3%83%AD%E3%82%BB%E3%82%B9-systemd)
 
     </details>
 
