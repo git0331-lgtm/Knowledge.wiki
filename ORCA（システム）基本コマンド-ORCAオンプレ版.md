@@ -1,4 +1,4 @@
-```csharp
+<pre>
 【ORCAサービス】
 停止
 sudo systemctl stop jma-receipt.service
@@ -79,3 +79,4 @@ sudo dpkg-reconfigure jma-receipt
 
 【全データ同期】
 bash /usr/lib/jma-receipt/bin/jma-dbsync.sh -v -allsync
+</pre>
