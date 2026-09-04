@@ -220,7 +220,7 @@
 * <details>
   <summary>C#</summary>
 
-  * [まとめ](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-C%23-%E3%81%BE%E3%81%A8%E3%82%81)
+  * [概要](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-C%23-%E6%A6%82%E8%A6%81)
 
   * クラス
     * [値チェック](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-C%23-%E3%82%AF%E3%83%A9%E3%82%B9-%E5%80%A4%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF)
