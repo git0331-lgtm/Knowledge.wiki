@@ -160,7 +160,7 @@
 * <details>
   <summary>連携</summary>
 
-  * [push‐exchanger （Claim）](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%80%A3%E6%90%BA-push%E2%80%90exchanger-(Claim))
+  * [push‐exchanger Claim](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%80%A3%E6%90%BA-push%E2%80%90exchanger-Claim)
 
   </details>
 
