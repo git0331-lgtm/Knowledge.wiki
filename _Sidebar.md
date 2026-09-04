@@ -209,7 +209,7 @@
 * <details>
   <summary>シェルスクリプト</summary>
 
-  * [メール通知](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88-%E3%83%A1%E3%83%BC%E3%83%AB%E9%80%9A%E7%9F%A5)
+  * [メール通知](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-%E3%82%B7%E3%82%A7%E3%83%AB%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88-%E3%83%A1%E3%83%BC%E3%83%AB%E9%80%9A%E7%9F%A5)
 
   </details>
 
@@ -223,8 +223,8 @@
   * [まとめ](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-C%23-%E3%81%BE%E3%81%A8%E3%82%81)
 
   * クラス
-    * [値チェック](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-C%23-%E5%80%A4%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF)
-    * [レジストリ](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-C%23-%E3%83%AC%E3%82%B8%E3%82%B9%E3%83%88%E3%83%AA)
+    * [値チェック](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-C%23-%E3%82%AF%E3%83%A9%E3%82%B9-%E5%80%A4%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF)
+    * [レジストリ](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-C%23-%E3%82%AF%E3%83%A9%E3%82%B9-%E3%83%AC%E3%82%B8%E3%82%B9%E3%83%88%E3%83%AA)
 
     * DB接続
       * [PostgreSQL](https://github.com/git0331-lgtm/Knowledge/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0-C%23-%E3%82%AF%E3%83%A9%E3%82%B9-DB%E6%8E%A5%E7%B6%9A-PostgreSQL)
