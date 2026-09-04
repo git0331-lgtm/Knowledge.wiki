@@ -119,3 +119,4 @@ sudo vi /etc/onshi-receiver/onshi-receiver.yml
 :use_weborca:     true
 :ruby:            /opt/onshi-tools/bin/ruby
 :alm_dir:         
+</pre>
