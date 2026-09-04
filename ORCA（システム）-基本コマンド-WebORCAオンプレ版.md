@@ -1,4 +1,4 @@
-```csharp
+<pre>
 【ORCAサービス】
 停止
 sudo systemctl stop jma-receipt-weborca.service
@@ -59,3 +59,4 @@ sudo weborca-install
 
 【バージョン確認】
 sudo weborca-install -l
+</pre>
