@@ -1,4 +1,4 @@
-```csharp
+<pre>
 【SQLダンプファイル形式】
 pg_dump -O [DB名] > [XXX.sql]
 pg_dump -O [DB名] > [XXX.back]
@@ -22,3 +22,4 @@ pg_dumpオプション :
 -s  スキーマ(テーブル構造)のみ
 -t  テーブル指定
 -T  テーブル除外
+</pre>
