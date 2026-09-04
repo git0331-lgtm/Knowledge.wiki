@@ -1,4 +1,4 @@
-```csharp
+<pre>
 === 資料 ===
 
 https://www.orca.med.or.jp/receipt/users/tec/push-api/index.html?utm_source=chatgpt.com
@@ -39,3 +39,4 @@ C#とかシェルスクリプトは自分用のライブラリあったから、
 なんと・・・スカイさん！
 http://www.sky.sh/orca-use/721.php
 バーコードカルテ（クラウド版）、公開してくれてます（涙）2026.01.23
+</pre>
