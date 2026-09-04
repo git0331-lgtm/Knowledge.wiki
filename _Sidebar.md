@@ -144,7 +144,7 @@
 <summary>日本医師会ORCA管理機構</summary>
 
 * 主任者試験
-   * [01（サーバ・クライアント）]（）
+   * [01（サーバ・クライアント）]（https://github.com/git0331-lgtm/Knowledge/wiki/%E6%97%A5%E6%9C%AC%E5%8C%BB%E5%B8%AB%E4%BC%9AORCA%E7%AE%A1%E7%90%86%E6%A9%9F%E6%A7%8B-01%EF%BC%88%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BB%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%EF%BC%89）
    * [02（オンライン資格確認）]（）
    * [03（SSL認証）]（）
 
