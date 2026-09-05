@@ -28,7 +28,6 @@ OQSsiquc01res_face_0001xxxxxxxxxoxxxxxxxxxo_YYYYMMDDHHmmss.xml
 FileCategory=1　→　pdf
 FileCategory=2　→　xml
 
--------------------------------------------------------------------------------------------------------------
 
 ★pdfデータを要求するファイル
 
@@ -60,7 +59,6 @@ pdfファイル
 TKKsiquc01req_OYYMMDDXXXXXXXXXXXXX.pdf
 YZKsiquc01req_OYYMMDDXXXXXXXXXXXXX.pdf
 
--------------------------------------------------------------------------------------------------------------
 
 ★XMLデータを要求するファイル
 
