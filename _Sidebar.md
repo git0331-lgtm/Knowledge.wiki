@@ -194,7 +194,7 @@
 * <details>
   <summary>PostgreSQL</summary>
 
-  * noname
+  * [コマンド](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-PostgreSQL-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)
 
   </details>
 
