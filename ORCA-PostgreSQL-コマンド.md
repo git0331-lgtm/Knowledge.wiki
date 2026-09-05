@@ -84,10 +84,10 @@ f → 外部テーブル
 SHOW search_path;
 
 ★ファイル出力
-SELECT pg_get_viewdef('public.tbl_tensu'::regclass, true) \g /tmp/tbl_tensu_view.txt
+SELECT pg_get_viewdef('public.tbl_tensu'::regclass, true) \g /tmp/ファイル名
 →　一回のみ
 
-\o /tmp/result.txt
+\o /tmp/ファイル名
 SELECT * FROM tbl_ptinf LIMIT 10;
 ・
 ・
@@ -95,8 +95,8 @@ SELECT * FROM tbl_ptinf LIMIT 10;
 \o
 →　継続
 
-\copy (SELECT * FROM tbl_ptinf LIMIT 10) TO '/tmp/tbl_ptinf.csv' WITH CSV HEADER
+\copy (SELECT * FROM tbl_ptinf LIMIT 10) TO '/tmp/ファイル名' WITH CSV HEADER
 →　csv形式
 
 ★cat
-\! cat /tmp/tbl_tensu_view.txt
+\! cat /tmp/ファイル名
