@@ -35,7 +35,7 @@ OQSsiquc01res_face_0001xxxxxxxxxoxxxxxxxxxo_YYYYMMDDHHmmss.xml
 
 ↓
 
-OQSsiquc01res_face_0001xxxxxxxxxoxxxxxxxxxo_20260916144530.xml
+OQSsiquc01res_face_0001xxxxxxxxxoxxxxxxxxxo_YYYYMMDDHHmmss.xml
 
 <!--  処理実行日時(YYYYMMDDHHmmss) -->
     <ProcessExecutionTime>YYYYMMDDHHmmss</ProcessExecutionTime>
