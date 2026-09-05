@@ -51,3 +51,35 @@ OQSsiquc01res_OYYYYMMDD0F1.xml
     <MedicalInstitutionCode>1234567890</MedicalInstitutionCode>
 <!--  任意のファイル識別子(医療機関固有項目) -->
     <ArbitraryFileIdentifier>,</ArbitraryFileIdentifier>
+
+-------------------------------------------------------------------------------------------------------------
+
+★要求ファイル
+
+<ArbitraryFileIdentifier>0000000007,453ae973-c909-44a1-b2fa-06686e91e73d</ArbitraryFileIdentifier>
+
+★結果ファイル
+
+OQSsiquc01res_OYYYYMMDD0F2.xml
+
+<!--  処理実行日時(YYYYMMDDHHmmss) -->
+    <ProcessExecutionTime>YYYYMMDDHHmmss</ProcessExecutionTime>
+<!--  資格確認日 -->
+    <QualificationConfirmationDate>YYMMDD</QualificationConfirmationDate>
+<!--  医療機関コード -->
+    <MedicalInstitutionCode>1234567890</MedicalInstitutionCode>
+<!--  任意のファイル識別子(医療機関固有項目) -->
+    <ArbitraryFileIdentifier>,</ArbitraryFileIdentifier>
+
+↓
+
+OQSsiquc01res_OYYYYMMDD0F2.xml
+
+<!--  処理実行日時(YYYYMMDDHHmmss) -->
+    <ProcessExecutionTime>YYYYMMDDHHmmss</ProcessExecutionTime>
+<!--  資格確認日 -->
+    <QualificationConfirmationDate>YYMMDD</QualificationConfirmationDate>
+<!--  医療機関コード -->
+    <MedicalInstitutionCode>1234567890</MedicalInstitutionCode>
+<!--  任意のファイル識別子(医療機関固有項目) -->
+    <ArbitraryFileIdentifier>,</ArbitraryFileIdentifier>
