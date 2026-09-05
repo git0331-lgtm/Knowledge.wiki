@@ -23,12 +23,12 @@ mkdir ~/work
 sudo systemctl stop jma-receipt-weborca
 sudo -u orca pg_dump -Fc orca > XXXXX.dump
 
-★暗号化
+暗号化
 mkdir ~/work
 cp <dumpファイル名> ~/work
 gpg --no-symkey-cache -c ~/work/<dumpファイル名>
 
-★複合
+複合
 cp -pr ~/work /tmp
 gpg --no-symkey-cache -o /tmp/<復号後ファイル名> -d /tmp/work/<gpgファイル名>
 
