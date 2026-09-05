@@ -10,6 +10,7 @@ for f in jma-receipt-weborca.log orca-db-install-5.2.0.log orca-db-install-thist
 </pre>
 
 <pre>
+★WebORCA本体
 /opt/jma/weborca/log/jma-receipt-weborca.log
 journalctl -u jma-receipt-weborca.service
 
