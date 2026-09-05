@@ -118,5 +118,5 @@ sudo vi /etc/onshi-receiver/onshi-receiver.yml
 :temp_dir:        /tmp/onshi-work
 :use_weborca:     true
 :ruby:            /opt/onshi-tools/bin/ruby
-:alm_dir:         
+:alm_dir:         /mnt/onshi/almex
 </pre>
