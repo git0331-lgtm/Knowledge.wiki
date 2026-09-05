@@ -84,7 +84,7 @@ apt -y install cifs-utils
 fstab
 vi /etc/fstab
 #add
-//192.168.151.30/share /mnt/share cifs iocharset=utf8,user=hiroumi,password=0000,uid=orca,gid=orca 0 0
+//192.168.151.30/share /mnt/share cifs iocharset=utf8,user=hiroumi,password=0000,uid=orcauser,gid=orcauser 0 0
 #//192.168.151.30/req /mnt/onshi/req cifs iocharset=utf8,user=hiroumi,password=0000,uid=orca,gid=orca 0 0
 #//192.168.151.30/res /mnt/onshi/res cifs iocharset=utf8,user=hiroumi,password=0000,uid=orca,gid=orca 0 0
 #//192.168.151.30/face /mnt/onshi/face cifs iocharset=utf8,user=hiroumi,password=0000,uid=orca,gid=orca 0 0
