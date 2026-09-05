@@ -40,6 +40,7 @@ Ubuntuの新バージョンの通知　　　　　　なし
 パスワードなし実行
 sudo visudo
 orcauser  ALL=(ALL) NOPASSWD: ALL
+orca  ALL=(ALL) NOPASSWD: ALL
 
 端末起動時にホームディレクトリ
 echo "cd ~" >> ~/.bashrc
@@ -47,13 +48,14 @@ echo "cd ~" >> ~/.bashrc
 起動画面（grub）
 sudo vi /etc/default/grub
 
+#add
 GRUB_CMDLINE_LINUX_DEFAULT=""
 GRUB_CMDLINE_LINUX="ipv6.disable=1"
 
 sudo update-grub
 
 マウントポイント
-mkdir /mnt/share
+sudo mkdir /mnt/share
 
 ★WebORCAサーバ
 ルート権限
