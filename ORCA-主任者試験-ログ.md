@@ -10,41 +10,6 @@ for f in jma-receipt-weborca.log orca-db-install-5.2.0.log orca-db-install-thist
 </pre>
 
 <pre>
-★WebORCA本体
-/opt/jma/weborca/log/jma-receipt-weborca.log
-journalctl -u jma-receipt-weborca.service
-
-★DBパッチ
-/opt/jma/weborca/log/orca-db-patch.log
-
-★DBインストール・セットアップ
-/opt/jma/weborca/log/orca-db-install-5.2.0.log
-/opt/jma/weborca/log/orca-db-install-thistime.log
-
-★バージョン
-/opt/jma/weborca/log/version-info.log
-
-★DBインポート
-/tmp/jma-receipt_db_check.log
-/tmp/onpre_db_import/
-
-★push-exchanger
-/var/log/push-exchanger/push-exchanger.log
-
-★オンライン資格確認
-/var/log/onshi-tools/onshi-receiver.log
-/var/log/onshi-tools/onshi-shell.log
-
-★オンライン資格確認バックアップ
-/mnt/onshi/bak/req
-/mnt/onshi/bak/res
-
-★証明書
-/home/orcauser/.orca_catool/log/ca.log
-</pre>
-
-
-<pre>
 /opt/jma/weborca/log/jma-receipt-weborca.log
 
 WebORCAサーバー本体・ミドルウェアの起動状況や実行時エラーを確認
