@@ -18,7 +18,7 @@ USER   = "ormaster"
 PASSWD = "oqs1301!Medical"
 CONTENT_TYPE = "application/xml"
 
-req = Net::HTTP::Post.new("/api//api/orca12/patientmodv2?class=01")
+req = Net::HTTP::Post.new("/api/orca12/patientmodv2?class=01")
 
 -------------------------------------------------------------------------------------------------------------
 
