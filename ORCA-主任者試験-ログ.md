@@ -5,6 +5,7 @@ WebORCAサーバー本体・ミドルウェアの起動状況や実行時エラ�
 
 sudo tail -f /opt/jma/weborca/log/jma-receipt-weborca.log
 sudo tail -n 100 /opt/jma/weborca/log/jma-receipt-weborca.log
+sudo journalctl -u jma-receipt-weborca.service -b -n 200 --no-pager -l
 </pre>
 
 <pre>
@@ -12,35 +13,33 @@ sudo tail -n 100 /opt/jma/weborca/log/jma-receipt-weborca.log
 
 WebORCA起動時に実行される、日レセDBのスキーマパッチ処理を確認
 
-sudo tail -n 100 /opt/jma/weborca/log/orca-db-patch.log
 sudo tail -f /opt/jma/weborca/log/orca-db-patch.log
+sudo tail -n 100 /opt/jma/weborca/log/orca-db-patch.log
 </pre>
 
 <pre>
 /opt/jma/weborca/log/orca-db-install-5.2.0.log
 
-日レセ5.2.0用のデータベースを作成・セットアップ・更新した処理結果を確認
-バージョン単位の記録
+5.2.0系DBインストール・更新処理の記録
 
+sudo tail -n 100 /opt/jma/weborca/log/orca-db-install-5.2.0.log
 sudo less /opt/jma/weborca/log/orca-db-install-5.2.0.log
 sudo sed -n '1,100p' /opt/jma/weborca/log/orca-db-install-5.2.0.log
-sudo tail -n 100 /opt/jma/weborca/log/orca-db-install-5.2.0.log
 </pre>
 
 <pre>
 /opt/jma/weborca/log/orca-db-install-thistime.log
 
-今回実行したDBインストール・セットアップ処理
-直近または今回のjma-setup処理を切り出した記録
+直近のDBインストール・セットアップ処理の記録
 
-sudo stat -c 'file=%n size=%s bytes mtime=%y owner=%U:%G mode=%a' /opt/jma/weborca/log/orca-db-install-thistime.log
 sudo cat /opt/jma/weborca/log/orca-db-install-thistime.log
+sudo stat -c 'file=%n size=%s bytes mtime=%y owner=%U:%G mode=%a' /opt/jma/weborca/log/orca-db-install-thistime.log
 </pre>
 
 <pre>
 /opt/jma/weborca/log/version-info.log
 
-WebORCA・日レセの適用バージョンを記録する小さな状態ファイル
+WebORCA・日レセの適用バージョン情報
 
 sudo cat /opt/jma/weborca/log/version-info.log; printf '\n'
 sudo weborca-install -l
