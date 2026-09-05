@@ -23,7 +23,7 @@ OQSsiquc01res_face_0001xxxxxxxxxoxxxxxxxxxo_YYYYMMDDHHmmss.xml
 
 -------------------------------------------------------------------------------------------------------------
 
-★FileCategory区分
+★FileCategory
 
 FileCategory=1　→　pdf
 FileCategory=2　→　xml
