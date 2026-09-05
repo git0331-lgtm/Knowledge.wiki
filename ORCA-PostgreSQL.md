@@ -50,9 +50,6 @@ SELECT pg_get_viewdef('master.tbl_tensu'::regclass, true);
 
 ----------------------------------------------------------------------------------------------
 
-★接続
-sudo -u orca psql orca
-
 ★検索
 \dt *.*名前*
 → テーブル検索
