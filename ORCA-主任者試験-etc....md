@@ -26,7 +26,7 @@ sudo -u orca pg_dump -Fc orca > XXXXX.dump
 ★暗号化
 mkdir ~/work
 cp <dumpファイル名> ~/work
-gpg -c ~/work/ <dumpファイル名>
+gpg -o <復号後ファイル名> -d <gpgファイル名>
 
 ★複合
 gpg tmp/work/<gpgファイル名>
