@@ -97,6 +97,9 @@ readlink -f /opt/jma/weborca/mw
 /tmp/jma-receipt_db_check.log
 
 DBチェック・エンコーディング確認等のログ
+
+tail -f /tmp/jma-receipt_db_check.log
+tail -n 100 /tmp/jma-receipt_db_check.log
 </pre>
 
 <pre>
