@@ -1,5 +1,5 @@
 ```
-★患者登録（API）
+★患者登録 API
 
 HOST   = "localhost"
 PORT   = "8000"
