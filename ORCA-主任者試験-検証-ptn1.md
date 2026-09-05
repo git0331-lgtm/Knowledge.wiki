@@ -60,6 +60,7 @@ pdfファイル
 TKKsiquc01req_OYYMMDDXXXXXXXXXXXXX.pdf
 YZKsiquc01req_OYYMMDDXXXXXXXXXXXXX.pdf
 
+-------------------------------------------------------------------------------------------------------------
 
 ★XMLデータを要求するファイル
 
