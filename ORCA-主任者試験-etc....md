@@ -26,10 +26,11 @@ sudo -u orca pg_dump -Fc orca > XXXXX.dump
 ★暗号化
 mkdir ~/work
 cp <dumpファイル名> ~/work
-gpg -o <復号後ファイル名> -d <gpgファイル名>
+gpg -c ~/work/<dumpファイル名>
 
 ★複合
-gpg tmp/work/<gpgファイル名>
+cp -pr ~/work /tmp
+gpg -o /tmp/<復号後ファイル名> -d /tmp/work/<gpgファイル名>
 
 ★autovacuum
 sudo vi /etc/postgresql/バージョン番号/main/postgresql.conf
