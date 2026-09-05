@@ -21,11 +21,13 @@ OQSsiquc01res_face_0001xxxxxxxxxoxxxxxxxxxo_20260916144530.xml
 <!--  医療機関コード -->
     <MedicalInstitutionCode>1234567890</MedicalInstitutionCode>
 
+---------------------------------------------------------------------------------------------------------------------------
 
 ★FileCategory区分
 
 FileCategory=1　→　pdf
 FileCategory=2　→　xml
+
 
 ★pdfデータを要求するファイル
 
@@ -56,6 +58,7 @@ YZKsiquc01req_OYYMMDDXXXXXXXXXXXXX.ttt
 pdfファイル
 TKKsiquc01req_OYYMMDDXXXXXXXXXXXXX.pdf
 YZKsiquc01req_OYYMMDDXXXXXXXXXXXXX.pdf
+
 
 ★XMLデータを要求するファイル
 
