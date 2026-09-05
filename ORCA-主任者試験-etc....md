@@ -29,7 +29,7 @@ cp <dumpファイル名> ~/work
 gpg -c ~/work/ <dumpファイル名>
 
 ★複合
-gpg -d tmp/work/<dumpファイル名>
+gpg tmp/work/<gpgファイル名>
 
 ★autovacuum
 sudo vi /etc/postgresql/バージョン番号/main/postgresql.conf
