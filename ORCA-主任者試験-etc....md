@@ -1,4 +1,4 @@
-<pre>
+```
 ★サーバ基本情報
 ubuntu2204
 orcauser
@@ -29,7 +29,7 @@ cp <dumpファイル名> ~/work
 gpg -c ~/work/ <dumpファイル名>
 
 ★複合
-gpg /tmp/work/<dumpファイル名>
+gpg -d tmp/work/<dumpファイル名>
 
 ★autovacuum
 sudo vi /etc/postgresql/バージョン番号/main/postgresql.conf
@@ -109,4 +109,3 @@ sudo mkdir /mnt/onshi/ref
 sudo mkdir /mnt/onshi/almex
 
 sudo chown orca.orca /mnt/onshi/*
-</pre>
