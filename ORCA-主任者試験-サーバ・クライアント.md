@@ -166,7 +166,7 @@ Brother_MFC-L3780CDW_ORCA_A4
 192.168.151.252
 Brother MFCL3780CDW CUPS
 Brother_MFC-L3780CDW_ORCA_A5
-プロパティ → プリンターオプション → A5 MP Tray mono → ジョブオプション → monochrome
+プロパティ → プリンターオプション → A5 MP Tray color → ジョブオプション → color
 
 テスト印刷
 
