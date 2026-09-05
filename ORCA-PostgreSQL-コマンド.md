@@ -61,10 +61,14 @@ SELECT pg_get_viewdef('master.tbl_tensu'::regclass, true);
 → テーブル・ビュー等を含めて検索・詳細確認
 
 SELECT n.nspname AS schema_name, c.relname AS object_name, c.relkind FROM pg_catalog.pg_class c JOIN pg_catalog.pg_namespace n ON n.oid = c.relnamespace WHERE c.relname ILIKE '%検索文字%' ORDER BY n.nspname, c.relname;
-→ 全体から%検索文字%で検索
+→ %検索文字%で検索
 
 SELECT n.nspname AS schema_name, c.relname AS object_name, a.attname AS column_name, c.relkind FROM pg_catalog.pg_class c JOIN pg_catalog.pg_namespace n ON n.oid = c.relnamespace JOIN pg_catalog.pg_attribute a ON a.attrelid = c.oid WHERE a.attnum > 0 AND NOT a.attisdropped AND (c.relname ILIKE '%検索文字%' OR a.attname ILIKE '%検索文字%') ORDER BY n.nspname, c.relname, a.attnum;
-→ 全体から%検索文字%で検索（列も含む）
+→ %検索文字%で検索（列含む）
+
+sudo -u postgres psql orca
+DROP TABLE IF EXISTS catalog_search; CREATE TEMP TABLE catalog_search(catalog text, row_data jsonb); DO $$DECLARE r record; kw text := '%検索文字%'; BEGIN FOR r IN SELECT n.nspname,c.relname FROM pg_catalog.pg_class c JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace WHERE n.nspname='pg_catalog' AND c.relkind IN ('r','v','m','p','f') LOOP BEGIN EXECUTE format('INSERT INTO catalog_search SELECT %L, to_jsonb(t) FROM %I.%I t WHERE to_jsonb(t)::text ILIKE %L',r.nspname||'.'||r.relname,r.nspname,r.relname,'%'||kw||'%'); EXCEPTION WHEN OTHERS THEN NULL; END; END LOOP; END $$; SELECT catalog,row_data FROM catalog_search ORDER BY catalog;
+→　%検索文字%で検索（全システム群）
 
 r → 通常テーブル
 p → パーティションテーブル
