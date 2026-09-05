@@ -1,3 +1,4 @@
+```
 ★接続
 sudo -u orca psql orca
 
