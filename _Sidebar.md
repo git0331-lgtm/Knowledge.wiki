@@ -121,22 +121,12 @@
   <summary>主任者試験</summary>
 
   * [サーバ・クライアント](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BB%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88)
-
-  * <details>
-    <summary><a href="https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D">オンライン資格確認</a></summary>
-
-    * <details>
-      <summary>検証</summary>
-
+  * [オンライン資格確認](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D)
+    * 検証
       * [ptn1](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-%E6%A4%9C%E8%A8%BC-ptn1)
-
-      </details>
-
-    </details>
-
   * [主従同期](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-%E4%B8%BB%E5%BE%93%E5%90%8C%E6%9C%9F)
   * [SSL・TLS](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-SSL%E3%83%BBTLS)
-  * [ログ](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-%E3%83%AD%E3%82%B0)
+  * [ログ](https://github.com/git0331-lgtm/Knowledge/wiki/Linux-ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-%E3%83%AD%E3%82%B0)
   * [etc...](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-etc...)
 
   </details>
