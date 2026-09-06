@@ -1,4 +1,4 @@
-<pre>
+```text
 ★APT
 Debian系で使用されるパッケージ管理システム全体
 リポジトリ、パッケージ情報、依存関係、候補バージョンなどを管理
@@ -21,9 +21,9 @@ apt
           ├─ 設定スクリプトを実行
           ├─ パッケージを削除
           └─ インストール状態を記録
-</pre>
+```
 
-<pre>
+```text
 ★apt
 対話操作向け
 apt-getとapt-cacheの主要機能を統合
@@ -44,9 +44,9 @@ APTを人が端末から操作するための上位コマンド
 ★dpkg
 .debパッケージを実際に展開・設定・削除する下位層
 PCにインストールされているパッケージ状態を管理
-</pre>
+```
 
-<pre>
+```text
 ★APTのパッケージリスト
 登録リポジトリに何が存在するか
 
@@ -78,9 +78,9 @@ dpkgのインストール状態
 
 dpkgのパッケージ別管理情報
 /var/lib/dpkg/info/
-</pre>
+```
 
-<pre>
+```text
 ★インストール
 sudo apt install <パッケージ名>
 
@@ -89,9 +89,9 @@ sudo apt install <.deb>
 
 ローカルパッケージをインストール
 登録リポジトリから取得可能な依存パッケージをまとめて管理
-</pre>
+```
 
-<pre>
+```text
 ★更新
 sudo apt update
 
@@ -147,9 +147,9 @@ sudo apt full-upgrade
 sudo apt-get dist-upgrade
 sudo aptitude full-upgrade
 必要ならパッケージの追加・削除を伴って更新
-</pre>
+```
 
-<pre>
+```text
 ★削除
 sudo apt remove <パッケージ名>
 
@@ -168,9 +168,9 @@ sudo apt autoremove
 
 以前、依存関係として自動導入されたパッケージが対象
 現在、どのmanualパッケージからも必要とされていないパッケージを削除
-</pre>
+```
 
-<pre>
+```text
 ★確認
 apt depends <パッケージ名>
 apt-cache depends <パッケージ名>
@@ -202,9 +202,9 @@ sudo apt -f install <パッケージ名>
 
 未完了の依存関係を調査
 依存関係の修復のため、不足パッケージの導入や設定完了を試行
-</pre>
+```
 
-<pre>
+```text
 ★一覧表示
 apt list <オプション> <パッケージ名>
 
@@ -256,9 +256,9 @@ amd64
 2行目
 Ubuntu 22.04の元リリース用Archiveであるjammyに
 1.36.4-2ubuntu1が存在する
-</pre>
+```
 
-<pre>
+```text
 ★検索
 apt search <検索パターン>
 
@@ -270,9 +270,9 @@ apt search <検索パターン>
 
 ★apt serach --names-only '^network-manager$'
 ★apt search '^linux-generic' | grep '\[installed'
-</pre>
+```
 
-<pre>
+```text
 ★検索
 apt policy <パッケージ名>
 apt-cache policy <パッケージ名>
@@ -321,25 +321,25 @@ jammy-updates
 jammy
 → Ubuntu 22.04の元リリースArchiveに
   1.36.4-2ubuntu1が存在
-</pre>
+```
 
-<pre>
+```text
 ★検索
 apt show <パッケージ名>
 
 使用場面 : 特定パッケージの「パッケージの説明（機能）・依存関係・サイズ」など検索したい時
 検索対象 : 指定パッケージ
-</pre>
+```
 
-<pre>
+```text
 ★英語ロケール
 LC_ALL=C 
 
 コマンド出力を英語ロケールに固定
 日本語環境でも [インストール済み] ではなく [installed] として検索
-</pre>
+```
 
-<pre>
+```text
 ★ファイル
 /etc/apt/sources.list
 
@@ -387,9 +387,9 @@ multiverse
 
 ★*.sources形式
 deb822形式
-</pre>
+```
 
-<pre>
+```text
 ★信頼鍵（旧）
 apt-key
 
@@ -407,9 +407,9 @@ APT / apt-secure
 
 保存先に鍵を保存
 source設定で signed-by= を指定
-</pre>
+```
 
-<pre>
+```text
 ★登録
 apt-cdrom
 
@@ -426,4 +426,4 @@ apt-cdrom ident
 /var/lib/apt/cdroms.list
 
 現在挿入されているメディアの識別情報を表示
-</pre>
+```
