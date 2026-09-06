@@ -1,9 +1,9 @@
-<pre>
+```text
 実際にDNS問い合わせ・キャッシュ・リンク別振り分けを行うサービス
 Link DNSはNetwrokManager・systemd-networkdから渡される
-</pre>
+```
 
-<pre>
+```text
 ★Link DNS
 
 
@@ -20,9 +20,9 @@ DNS情報が一切ない場合の最終手段
 
 最後に追加で問い合わせる「予備DNS」ではない
 設定済みDNSで名前解決に失敗したときには使用しない
-</pre>
+```
 
-<pre>
+```text
 ★確認
 resolvectl status <NIC名>
 
@@ -62,9 +62,9 @@ getent ahostsv4 <ドメイン>
 getent ahostsv6 <ドメイン>
 
 IPv4とIPv6を分けて実施
-</pre>
+```
 
-<pre>
+```text
 ★NSS（Name Service Switch）
 名前サービス情報を「どの情報源から、どの順番で取得するか」振り分けるglibcの仕組み
 NSSサービス／NSSモジュールへ処理を振り分ける案内係
@@ -168,9 +168,9 @@ libnss_files.so.2
 
 モジュール内関数の命名規則
 _nss_サービス名_処理名
-</pre>
+```
 
-<pre>
+```text
 ★DNS問い合わせ先スコープ選択
 最長サフィックス一致（一つ）
 一つのDNSアドレスに問い合わせ
@@ -183,9 +183,9 @@ Link DNS（DefaultRoute=yes）・Global DNSに問い合わせ
 
 ★routing-only domain（~.）
 すべてのDNS名に一致する
-</pre>
+```
 
-<pre>
+```text
 ★dns-priority
 NetworkManagerの設定
 
@@ -238,15 +238,15 @@ ipv4.dns-priority:
 
 systemd-resolvedはCurrent DNS Serverを保持
 毎回、必ず先頭DNSから開始するとは限らない
-</pre>
+```
 
-<pre>
+```text
 ★route-metric
 IPパケットをどの経路・NICへ流すかの優先度
-</pre>
+```
 
-<pre>
+```text
 ★DNSスタブ
 アプリケーションからDNS問い合わせを受け付けて、本当のDNSサーバへ取り次ぐ窓口
 スタブ（stub）とは、本体そのものではなく、窓口・代理役として最低限の機能を持つもの
-</pre>
+```
