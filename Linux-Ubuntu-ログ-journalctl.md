@@ -1,12 +1,12 @@
-<pre>
+```text
 journalctl
 systemd-journaldが収集したjournalを検索・表示するコマンド
 
 systemctl status は直近のログを一部表示
 詳細な調査には journalctl を使用
-</pre>
+```
 
-<pre>
+```text
 全ログ
 journalctl
 
@@ -51,4 +51,4 @@ Unit名指定
 
 ドライバエラー・デバイス認識・NIC名変更など
 sudo journalctl -b -k | grep -Ei 'eth|enp|rename'
-</pre>
+```
