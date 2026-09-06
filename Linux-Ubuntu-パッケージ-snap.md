@@ -1,4 +1,4 @@
-<pre>
+```text
 Snap
 Canonicalが開発・運用するパッケージ形式・配布・実行管理の仕組み
 
@@ -14,9 +14,9 @@ snap package
 
 Snap Store
 Snapパッケージのリポジトリ
-</pre>
+```
 
-<pre>
+```text
 deb
 → システム全体の共有ライブラリや
   他のdebパッケージとの依存関係を利用
@@ -32,9 +32,9 @@ AppArmor
 Seccomp
 Namespaces
 Cgroups
-</pre>
+```
 
-<pre>
+```text
 ★一覧表示
 snap list
 
@@ -55,4 +55,4 @@ sudo snap refresh <Snap名>
 
 ★削除
 sudo snap remove <Snap名>
-</pre>
+```
