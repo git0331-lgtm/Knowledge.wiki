@@ -1,4 +1,4 @@
-```
+```text
 ★患者登録 API
 
 HOST   = "localhost"
@@ -51,3 +51,4 @@ OQSsiquc01res_face_0001xxxxxxxxxoxxxxxxxxxo_YYYYMMDDHHmmss.xml
     <MedicalInstitutionCode>1234567890</MedicalInstitutionCode>
 <!--  任意のファイル識別子(医療機関固有項目) -->
     <ArbitraryFileIdentifier>,</ArbitraryFileIdentifier>
+```
