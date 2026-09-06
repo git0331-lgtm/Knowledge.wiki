@@ -1,4 +1,4 @@
-<pre>
+```text
 【SQLダンプファイル形式】
 psql -e -d [DB名] < [XXX.sql]
 psql -e -d [DB名] < [XXX.back]
@@ -13,4 +13,4 @@ psqlオプション :
 pg_restoreオプション :
 -e 実行内容を標準出力
 -d DB指定
-</pre>
+```
