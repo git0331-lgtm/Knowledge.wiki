@@ -1,4 +1,4 @@
-<pre>
+```text
 ★コンポーネント（パッケージを分類したグループ）
 主に「Open/Closed source」×「Ubuntu base packages / Community packages」 の2軸で分類
 
@@ -21,9 +21,9 @@ proprietary device drivers・firmwareなど
 ★Multiverse
 ライセンス・再配布・法的制約などを含むことがある
 標準サポートではUniverse/MultiverseはCanonical保守対象外
-</pre>
+```
 
-<pre>
+```text
 ★Ubuntuライセンスポリシー
 https://www.ubuntu.com/licensing
 
@@ -45,9 +45,9 @@ http://dev.perl.com/licenses/Artistic.html
 
 MIT
 https://opensource.org/licenses/MIT
-</pre>
+```
 
-<pre>
+```text
 ★OSI（Open Source Initiative）
 オープンソースを推進する非営利団体
 OSDを管理・維持し、ライセンスがOSDに適合するかを審査・承認する組織
@@ -61,4 +61,4 @@ OSIはDFSGからDebian固有の部分などを修正してOSDを作成
 
 ★OSS License（Open Source Software Licence）
 OSDの条件を満たすライセンス
-</pre>
+```
