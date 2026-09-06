@@ -1,4 +1,4 @@
-<pre>
+```text
 対象テーブル一覧 : 
 tbl_inputcd      | 入力コードマスタ（診療行為の入力コード情報）
 tbl_inputset     | 入力セット情報（セット診療情報）
@@ -104,4 +104,4 @@ diff data_count_envA.txt data_count_envB.txt | grep "<" > missing_in_envB.txt
 
 環境Bに余計なデータがあるテーブル
 diff data_count_envA.txt data_count_envB.txt | grep ">" > extra_in_envB.txt
-</pre>
+```
