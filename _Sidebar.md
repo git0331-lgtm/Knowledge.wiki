@@ -126,7 +126,7 @@
       <summary>検証</summary>
 
       * <details>
-        <summary><strong>保険情報</strong></summary>
+        <summary>保険情報</summary>
 
         * [ptn1](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-%E6%A4%9C%E8%A8%BC-ptn1)
         * [ptn2](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-%E6%A4%9C%E8%A8%BC-ptn2)
@@ -137,27 +137,27 @@
         </details>
 
       * <details>
-        <summary><strong>公費情報</strong></summary>
+        <summary>公費情報</summary>
 
         </details>
 
       * <details>
-        <summary><strong>保険画像</strong></summary>
+        <summary>保険画像</summary>
 
         </details>
 
       * <details>
-        <summary><strong>公費画像</strong></summary>
+        <summary>公費画像</summary>
 
         </details>
 
       * <details>
-        <summary><strong>医療扶助</strong></summary>
+        <summary>医療扶助</summary>
 
         </details>
 
       * <details>
-        <summary><strong>訪問診療/オンライン診療</strong></summary>
+        <summary>訪問診療/オンライン診療</summary>
 
         </details>
 
