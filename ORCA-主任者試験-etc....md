@@ -1,4 +1,4 @@
-```
+```text
 ★サーバ基本情報
 ubuntu2204
 orcauser
@@ -110,3 +110,4 @@ sudo mkdir /mnt/onshi/ref
 sudo mkdir /mnt/onshi/almex
 
 sudo chown orca.orca /mnt/onshi/*
+```
