@@ -1,4 +1,4 @@
-<pre>
+```text
 ★インストール
 sudo dpkg -i <.deb>
 
@@ -7,9 +7,9 @@ sudo dpkg -i <.deb>
 
 ★展開
 sudo dpkg -x <.deb> <展開先>
-</pre>
+```
 
-<pre>
+```text
 ★debconf再設定
 sudo dpkg-reconfigure <パッケージ名>
 
@@ -19,9 +19,9 @@ sudo dpkg-reconfigure <パッケージ名>
 sudo dpkg --configure -a <パッケージ名>
 
 展開済みだが、未設定のまま残っているパッケージの設定をまとめて行う
-</pre>
+```
 
-<pre>
+```text
 ★確認
 dpkg -s <パッケージ名> or <検索パターン>
 
@@ -44,9 +44,9 @@ dpkg -L <パッケージ名>
 dpkg -S <ファイルパス> or <検索パターン>
 
 ファイルが属するパッケージ
-</pre>
+```
 
-<pre>
+```text
 ★ログ
 /var/log/dpkg.log
 
@@ -65,4 +65,4 @@ none → install
 2行名
 バージョンアップ
 2.0 → 2.4
-</pre>
+```
