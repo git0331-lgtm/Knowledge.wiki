@@ -1,9 +1,9 @@
-<pre>
+```text
 Linux のネットワーク接続を管理するためのサービス（デーモン）
 NICのIPアドレス、ゲートウェイ、DNS、接続状態などを管理するネットワーク管理サービス
-</pre>
+```
 
-<pre>
+```text
 ★設定ファイル
 /etc/NetworkManager/NetworkManager.conf
 
@@ -21,9 +21,9 @@ NICのIPアドレス、ゲートウェイ、DNS、接続状態などを管理す
 /usr/lib/NetworkManager/system-connections/XXXXX.nmconnection
 
 システムやパッケージが用意
-</pre>
+```
 
-<pre>
+```text
 ★一覧表示
 nmcli connection show <NIC名>
 
@@ -45,9 +45,9 @@ nmcli device status
 nmcli device show <NIC名>
 
 デバイスの状態を詳細表示
-</pre>
+```
 
-<pre>
+```text
 ★インターネット到達性確認
 nmcli networking connectivity
 
@@ -81,4 +81,4 @@ ping -6 google.com
 curl -4 https://example.com
 curl -6 https://example.com
 ---
-</pre>
+```
