@@ -1,4 +1,4 @@
-```csharp
+```text
 using System;
 using Microsoft.Win32;
 
@@ -92,3 +92,4 @@ namespace TEST
         }
     }
 }
+```
