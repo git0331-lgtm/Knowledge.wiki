@@ -1,4 +1,4 @@
-<pre>
+```text
 【患者数確認】
 当日 : 
 当月 : 
@@ -86,4 +86,4 @@ sudo bash jma-receipt-dbscmchk.sh
 【患者数確認】
 当日 : 
 当月 : 
-</pre>
+```
