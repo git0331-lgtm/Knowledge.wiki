@@ -24,7 +24,7 @@ req = Net::HTTP::Post.new("/api/orca12/patientmodv2?class=01")
 
 ★要求ファイル
 
-<ArbitraryFileIdentifier>0000000004,50356ade-273a-4f68-8750-ae778c2b1d5e</ArbitraryFileIdentifier>
+<ArbitraryFileIdentifier>0000000011,9963e663-299e-45ae-a0c3-bcb66af72cc0</ArbitraryFileIdentifier>
 
 ★結果ファイル
 
