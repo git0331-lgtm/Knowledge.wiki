@@ -1,4 +1,4 @@
-<pre>
+```text
 ホスト名追加
 sudo vi /etc/hosts
 #add
@@ -171,9 +171,9 @@ sudo vi /etc/onshi-receiver/onshi-receiver.yml
 :use_weborca:     true
 :ruby:            /opt/onshi-tools/bin/ruby
 :alm_dir:         
-</pre>
+```
 
-<pre>
+```text
 README
 Ubuntu 22.04／現行WebORCA向け整理版
 
@@ -740,4 +740,4 @@ ORCA Project：日医標準レセプトソフト パッケージ一覧
 https://www.orca.med.or.jp/receipt/users/download/packages_list.html
 
 注：現行情報は2026年8月時点の公式資料を基準にしています。
-</pre>
+```
