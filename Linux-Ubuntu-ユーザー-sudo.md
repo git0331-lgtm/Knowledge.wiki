@@ -1,4 +1,4 @@
-<pre>
+```text
 ★指定ユーザーとしてコマンドを実行
 
 sudo -u orca コマンド
@@ -30,9 +30,9 @@ sudo bash -c 'コマンド'
 └─ bashをrootとして起動し、
    'コマンド' の中身をbashに解釈・実行させる
    例：>, >>, |, &&, ; など
-</pre>
+```
 
-<pre>
+```text
 ★指定ユーザーとしてシェルを起動
 
 sudo -u orca -i
@@ -61,4 +61,4 @@ sudo -i
    ├─ $HOME → /root
    ├─ 現在地 → /root
    └─ rootとして対話的に作業
-</pre>
+```
