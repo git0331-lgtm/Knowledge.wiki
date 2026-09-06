@@ -1,4 +1,4 @@
-<pre>
+```text
 dmesg
 
 カーネル（中核）が出力したメッセージや起動時のログを確認
@@ -6,12 +6,12 @@ dmesg
 sudo dmesg
 sudo dmesg --human
 sudo dmesg --human | grep -iE 'error|fail|warn'
-</pre>
+```
 
-<pre>
+```text
 journalctl -k
-</pre>
+```
 
-<pre>
+```text
 /var/log/kern.log
-</pre>
+```
