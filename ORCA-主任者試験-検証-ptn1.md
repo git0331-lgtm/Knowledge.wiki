@@ -1,4 +1,4 @@
-```
+```text
 ★顔認証結果ファイル
 
 OQSsiquc01res_face_0001xxxxxxxxxoxxxxxxxxxo_YYYYMMDDHHmmss.xml
