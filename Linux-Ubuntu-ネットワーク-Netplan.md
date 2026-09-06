@@ -1,10 +1,10 @@
-```
+```text
 ネットワーク設定の抽象化レンダラー
 Netplanは専用フロントエンドではない
 NetworkManager or systemd-networkdを共通のYAML形式で設定するための抽象化・変換レイヤー
 ```
 
-```
+```text
 ★レンダラー指定
 /etc/netplan/01-network-manager-all.yaml
 
