@@ -1,4 +1,4 @@
-<pre>
+```text
 === 資料 ===
 
 https://www.orca.med.or.jp/receipt/users/tec/monpe.html
@@ -104,4 +104,4 @@ COBOLプログラムからCALLされる印刷制御サブルーチン（ライ�
 
 （※3）
 lpなど
-</pre>
+```
