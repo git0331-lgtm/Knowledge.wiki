@@ -1,4 +1,4 @@
-<pre>
+```text
 Fcitx
   └─ Input Method
       ├─ fcitx-keyboard-jp
@@ -30,9 +30,9 @@ Mozc
 　マウス操作
 　キーボード入力
 など・・・
-</pre>
+```
 
-<pre>
+```text
 im-config -m
 使用する入力メソッドフレームワークを確認
 順に「システム設定」「ユーザー設定」「現在ロケールの自動設定」などを表示
@@ -51,14 +51,14 @@ echo "GTK_IM_MODULE=$GTK_IM_MODULE QT_IM_MODULE=$QT_IM_MODULE XMODIFIERS=$XMODIF
 
 ps -ef | grep -E '[f]citx|[i]bus|[m]ozc'
 起動状況確認
-</pre>
+```
 
-<pre>
+```text
 gsettings get org.gnome.desktop.input-sources sources
 GNOMEに登録されている入力ソース
-</pre>
+```
 
-<pre>
+```text
 Fcitxデーモン
     │
     ├─ アプリAのInput Context
@@ -90,17 +90,17 @@ Fcitxが現在どの入力メソッドを選んでいるか確認
 
 fcitx-diagnose
 総合診断
-</pre>
+```
 
-<pre>
+```text
 pgrep -a ibus-daemon
 IBusが起動しているか確認
 
 ibus engine
 IBusエンジンを表示
-</pre>
+```
 
-<pre>
+```text
 ★Fcitx／IBus 入力状態監視
 while true; do printf '%s  FCITX=' "$(date '+%H:%M:%S')"; fcitx-remote 2>/dev/null | tr -d '\n'; printf '  FIM='; dbus-send --session --print-reply=literal --dest=org.fcitx.Fcitx /inputmethod org.fcitx.Fcitx.InputMethod.GetCurrentIM 2>/dev/null | xargs; printf '  IBUS='; ibus engine 2>/dev/null | tr -d '\n'; echo; sleep 1; done | tee /tmp/im-monitor.log
 
@@ -193,9 +193,9 @@ grep '^Exec=' ~/.local/share/applications/google-chrome.desktop
 
 ★コピー
 grep '^Exec=' ~/.local/share/applications/google-chrome.desktop
-</pre>
+```
 
-<pre>
+```text
 Fcitx公式
 Wayland上のGTK3/GTK4は GTK_IM_MODULE が未指定なら、基本的にGTKの Wayland IM経路を使用
 fcitx や ibus のGTKモジュールを直接選択するとは限らない(https://fcitx-im.org/wiki/Using_Fcitx_5_on_Wayland/en?utm_source=chatgpt.com)
@@ -257,4 +257,4 @@ Chrome
  Fcitx
     ↓
  Mozc
-</pre>
+```
