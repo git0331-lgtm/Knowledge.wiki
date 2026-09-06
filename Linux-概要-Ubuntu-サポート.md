@@ -1,4 +1,4 @@
-<pre>
+```text
 ★Ubuntuサポート
 オフィシャルドキュメント
 https://help.ubuntu.com/
@@ -19,9 +19,9 @@ https://launchpad.net/
 （※2）USN（Ubuntu Security Notice）
 Ubuntuのセキュリティ警告文書（USN-1234-1）
 どのソフトに問題があり、どのような影響を受け、どう更新すれば良いか記載されている
-</pre>
+```
 
-<pre>
+```text
 ★Ubuntu Pro（旧: Ubuntu Advantage）
 無料版（Personal）　- 個人利用の場合は最大5台まで無料
 有償版             - 法人・商用利用や無料枠を超える利用向け
@@ -39,4 +39,4 @@ Ubuntu Proの10年間が終了した後、さらに5年間セキュリティ保�
 
 ★Livepatch（Ubuntu Proに含まれるサービス）
 カーネルの一部セキュリティ更新を再起動なしで適用
-</pre>
+```
