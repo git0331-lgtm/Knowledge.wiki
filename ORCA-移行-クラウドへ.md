@@ -1,4 +1,4 @@
-<pre>
+```text
 【医療機関テナント】
 証明書 : client
 ID : u0000
@@ -67,4 +67,4 @@ sudo -u orca pg_dump -Fc orca > XXX-2.dump
 【リストア】
 管理サイトログイン
 XXX-2.dump を リストア
-</pre>
+```
