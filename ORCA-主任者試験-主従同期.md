@@ -1,4 +1,4 @@
-<pre>
+```text
 ★ホスト名
 sudo hostnamectl set-hostname ubuntu2204-standby
 cat /etc/hostname
@@ -171,4 +171,4 @@ hot_standby = on
 ↓
 
 #max_wal_senders = 2
-</pre>
+```
