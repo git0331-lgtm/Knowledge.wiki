@@ -1,4 +1,4 @@
-<pre>
+```text
 Samba
 │
 ├─ 設定ファイル
@@ -25,10 +25,9 @@ Samba
             ├─ path=/tmp
             ├─ usershare_acl=Everyone:F,
             └─ guest_ok=y
-</pre>
+```
 
-<pre>
-
+```text
 sudo vi /etc/samba/smb.conf
 
 [tmp]                  ← Windowsから見える共有名
@@ -61,9 +60,9 @@ orcauser は読み書き、user1 は読み取りのみ。
 
 orcauser:F,user1:D
 orcauser は読み書き、user1 は明示的に拒否。
-</pre>
+```
 
-<pre>
+```text
 ★確認
 sudo testparm -s
 
@@ -78,4 +77,4 @@ GUIなどから設定した共有を確認
 findmnt <対象パス>
 
 マウントポイントの先の実態を確認
-</pre>
+```
