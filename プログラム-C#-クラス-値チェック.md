@@ -1,4 +1,4 @@
-```csharp
+```text
 ### 値チェックモジュール
     public class ValueChecker
     {
@@ -209,3 +209,4 @@
                         .Replace('９', '9');
         }
     }
+```
