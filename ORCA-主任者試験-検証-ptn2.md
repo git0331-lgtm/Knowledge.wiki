@@ -1,4 +1,4 @@
-```
+```text
 ★患者登録 API
 
 HOST   = "localhost"
@@ -43,3 +43,4 @@ OQSsiquc01res_face_0001xxxxxxxxxoxxxxxxxxxo_YYYYMMDDHHmmss.xml
     <QualificationConfirmationDate>YYMMDD</QualificationConfirmationDate>
 <!--  医療機関コード -->
     <MedicalInstitutionCode>1234567890</MedicalInstitutionCode>
+```
