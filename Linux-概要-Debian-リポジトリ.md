@@ -1,4 +1,4 @@
-<pre>
+```text
 ★コンポーネント（パッケージを分類したグループ）
 主に「DFSG適合性」・「Debian distribution」の観点で分類
 
@@ -30,9 +30,9 @@ Non-free-firmware      ×            ×                各パッケージのメ�
 ※ 2022年にISO・Liveイメージに非フリーファームウェアを含めることが決定
 ※ インストール用ISOに必要なファームウェアを含めてもよいという方針（今）
 ※ Wi-Fiが動かない → Wi-Fiのファームウェアがnon-free（昔）・non-free-firmware（今）
-</pre>
+```
 
-<pre>
+```text
 ★フリーソフトウェア
 DFSG（Debian Free Software Guidline）に適合するパッケージ
 
@@ -59,4 +59,4 @@ Debianがどのようなソフトウェアを「フリーソフトウェア」�
 ④ お金を取って販売されているが、
    DFSG上の利用・改変・再配布の自由を満たす
    → 「有料だからnon-free」とはならない
-</pre>
+```
