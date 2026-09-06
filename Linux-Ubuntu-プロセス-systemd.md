@@ -1,4 +1,4 @@
-<pre>
+```text
 PID　　　　　　　　通常の利用者視点でのプロセスID
 PPID　　　　　　　 親プロセスのPID
 TGID　　　　　　　 同じプロセスに属するスレッドの共通番号
@@ -39,9 +39,9 @@ Bash Job
 journalctl
 └─ systemd-journaldに記録されたログを検索・表示
    ※プロセスやUnitを操作するコマンドではない
-</pre>
+```
 
-<pre>
+```text
 ★プログラム
 ディスク上に保存されている実行ファイル
 ファイルとして存在するだけなら、まだプロセスではない
@@ -87,9 +87,9 @@ CPUによる実行・スケジューリングの単位
 ★デーモン
 バックグラウンドで継続的にサービスを提供
 プロセスの用途・動作形態を表す言葉
-</pre>
+```
 
-<pre>
+```text
 ★メインプロセス
 systemdから見た、サービスの代表プロセス
 MainPID として管理される
@@ -134,9 +134,9 @@ PPIDに親プロセスのPIDが入る
    └─ Child Process PID 300 / PPID 100
        ├─ Thread TID 300
        └─ Thread TID 301
-</pre>
+```
 
-<pre>
+```text
 ★Unit
 systemdが管理する対象・設定の単位
 Unitファイルは、サービスやソケットなどをsystemdが管理するためのINI形式の設定ファイル
@@ -269,9 +269,9 @@ RemainAfterExit=true
 TimeoutStartSec=<時間>
  → 起動処理の完了を<時間>待つ
    <時間>以内に起動処理が完了しなければ、タイムアウトとして扱われる
-</pre>
+```
 
-<pre>
+```text
 ★確認
 systemctl cat <Unit名>
 
@@ -333,9 +333,9 @@ systemctl list-dependencies --reverse <Unit名>
 ・実行時のすべての起動契機を完全に表すものではない
 ・udevが実行時にsystemctl startした場合などは
   固定依存関係として表示されないことがある
-</pre>
+```
 
-<pre>
+```text
 sudo systemctl enable <Unit名>
 sudo systemctl disable <Unit名>
 
@@ -353,9 +353,9 @@ systemctl reload <Unit名>
 
 systemctl list-jobs
 sudo systemctl cancel <Job ID>
-</pre>
+```
 
-<pre>
+```text
 ★終了
 exit_group()
 同じスレッドグループ内の全スレッドを終了
@@ -374,9 +374,9 @@ control-group  cgroup内の残存プロセス全体
 mixed	　　　　最初のSIGTERMはMainPID、最終SIGKILLはcgroup全体
 process	　　　　MainPIDだけ
 none	　　　　systemdはプロセスをkillしない
-</pre>
+```
 
-<pre>
+```text
 ★ps
 
 BSD形式
@@ -431,9 +431,9 @@ f
 
 --forest
 → 親子関係をASCIIツリー表示
-</pre>
+```
 
-<pre>
+```text
 ps aux
 全体をCPU・メモリ込みで表示
 
@@ -505,4 +505,4 @@ ps aux --sort=-%cpu | head -n 11
 
 メモリ使用率上位10プロセス
 ps aux --sort=-%mem | head -n 11
-</pre>
+```
