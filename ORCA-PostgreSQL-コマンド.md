@@ -1,4 +1,4 @@
-```
+```text
 ★ORCA
 
 Database
@@ -100,3 +100,4 @@ SELECT * FROM tbl_ptinf LIMIT 10;
 
 ★cat
 \! cat /tmp/ファイル名
+```
