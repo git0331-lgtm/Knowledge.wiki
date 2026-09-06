@@ -1,10 +1,10 @@
-<pre>
+```text
 ★Ubuntu
 Debian ProjectのDebian GNU/LinuxをベースにしたLinuxディストリビューション
 Canonical Ltd.が支援しているUbuntuコミュニティが開発
-</pre>
+```
 
-<pre>
+```text
 ★HWE(HardWare Enablement)
 Ubuntu LTSを維持したまま、新しいハードウェアに対応するため、後続のUbuntuリリースで採用された、
 新しいLinuxカーネルや表示・グラフィック関連パッケージを、そのLTS向けに提供する仕組み
@@ -62,9 +62,9 @@ ex. Ubuntu 22.04のHWE
 
 ★GAスタック （Ubuntu18.04まで）
 ★HWEスタック（Ubuntu20.04からDesktop版のデフォルトがHWEスタック・Server版のデフォルトがGAスタック）
-</pre>
+```
 
-<pre>
+```text
 ★ バックポート
 新しいソフトウェア、新機能または修正を、古いOS・ソフトウェアでも利用できるように適合させて提供
 ex : 新しいUbuntuのカーネルを、古いLTSでも使えるように移植
@@ -86,9 +86,9 @@ ex.HWEスタック
     ├─ X.Org／X11関連
     ├─ グラフィックドライバー
     └─ 関連ライブラリ
-</pre>
+```
 
-<pre>
+```text
 ★2.3.5 8.04 (Hardy Heron)から18.04 (Bionic Beaver)の差異
 
 20.04 LTS (Focal Fossa)
@@ -104,4 +104,4 @@ ex.HWEスタック
 ・OpenSSL 3.0採用
 ・plocate が mlocate の後継として標準採用
 ・nftables が標準ファイアウォールバックエンドに変更
-</pre>
+```
