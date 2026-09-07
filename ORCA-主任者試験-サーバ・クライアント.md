@@ -1,4 +1,3 @@
-★Ubuntu<br><br>
 ログイン<br>
 ```text
 oqs1301!Medical
@@ -56,8 +55,7 @@ TEST
 Ubuntuの新バージョンの通知　　　　　　なし
 ```
 
-<br>★Ubuntu<br><br>
-パスワードなし実行
+<br>パスワードなし実行
 ```text
 sudo visudo
 ```
@@ -91,8 +89,7 @@ sudo update-grub
 sudo mkdir /mnt/share
 ```
 
-<br>★WebORCAサーバ<br><br>
-ルート権限
+<br>ルート権限
 ```text
 sudo -i
 ```
@@ -120,8 +117,7 @@ apt -y update
 apt -y dist-upgrade
 ```
 
-<br>★Ubuntu<br><br>
-SSH
+<br>SSH
 ```text
 apt -y install ssh
 ```
@@ -156,8 +152,7 @@ systemctl status apt-daily.service apt-daily-upgrade.service --no-pager
 sudo reboot
 ```
 
-<br>★Ubuntu<br><br>
-ログイン
+<br>ログイン
 ```text
 oqs1301!Medical
 ```
@@ -167,8 +162,7 @@ oqs1301!Medical
 cat /sys/module/ipv6/parameters/disable
 ```
 
-<br>★WebORCAサーバ<br><br>
-インストール
+<br>WebORCA
 ```text
 sudo apt install -y jma-receipt-weborca
 ```
@@ -245,8 +239,7 @@ MaxJobs 0
 sudo reboot
 ```
 
-<br>★プリンタ（Brother-MFC3780）<br><br>
-インストール
+<br>プリンタ（Brother-MFC3780）
 ```text
 https://support.brother.co.jp/j/b/downloadtop.aspx?c=jp&lang=ja&prod=mfcl3780cdw
 ```
@@ -278,10 +271,7 @@ Brother_MFC-L3780CDW_ORCA_A5
 テスト印刷
 ```
 
-<br>★WebORCAクライアント<br>
-<br>日本語入力環境
-
-<br>インストール<br>
+<br>日本語入力環境<br>
 ```text
 sudo apt -y update && sudo apt -y install fcitx-mozc fcitx-dbus-status fcitx5-frontend-gtk4
 ```
@@ -294,7 +284,7 @@ im-config -m && im-config -n fcitx && echo "----------" && im-config -m
 sudo reboot
 ```
 
-<br>設定
+<br>日本語入力環境
 ```text
 fcitx-configtool
 ```
@@ -307,16 +297,13 @@ fcitx-configtool
 sudo reboot
 ```
 
-<br>Chrome 64ビット.deb（Debian/Ubuntu用）<br>
-拡張OSネイティブモジュール<br><br>
-ダウンロード
+<br>Chrome・拡張OSネイティブモジュール<br>
 ```text
 https://www.google.com/intl/ja_jp/chrome/
 ```
 ```text
 https://www.orcamo.co.jp/products/extensions.html
 ```
-インストール
 ```text
 sudo dpkg -i ~/ダウンロード/google-chrome-stable_current_amd64.deb
 ```
@@ -339,6 +326,7 @@ grep '^Exec=' "$HOME/.local/share/applications/google-chrome-x11.desktop" "$HOME
 
 <br>chrome起動<br><br>
 
+設定
 ```text
 http://192.168.151.45:8000/?scale_mode=percent
 ☆ → フォルダ その他のブックマーク → フォルダ ブックマークバー → 完了
@@ -382,8 +370,7 @@ Takaoゴシック
 → オンプレ オン（192.168.151.45）→ 完了 → 許可する
 ```
 
-<br>★レセ電ビューア<br>
-<br>インストール
+<br>レセ電ビューア
 ```text
 mkdir ~/dbfile && sudo -i
 ```
@@ -405,11 +392,9 @@ DBFile
 接続テスト
 ```
 
-<br>★WebORCAクライアント<br>
+<br>chrome起動<br>
 
-<br>Chrome起動<br>
-
-<br>ログイン → 保存<br>
+<br>ログイン<br>
 ```text
 ormaster
 ```
