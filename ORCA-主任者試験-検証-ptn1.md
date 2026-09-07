@@ -20,15 +20,16 @@ OQSsiquc01res_face_0001xxxxxxxxxoxxxxxxxxxo_YYYYMMDDHHmmss.xml
     <QualificationConfirmationDate>YYMMDD</QualificationConfirmationDate>
 <!--  医療機関コード -->
     <MedicalInstitutionCode>1234567890</MedicalInstitutionCode>
+```
 
--------------------------------------------------------------------------------------------------------------
-
+```text
 ★FileCategory
 
 FileCategory=1　→　pdf
 FileCategory=2　→　xml
+```
 
-
+```text
 ★pdfデータを要求するファイル
 
 <ReqFileCategory>が「1」の「resファイル」の「ファイル名」を変更
@@ -58,8 +59,9 @@ YZKsiquc01req_OYYMMDDXXXXXXXXXXXXX.ttt
 pdfファイル
 TKKsiquc01req_OYYMMDDXXXXXXXXXXXXX.pdf
 YZKsiquc01req_OYYMMDDXXXXXXXXXXXXX.pdf
+```
 
-
+```text
 ★XMLデータを要求するファイル
 
 <ReqFileCategory>が「2」の「reqファイル」の特定項目
