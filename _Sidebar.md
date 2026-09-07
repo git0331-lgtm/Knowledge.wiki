@@ -178,7 +178,7 @@
 
   * [主従同期](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%81%8B%E7%94%A8-%E4%B8%BB%E5%BE%93%E5%90%8C%E6%9C%9F)
 
-  <br>
+  * [SSL](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%81%8B%E7%94%A8-SSL)
 
   <!-- ---------- ORCA / 運用 / 帳票：開始 ---------- -->
 
@@ -204,9 +204,6 @@
 
   <!-- ---------- ORCA / 運用 / 連携：終了 ---------- -->
 
-  * [SSL](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%81%8B%E7%94%A8-SSL)
-
-  <br>
 
   <!-- ---------- ORCA / 運用 / 移行：開始 ---------- -->
 
