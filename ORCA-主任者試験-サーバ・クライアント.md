@@ -399,12 +399,11 @@ apt-get -y update && apt-get -y install jma-receview && exit
 <br>接続方法
 ```text
 API + DBFile
-```
-
-DBFile<br>
-☑を入れる（起動時にサーバからDBFileを取得）<br>
-選択ボタン → /home/orcauser/dbfile<br>
+DBFile
+☑を入れる（起動時にサーバからDBFileを取得）
+選択ボタン → /home/orcauser/dbfile
 接続テスト
+```
 
 <br>★WebORCAクライアント<br>
 
@@ -442,7 +441,7 @@ JPN604219999045
 92マスタ更新
 更新
 
-プラグイン<br>
+プラグイン
 プラグイン組み込み
 ```
 
@@ -452,13 +451,16 @@ JPN604219999045
 ```text
 1031
 ```
+```text
 lp1　指定帳票を割り当て<br>
 lp2　指定帳票を割り当て
+```
 
 <br>91マスタ登録
 ```text
 2005
 ```
+```text
 レセプト・基本（１）<br>
 社保のOCR記載区分　　　　　 → 0 OCR（入院外のみ）<br>
 国保・広域連合のOCR記載区分 → 1 OCR（入院外のみ）
@@ -466,6 +468,7 @@ lp2　指定帳票を割り当て
 レセ電<br>
 レセ電出力区分 社保・国保・広域連合 → 1 入院外のみ<br>
 ファイル出力先設定 → 5 クライアント保存
+```
 
 <br>91マスタ登録
 ```text
