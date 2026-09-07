@@ -1,4 +1,4 @@
-★手順<br>
+★バックアップ～リストア<br>
 <br>バックアップ
 ```text
 sudo systemctl stop jma-receipt-weborca
