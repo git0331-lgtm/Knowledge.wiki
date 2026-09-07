@@ -1,96 +1,56 @@
-★スタンバイサーバ<br>
-
-ホスト名
+★スタンバイサーバ
 ```text
 sudo hostnamectl set-hostname ubuntu2204-standby
 ```
 ```text
 cat /etc/hostname
 ```
-
-<br>ローカル名前解決
 ```text
 sudo vi /etc/hosts
 ```
-
 ```text
 127.0.0.1 localhost
 127.0.1.1 ubuntu2204-standby
 ```
-
 ```text
 cat /etc/hosts
 ```
-
-<br>MACアドレス
 ```text
 nmcli -f connection.id,connection.interface-name,802-3-ethernet.mac-address,802-3-ethernet.cloned-mac-address connection show "TEST"
 ```
-
-もし、以下のどちらかにメインVMの古いMACアドレスが入っていた場合
-
-・802-3-ethernet.mac-address<br>
-・802-3-ethernet.cloned-mac-address
-
-<br>以下を実行
-
 ```text
 sudo nmcli connection modify "TEST" 802-3-ethernet.mac-address "" 802-3-ethernet.cloned-mac-address preserve
 ```
-
-<br>確認
-
 ```text
 nmcli -f connection.id,connection.interface-name,802-3-ethernet.mac-address,802-3-ethernet.cloned-mac-address connection show "TEST"
 ```
-
-※802-3-ethernet.mac-address<br>
-　→ このMACアドレスのNICにだけTESTを適用するという制限
-
-※802-3-ethernet.cloned-mac-address<br>
-　→ NIC自身が実際に使用するMACアドレスを変更する設定
-
-※preserve<br>
-　→ Hyper-Vが仮想NICに割り当てたMACアドレスをそのまま使用する
-
-
-<br>NetworkManager固有ID
 ```text
 sudo rm -f /var/lib/NetworkManager/secret_key
 ```
-
-<br>マシンID
 ```text
 cat /etc/machine-id
 ```
-
 ```text
 sudo rm -f /etc/machine-id
 ```
 ```text
 sudo rm -f /var/lib/dbus/machine-id
 ```
-
 ```text
 sudo systemd-machine-id-setup
 ```
-
 ```text
 sudo ln -s /etc/machine-id /var/lib/dbus/machine-id
 ```
-
 ```text
 ls -l /var/lib/dbus/machine-id
 ```
-
 ```text
 cat /etc/machine-id
 ```
 ```text
 cat /var/lib/dbus/machine-id
 ```
-
-<br>再起動
 ```text
 sudo reboot
 ```
@@ -166,28 +126,29 @@ sudo -u postgres pg_basebackup -R -h 192.168.5.45 -p 5432 -U replication -D /var
 ```
 
 <br>★マスタサーバ・スタンバイサーバ
+```text
 sudo systemctl restart postgresql.service && sudo systemctl status .service
+```
+```text
 sudo systemctl restart jma-receipt-weborca.service && sudo systemctl status jma-receipt-weborca.service
+```
+```text
+sudo reboot
+```
 
-
-<br>★スタンバイサーバ
-<br>最終適用されたWALトランザクションタイムスタンプ取得
+<br>★スタンバイサーバ<br>
 ```text
 sudo -u postgres psql -c "SELECT pg_last_xact_replay_timestamp();" 
 ```
-
-<br>同期プロセスID確認
 ```text
 sudo -u orca psql -Aqntc "SELECT pid from pg_stat_wal_receiver;"
 ```
-
-<br>同期後、スタンバイサーバ接続時の表示
 ```text
 WebORCAオンプレ版 ：「ログインに失敗しました」
 MONTSUQI版オンプレ：「従サーバに接続しています」
 ```
 
-<br>マスタサーバ昇格
+<br>★マスタサーバ昇格
 ```text
 cd /tmp/ && sudo -u postgres /usr/lib/postgresql/14/bin/pg_ctl promote -D /var/lib/postgresql/14/main/
 ```
@@ -198,42 +159,4 @@ pg_ctl
 promote
 スタンバイサーバをマスタサーバに昇格
 -D ディレクトリ指定
-```
-
-<br>シングル運用に適した設定
-
-<br>マスタサーバ
-```text
-listen_addresses = '*'
-max_wal_senders = 2
-wal_keep_segments = 32 (postgresql ver12までの設定)
-wal_keep_size = 512　 (postgresql ver14以降で設定)
-max_wal_size = 1GB
-min_wal_size = 80MB
-wal_level = replica
-```
-
-↓
-
-```text
-listen_addresses = '*'
-#max_wal_senders = 2
-#wal_keep_segments = 32  (PostgreSQL 12まで)
-#wal_keep_size = 512 (PostgreSQL 14以降)
-max_wal_size = 1GB 
-min_wal_size = 80MB 
-#wal_level = replica
-```
-
-<br>スタンバイサーバ
-```text
-max_wal_senders = 2
-hot_standby = on
-```
-
-↓
-
-```text
-#max_wal_senders = 2
-hot_standby = off
 ```
