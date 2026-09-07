@@ -1,9 +1,9 @@
-【プログラム】
+プログラム
 ```text
 push-exchanger(Ver 0.0.27)
 ```
 
-<br>【config.yml】<br>
+<br>config.yml<br>
 ```text
 https://ftp.orca.med.or.jp/pub/data/weborca/weborca-pushexchangersettingsample-20220309.pdf
 ```
@@ -15,7 +15,7 @@ api_key: にはWebORCA APIキーを入力
 パスは " / " で区切る
 ```
 
-<br>【claim.yml】<br>
+<br>claim.yml<br>
 ```text
 claimデータ送信先情報 を記述
 ORCA(9000) で 「1 する」と設定
@@ -47,7 +47,7 @@ ORCA(9000) で 「1 する」と設定
       :event: [accept,account]
 ```
 
-<br>【検証】<br>
+<br>検証<br>
 ```text
 XMLファイルが作成されたとしても、指定端末にclaimデータ未送信の場合あり
 送信有無の確認はポート監視をする
