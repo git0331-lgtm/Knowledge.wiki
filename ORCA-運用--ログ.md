@@ -27,30 +27,6 @@ sudo grep -niE 'FATAL|ERROR|failed' <ログファイル>
 sudo stat -c '%n | size=%s bytes | mtime=%y | owner=%U:%G | mode=%a' <ファイル>
 ```
 
-```text
-tail -n 100
-→ 直近100行を表示
-
-tail -f
-→ 新しく追記された内容をリアルタイム表示
-→ 終了：Ctrl+C
-
-less
-→ 全体をスクロールして閲覧
-→ /ERROR ：検索
-→ n      ：次の検索結果
-→ q      ：終了
-
-grep -n
-→ 行番号を表示
-
-grep -i
-→ 大文字・小文字を区別しない
-
-grep -E
-→ | などの拡張正規表現を使用
-```
-
 ---
 複数ログの横断確認  
 ---
@@ -105,6 +81,27 @@ WebORCAへ結果取込
 ```
 
 ---
+WebORCAのsystemdログ  
+---
+
+systemdから見たWebORCAサービスの起動、停止、異常終了、exit-codeなどを確認
+
+状態確認
+```text
+sudo systemctl status jma-receipt-weborca.service
+```
+
+今回のOS起動以降・直近200行
+```text
+sudo journalctl -u jma-receipt-weborca.service -b -n 200 --no-pager -l
+```
+
+リアルタイム監視
+```text
+sudo journalctl -u jma-receipt-weborca.service -f -l
+```
+
+---
 WebORCA本体  
 ---
 
@@ -135,37 +132,59 @@ sudo grep -niE 'FATAL|ERROR|failed|connection|refused|does not exist|shutting do
 ```
 
 ---
-WebORCAのsystemdログ  
+DBインストール・セットアップ  
 ---
 
-systemdから見たWebORCAサービスの起動、停止、異常終了、exit-codeなどを確認
+直近に実行したDB作成、DBインストール、セットアップ処理を確認
 
-状態確認
 ```text
-sudo systemctl status jma-receipt-weborca.service
+/opt/jma/weborca/log/orca-db-install-thistime.log
 ```
 
-今回のOS起動以降・直近200行
+全体閲覧
 ```text
-sudo journalctl -u jma-receipt-weborca.service -b -n 200 --no-pager -l
+sudo cat /opt/jma/weborca/log/orca-db-install-thistime.log
 ```
 
-今回のOS起動以降を全体閲覧
+長い場合
 ```text
-sudo journalctl -u jma-receipt-weborca.service -b -l
+sudo less /opt/jma/weborca/log/orca-db-install-thistime.log
 ```
 
 リアルタイム監視
 ```text
-sudo journalctl -u jma-receipt-weborca.service -f -l
+sudo tail -f /opt/jma/weborca/log/orca-db-install-thistime.log
 ```
 
+更新日時・サイズ等を確認
 ```text
-journalctl
-→ systemdから見たサービスの起動・停止・異常終了
+sudo stat -c '%n | size=%s bytes | mtime=%y | owner=%U:%G | mode=%a' /opt/jma/weborca/log/orca-db-install-thistime.log
+```
 
-jma-receipt-weborca.log
-→ WebORCA内部の処理・エラー
+5.2.0系DBインストール・更新処理の詳細
+
+```text
+/opt/jma/weborca/log/orca-db-install-5.2.0.log
+```
+
+直近100行
+```text
+sudo tail -n 100 /opt/jma/weborca/log/orca-db-install-5.2.0.log
+```
+
+全体閲覧
+```text
+sudo less /opt/jma/weborca/log/orca-db-install-5.2.0.log
+```
+
+リアルタイム監視
+```text
+sudo tail -f /opt/jma/weborca/log/orca-db-install-5.2.0.log
+```
+
+エラー検索
+```text
+sudo grep -niE 'FATAL|ERROR|failed|does not exist|connection|refused' /opt/jma/weborca/log/orca-db-install-5.2.0.log
 ```
 
 ---
@@ -199,107 +218,10 @@ sudo grep -niE 'FATAL|ERROR|failed|does not exist|duplicate|syntax error' /opt/j
 ```
 
 ---
-直近のDBインストール・セットアップ  
----
-
-直近に実行したDB作成、DBインストール、セットアップ処理を確認
-
-```text
-/opt/jma/weborca/log/orca-db-install-thistime.log
-```
-
-全体閲覧
-```text
-sudo cat /opt/jma/weborca/log/orca-db-install-thistime.log
-```
-
-長い場合
-```text
-sudo less /opt/jma/weborca/log/orca-db-install-thistime.log
-```
-
-リアルタイム監視
-```text
-sudo tail -f /opt/jma/weborca/log/orca-db-install-thistime.log
-```
-
-更新日時・サイズ等を確認
-```text
-sudo stat -c '%n | size=%s bytes | mtime=%y | owner=%U:%G | mode=%a' /opt/jma/weborca/log/orca-db-install-thistime.log
-```
-
----
-5.2.0系DBインストール・更新  
----
-
-日レセ5.2.0系DBのインストール・更新処理の詳細を確認
-
-```text
-/opt/jma/weborca/log/orca-db-install-5.2.0.log
-```
-
-直近100行
-```text
-sudo tail -n 100 /opt/jma/weborca/log/orca-db-install-5.2.0.log
-```
-
-全体閲覧
-```text
-sudo less /opt/jma/weborca/log/orca-db-install-5.2.0.log
-```
-
-先頭100行
-```text
-sudo sed -n '1,100p' /opt/jma/weborca/log/orca-db-install-5.2.0.log
-```
-
-リアルタイム監視
-```text
-sudo tail -f /opt/jma/weborca/log/orca-db-install-5.2.0.log
-```
-
-エラー検索
-```text
-sudo grep -niE 'FATAL|ERROR|failed|does not exist|connection|refused' /opt/jma/weborca/log/orca-db-install-5.2.0.log
-```
-
----
-バージョン情報  
----
-
-WebORCA・日レセの適用バージョンを確認
-
-エラー監視用ではなく、現在のバージョン確認用
-
-```text
-/opt/jma/weborca/log/version-info.log
-```
-
-内容確認
-```text
-sudo cat /opt/jma/weborca/log/version-info.log; printf '\n'
-```
-
-WebORCAインストール情報
-```text
-sudo weborca-install -l
-```
-
-現在使用中のapp
-```text
-readlink -f /opt/jma/weborca/app
-```
-
-現在使用中のmw
-```text
-readlink -f /opt/jma/weborca/mw
-```
-
----
 DBインポート・DBチェック  
 ---
 
-DBチェック、dump、pg_restore、エンコーディング確認などを確認
+dumpの確認、pg_restore、DBエンコーディング確認などを確認
 
 ```text
 /tmp/jma-receipt_db_check.log
@@ -329,6 +251,36 @@ grep -niE 'ERROR|failed|encoding|pg_restore|database|dump' /tmp/jma-receipt_db_c
 /tmp 配下
 → 一時ファイル
 → 恒久保存用ログではない
+```
+
+---
+バージョン情報  
+---
+
+WebORCA・日レセの現在の適用バージョンを確認
+
+```text
+/opt/jma/weborca/log/version-info.log
+```
+
+内容確認
+```text
+sudo cat /opt/jma/weborca/log/version-info.log; printf '\n'
+```
+
+WebORCAインストール情報
+```text
+sudo weborca-install -l
+```
+
+現在使用中のapp
+```text
+readlink -f /opt/jma/weborca/app
+```
+
+現在使用中のmw
+```text
+readlink -f /opt/jma/weborca/mw
 ```
 
 ---
