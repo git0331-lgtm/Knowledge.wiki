@@ -1,16 +1,15 @@
-★Ubuntu<br>
-ログイン
+★Ubuntu<br><br>
+ログイン<br>
 ```text
 oqs1301!Medical
 ```
 
-設定（GUI）<br>
-ネットワーク（Identity）
+<br>ネットワーク（Identity）
 ```text
 TEST
 ```
 
-ネットワーク（IPv4）
+<br>ネットワーク（IPv4）
 ```text
 192.168.151.45
 ```
@@ -24,30 +23,40 @@ TEST
 192.168.150.1
 ```
 
-ネットワーク（IPv6）<br>
+<br>ネットワーク（IPv6）
+```text
 無効
+```
 
-共有<br>
-リモートデスクトップ(D)<br>
-リモートデスクトップ　　　　　　　　　 オン<br>
-☑を入れる（レガシーなVNCプロトコルを有効にする）+ 三本線 → パスワードを要求する(R)を選択<br>
+<br>共有
+```text
+リモートデスクトップ(D)
+リモートデスクトップ　　　　　　　　　 オン
+☑を入れる（レガシーなVNCプロトコルを有効にする）+ 三本線 → パスワードを要求する(R)を選択
 パスワード　0000
+```
 
-電源管理<br>
-画面のブランク　　　　　　しない<br>
-自動的に消費電力を抑える　オフ<br>
-自動サスペンド　　　　　　オフ<br>
+<br>電源管理
+```text
+画面のブランク　　　　　　しない
+自動的に消費電力を抑える　オフ
+自動サスペンド　　　　　　オフ
 バッテリー残量を表示する　オン
+```
 
-ディスプレイ<br>
+<br>ディスプレイ
+```text
 解像度　　　1024×768(4:3)
+```
 
-アップデートマネージャー<br>
+<br>アップデートマネージャー
+```text
 アップデートの自動確認　　　　　　　　なし<br>
 セキュリティアップデートがあるとき　　すぐに表示<br>
 Ubuntuの新バージョンの通知　　　　　　なし
+```
 
-★Ubuntu<br>
+<br>★Ubuntu<br><br>
 パスワードなし実行
 ```text
 sudo visudo
@@ -57,12 +66,12 @@ orcauser  ALL=(ALL) NOPASSWD: ALL
 orca  ALL=(ALL) NOPASSWD: ALL
 ```
 
-端末起動時にホームディレクトリ
+<br>端末起動時にホームディレクトリ
 ```text
 echo "cd ~" >> ~/.bashrc
 ```
 
-起動画面（grub）
+<br>起動画面（grub）
 ```text
 sudo vi /etc/default/grub
 ```
@@ -77,33 +86,33 @@ GRUB_CMDLINE_LINUX="ipv6.disable=1"
 sudo update-grub
 ```
 
-マウントポイント
+<br>マウントポイント
 ```text
 sudo mkdir /mnt/share
 ```
 
-★WebORCAサーバ<br>
+<br>★WebORCAサーバ<br><br>
 ルート権限
 ```text
 sudo -i
 ```
 
-公開鍵
+<br>公開鍵
 ```text
 wget https://ftp.orca.med.or.jp/pub/ubuntu/archive.key -O /etc/apt/keyrings/jma.asc && ls -l /etc/apt/keyrings/
 ```
 
-リポジトリ
+<br>リポジトリ
 ```text
 cd /etc/apt/sources.list.d/ && wget https://ftp.orca.med.or.jp/pub/ubuntu/jma-receipt-weborca-jammy10.list && ls -l ./
 ```
 
-aptバックグラウンド
+<br>aptバックグラウンド
 ```text
 systemctl status apt-daily.service apt-daily-upgrade.service --no-pager
 ```
 
-更新
+<br>更新
 ```text
 apt -y update
 ```
@@ -111,18 +120,18 @@ apt -y update
 apt -y dist-upgrade
 ```
 
-★Ubuntu<br>
+<br>★Ubuntu<br><br>
 SSH
 ```text
 apt -y install ssh
 ```
 
-cifs
+<br>cifs
 ```text
 apt -y install cifs-utils
 ```
 
-fstab
+<br>fstab
 ```text
 vi /etc/fstab
 ```
@@ -137,28 +146,28 @@ vi /etc/fstab
 #//192.168.151.30/almex /mnt/onshi/almex cifs iocharset=utf8,user=hiroumi,password=0000,uid=orca,gid=orca 0 0
 ```
 
-aptバックグラウンド
+<br>aptバックグラウンド
 ```text
 systemctl status apt-daily.service apt-daily-upgrade.service --no-pager
 ```
 
-再起動
+<br>再起動
 ```text
-reboot
+sudo reboot
 ```
 
-★Ubuntu<br>
+<br>★Ubuntu<br><br>
 ログイン
 ```text
 oqs1301!Medical
 ```
 
-grub
+<br>grub
 ```text
 cat /sys/module/ipv6/parameters/disable
 ```
 
-★WebORCAサーバ<br>
+<br>★WebORCAサーバ<br><br>
 インストール
 ```text
 sudo apt install -y jma-receipt-weborca
@@ -167,7 +176,7 @@ sudo apt install -y jma-receipt-weborca
 sudo weborca-install && sudo weborca-install -l
 ```
 
-空DB作成
+<br>空DB作成
 ```text
 sudo /opt/jma/weborca/app/bin/jma-setup
 ```
@@ -181,7 +190,7 @@ sudo systemctl restart jma-receipt-weborca && sudo systemctl status jma-receipt-
 sudo reboot
 ```
 
-スキーマチェック
+<br>スキーマチェック
 ```text
 cd /tmp/ && wget https://ftp.orca.med.or.jp/pub/etc/jma-receipt-dbscmchk.tgz && tar xvzf jma-receipt-dbscmchk.tgz && cd jma-receipt-dbscmchk
 ```
@@ -192,7 +201,7 @@ sudo bash jma-receipt-dbscmchk.sh
 sudo cp -p ./jma-receipt-dbscmchk.log /mnt/share
 ```
 
-既存dumpリストア
+<br>既存dumpリストア
 ```text
 sudo systemctl stop jma-receipt-weborca
 ```
@@ -200,7 +209,7 @@ sudo systemctl stop jma-receipt-weborca
 mkdir /tmp/work
 ```
 
-TeraTermコピー
+<br>TeraTermコピー
 ```text
 /tmp/work
 ```
@@ -222,7 +231,7 @@ sudo systemctl restart jma-receipt-weborca && sudo systemctl status jma-receipt-
 sudo reboot
 ```
 
-スキーマチェック
+<br>スキーマチェック
 ```text
 cd /tmp/ && wget https://ftp.orca.med.or.jp/pub/etc/jma-receipt-dbscmchk.tgz && tar xvzf jma-receipt-dbscmchk.tgz && cd jma-receipt-dbscmchk
 ```
@@ -233,7 +242,7 @@ sudo bash jma-receipt-dbscmchk.sh
 sudo cp -p ./jma-receipt-dbscmchk.log /mnt/share
 ```
 
-cups
+<br>cups
 ```text
 sudo vi /etc/cups/cupsd.conf
 ```
@@ -246,8 +255,8 @@ MaxJobs 0
 sudo reboot
 ```
 
-★プリンタ<br>
-Brother-MFC3780
+<br>★プリンタ（Brother-MFC3780）<br><br>
+インストール
 ```text
 https://support.brother.co.jp/j/b/downloadtop.aspx?c=jp&lang=ja&prod=mfcl3780cdw
 ```
@@ -279,35 +288,44 @@ Brother_MFC-L3780CDW_ORCA_A5
 テスト印刷
 ```
 
-★WebORCAクライアント
+<br>★WebORCAクライアント<br>
+<br>日本語入力環境
+
+<br>インストール<br>
 ```text
 sudo apt -y update && sudo apt -y install fcitx-mozc fcitx-dbus-status fcitx5-frontend-gtk4
 ```
 ```text
 im-config -m && im-config -n fcitx && echo "----------" && im-config -m
 ```
+
+<br>再起動<br>
 ```text
 sudo reboot
 ```
 
+<br>設定
 ```text
 fcitx-configtool
 ```
+```text
 キーボード-英語（US）→ - → + → ☑を外す（現在の言語のみ表示） → キーボード-日本語 → ^ → ×
+```
 
+<br>再起動<br>
 ```text
 sudo reboot
 ```
 
-Chrome 64ビット.deb（Debian/Ubuntu用）<br>
-拡張OSネイティブモジュール
+<br>Chrome 64ビット.deb（Debian/Ubuntu用）<br>
+拡張OSネイティブモジュール<br><br>
+ダウンロード
 ```text
 https://www.google.com/intl/ja_jp/chrome/
 ```
 ```text
 https://www.orcamo.co.jp/products/extensions.html
 ```
-
 インストール
 ```text
 sudo dpkg -i ~/ダウンロード/google-chrome-stable_current_amd64.deb
@@ -316,7 +334,7 @@ sudo dpkg -i ~/ダウンロード/google-chrome-stable_current_amd64.deb
 sudo dpkg -i ~/ダウンロード/orcamo-cloud-extension_1.0.8_amd64.deb
 ```
 
-Chromeショートカット
+<br>Chromeショートカット
 ```text
 D="$(xdg-user-dir DESKTOP)"; A="$HOME/.local/share/applications/google-chrome-x11.desktop"; mkdir -p "$HOME/.local/share/applications" "$D" && cp /usr/share/applications/google-chrome.desktop "$A" && sed -i -e 's#^Exec=/usr/bin/google-chrome-stable %U$#Exec=env GTK_IM_MODULE=fcitx /usr/bin/google-chrome-stable --ozone-platform=x11 %U#' -e 's#^Exec=/usr/bin/google-chrome-stable$#Exec=env GTK_IM_MODULE=fcitx /usr/bin/google-chrome-stable --ozone-platform=x11#' -e 's#^Exec=/usr/bin/google-chrome-stable --incognito$#Exec=env GTK_IM_MODULE=fcitx /usr/bin/google-chrome-stable --ozone-platform=x11 --incognito#' "$A" && cp "$A" "$D/google-chrome-x11.desktop" && chmod +x "$A" "$D/google-chrome-x11.desktop" && { gio set "$D/google-chrome-x11.desktop" metadata::trusted true 2>/dev/null || true; } python3 -c 'import ast,subprocess; s="org.gnome.shell"; k="favorite-apps"; a="google-chrome-x11.desktop"; x=ast.literal_eval(subprocess.check_output(["gsettings","get",s,k],text=True)); x=x if a in x else x+[a]; subprocess.run(["gsettings","set",s,k,str(x)],check=True)'
 ```
@@ -329,19 +347,20 @@ D="$(xdg-user-dir DESKTOP)"; A="$HOME/.local/share/applications/WebORCA.desktop"
 grep '^Exec=' "$HOME/.local/share/applications/google-chrome-x11.desktop" "$HOME/.local/share/applications/WebORCA.desktop"
 ```
 
-chrome起動
+<br>chrome起動<br><br>
+
 ```text
 http://192.168.151.45:8000/?scale_mode=percent
-```
-☆ → フォルダ その他のブックマーク → フォルダ ブックマークバー → 完了<br>
+☆ → フォルダ その他のブックマーク → フォルダ ブックマークバー → 完了
 保護されていない通信 → サイトの設定 → 安全でないコンテンツ → 許可する
+```
 
-拡張機能追加
+<br>拡張機能追加
 ```text
 https://chrome.google.com/webstore/detail/orcamo%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E6%8B%A1%E5%BC%B5/glokdofbfejoahcgamdejipijoecnlgf?hl=ja
 ```
 
-その他設定
+<br>その他設定
 ```text
 chrome://settings/content/pdfDocuments
 ```
@@ -366,14 +385,17 @@ chrome://settings/fonts
 Takaoゴシック
 ```
 
+```text
 歯車マーク<br>
 → lp1 A4 → lp2 A5 <br>
 → デバックログ表示 オン<br>
 → オンプレ オン（192.168.151.45）→ 完了 → 許可する
+```
 
-Chrome閉じる
+<br>Chrome閉じる<br>
 
-★レセ電ビューア
+<br>★レセ電ビューア<br>
+<br>インストール
 ```text
 mkdir ~/dbfile && sudo -i
 ```
@@ -381,10 +403,12 @@ mkdir ~/dbfile && sudo -i
 apt-get -y update && apt-get -y install jma-receview && exit
 ```
 
-Dock追加<br>
+<br>Dock追加<br>
+```text
 お気に入り追加
+```
 
-接続方法
+<br>接続方法
 ```text
 API + DBFile
 ```
@@ -396,18 +420,19 @@ DBFile<br>
 
 レセ電ビューア閉じる
 
-★WebORCAクライアント<br>
-Chrome起動
+<br>★WebORCAクライアント<br>
 
+<br>Chrome起動<br>
+
+<br>ログイン → 保存<br>
 ```text
 ormaster
 ```
 ```text
 oqs1301!Medical
 ```
-ログイン → 保存
 
-91マスタ登録
+<br>91マスタ登録
 ```text
 1001
 ```
@@ -418,29 +443,33 @@ oqs1301!Medical
 JPN604219999045
 ```
 
-再ログイン
+<br>再ログイン<br><br>
 
-92マスタ更新<br>
+```text
+92マスタ更新
 キー取得
+```
 
-再ログイン
+<br>再ログイン<br><br>
 
-92マスタ更新<br>
+```text
+92マスタ更新
 更新
 
 プラグイン<br>
 プラグイン組み込み
+```
 
-再ログイン
+<br>再ログイン<br>
 
-91マスタ登録
+<br>91マスタ登録
 ```text
 1031
 ```
 lp1　指定帳票を割り当て<br>
 lp2　指定帳票を割り当て
 
-91マスタ登録
+<br>91マスタ登録
 ```text
 2005
 ```
@@ -452,52 +481,39 @@ lp2　指定帳票を割り当て
 レセ電出力区分 社保・国保・広域連合 → 1 入院外のみ<br>
 ファイル出力先設定 → 5 クライアント保存
 
-91マスタ登録
+<br>91マスタ登録
 ```text
 1010
 ```
-0 マスター
+■ 0 マスター
 ```text
 0001
-```
-クライアント保存可否　1 保存可<br>
+クライアント保存可否　1 保存可
 クライアント印刷　　　1 する
+```
 
-■1 医師
+■ 1 医師
 ```text
 0001
-```
-```text
 00000000 ～ 99999999
-```
-```text
 doctor doctor doctor
-```
-```text
 12345678
-```
-```text
 ドクター
-```
-```text
 ドクター
-```
+
 専門家コード　　　　　選択<br>
 業務処理権限　　　　　全部に☑を入れる<br>
 簡易者権限　　　　　　管理者である<br>
 クライアント保存可否　1 保存可<br>
 クライアント印刷　　　する<br>
-■
+```
 
-再ログイン
+<br>再ログイン<br>
 
-患者氏名変更
+<br>患者氏名変更
 ```text
 ヒロウミ　ショウ
 ```
 ```text
 廣海　将
 ```
-
-21診療行為<br>
-登録 → 印刷
