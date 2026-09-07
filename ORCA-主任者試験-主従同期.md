@@ -1,4 +1,4 @@
-★スタンバイサーバ
+スタンバイサーバ
 ```text
 sudo hostnamectl set-hostname ubuntu2204-standby
 ```
@@ -55,7 +55,7 @@ cat /var/lib/dbus/machine-id
 sudo reboot
 ```
 
-<br>★マスタサーバ
+<br>マスタサーバ
 ```text
 cd /tmp/ && sudo -u postgres psql -c "CREATE USER replication WITH PASSWORD 'password' REPLICATION;" && cd ~
 ```
@@ -96,7 +96,7 @@ trust
 最下部の host all all trust は上部の設定が全て無視される
 ```
 
-<br>★スタンバイサーバ
+<br>スタンバイサーバ
 ```text
 sudo vi /etc/postgresql/14/main/postgresql.conf
 ```
@@ -125,7 +125,7 @@ sudo -u postgres pg_basebackup -R -h 192.168.5.45 -p 5432 -U replication -D /var
 -W パスワード入力要求（環境変数 PGPASSWORD を設定していない限り、パスワードなし接続を試みる）
 ```
 
-<br>★マスタサーバ・スタンバイサーバ
+<br>マスタサーバ・スタンバイサーバ
 ```text
 sudo systemctl restart postgresql.service && sudo systemctl status .service
 ```
@@ -136,7 +136,7 @@ sudo systemctl restart jma-receipt-weborca.service && sudo systemctl status jma-
 sudo reboot
 ```
 
-<br>★スタンバイサーバ<br>
+<br>スタンバイサーバ<br>
 ```text
 sudo -u postgres psql -c "SELECT pg_last_xact_replay_timestamp();" 
 ```
@@ -148,7 +148,7 @@ WebORCAオンプレ版 ：「ログインに失敗しました」
 MONTSUQI版オンプレ：「従サーバに接続しています」
 ```
 
-<br>★マスタサーバ昇格
+<br>マスタサーバ昇格
 ```text
 cd /tmp/ && sudo -u postgres /usr/lib/postgresql/14/bin/pg_ctl promote -D /var/lib/postgresql/14/main/
 ```
