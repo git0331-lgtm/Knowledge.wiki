@@ -19,13 +19,14 @@ PASSWD = "oqs1301!Medical"
 CONTENT_TYPE = "application/xml"
 
 req = Net::HTTP::Post.new("/api/orca12/patientmodv2?class=01")
+```
 
--------------------------------------------------------------------------------------------------------------
-
+```text
 ★要求ファイル
-
 <ArbitraryFileIdentifier>0000000011,67c4b6f2-8e14-436d-a7ef-120be65f1fd0</ArbitraryFileIdentifier>
+```
 
+```text
 ★結果ファイル
 
 OQSsiquc01res_OYYYYMMDD0E1.xml
