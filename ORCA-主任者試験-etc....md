@@ -1,113 +1,209 @@
-```text
 ★サーバ基本情報
+```text
 ubuntu2204
 orcauser
 oqs1301!Medical
+```
 
-★マウント
+<br>★マウント
+```text
 df && sudo mount -t cifs //192.168.151.30/share /mnt/share/ -o 'username=hiroumi' && df
+```
+```text
 sudo umount /mnt/share && df
+```
 
-★空DB作成
+<br>★空DB作成
+```text
 sudo /opt/jma/weborca/app/bin/jma-setup
+```
+```text
 sudo systemctl restart jma-receipt-weborca && sudo systemctl status jma-receipt-weborca
+```
+```text
 sudo reboot
+```
 
-★ormasterパスワード設定
+<br>★ormasterパスワード設定
+```text
 sudo systemctl restart postgresql.service && sudo systemctl restart jma-receipt-weborca.service
+```
+```text
 sudo -u orca /opt/jma/weborca/app/bin/passwd_store.sh
+```
+```text
 oqs1301!Medical
+```
 
-★バックアップ
+<br>★バックアップ
+```text
 mkdir ~/work
+```
+```text
 sudo systemctl stop jma-receipt-weborca
+```
+```text
 sudo -u orca pg_dump -Fc orca > XXXXX.dump
+```
 
 暗号化
+```text
 mkdir ~/work
+```
+```text
 cp <dumpファイル名> ~/work
+```
+```text
 gpg --no-symkey-cache -c ~/work/<dumpファイル名>
+```
 
 複合
+```text
 cp -pr ~/work /tmp
+```
+```text
 gpg --no-symkey-cache -o /tmp/<復号後ファイル名> -d /tmp/work/<gpgファイル名>
+```
 
-★autovacuum
+<br>★autovacuum
+```text
 sudo vi /etc/postgresql/バージョン番号/main/postgresql.conf
+```
+```text
 #autovacuum = on → autovacuum = off
+```
 
-★スクリーンショット（キーボード）
-PrintScreenキー
+<br>★スクリーンショット（キーボード）
+```text
+PrintScreenキー<br>
 保存先 : cd /home/orcauser/ピクチャ/スクリーンショット/
+```
 
-★スクリーンショット（コマンド）
+<br>★スクリーンショット（コマンド）
+```text
 sudo apt update
+```
+```text
 sudo apt install gnome-screenshot
+```
 
-5秒後に全画面
+<br>5秒後に全画面
+```text
 gnome-screenshot -d 5
+```
 保存先 : cd /home/orcauser/ピクチャ/
 
-ウィンドウ（選択してTeraTerm実行）
+<br>ウィンドウ（選択してTeraTerm実行）
+```text
 gnome-screenshot -w
+```
 保存先 : cd /home/orcauser/ピクチャ/
 
-★解凍
+<br>★解凍
+```text
 unzip <.zipファイル>
+```
+```text
 gzip -dk <.gzファイル>
+```
 
-★Brother-MFC3780（lp2 A5横）
+<br>★Brother-MFC3780（lp2 A5横）
+```text
 sudo lpadmin -p lp2 -o PageSize=A5 -o orientation-requested-default=4
-orientation-requested-default=4（横向き、90度回転）
+```
+```text
+orientation-requested-default=4 → 横向き、90度回転
+```
 
-★Canon TS7630 series
+<br>★Canon TS7630 series
+```text
 https://canon.jp/support/software/os?pr=6207
+```
 
+```text
 tar -zvxf cnijfilter2-6.90-1-deb.tar.gz
+```
+```text
 sudo dpkg -i ./cnijfilter2-6.90-1-deb/packages/cnijfilter2_6.90-1_amd64.deb
-
-sudo systemctl restart cups && sudo systemctl status cups
-or
+```
+```text
 sudo reboot
+```
 
+```text
 192.168.151.253
+```
+```text
 Canon TS7630 series Ver.6.90
-
+```
+```text
 Canon_TS7630_ORCA_A4
+```
+```text
 何もしない
-
+```
+```text
 Canon_TS7630_ORCA_A5
+```
+```text
 プロパティ → プリンターオプション → ☑を入れる（モノクロ印刷）→ 用紙サイズ: A5
+```
 
+```text
 lpstat -p && lpstat -v
+```
 
-★20auto-upgrades
+<br>★20auto-upgrades
+```text
 sudo vi /etc/apt/apt.conf.d/20auto-upgrades
+```
+```text
 APT::Periodic::Update-Package-Lists "0";
 APT::Periodic::Download-Upgradeable-Packages "0";
 APT::Periodic::AutocleanInterval "0";
 APT::Periodic::Unattended-Upgrade "0";
+```
 
-★Chromeショートカット
+<br>★Chromeショートカット
+```text
 cp /usr/share/applications/google-chrome.desktop ~/デスクトップ
+```
+```text
 起動を許可する
+```
 
-★Ultra VNC
-UltraVNC_1824_x64_Setup.exe
-192.168.150.45
+<br>★Ultra VNC
+```text
 Options → Display → ☑を入れる（GNOME Remote Desttop QEMU） → Save
-0000
+```
 
-★フォルダ作成
+<br>★フォルダ作成
+```text
 sudo mkdir /mnt/onshi
+```
 
+```text
 sudo mkdir /mnt/onshi/req
+```
+```text
 sudo mkdir /mnt/onshi/res
+```
+```text
 sudo mkdir /mnt/onshi/face
+```
+```text
 sudo mkdir /mnt/onshi/pdf
+```
+```text
 sudo mkdir /mnt/onshi/bak
+```
+```text
 sudo mkdir /mnt/onshi/ref
+```
+```text
 sudo mkdir /mnt/onshi/almex
+```
 
+```text
 sudo chown orca.orca /mnt/onshi/*
 ```
