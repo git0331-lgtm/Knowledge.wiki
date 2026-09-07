@@ -230,4 +230,5 @@ hot_standby = on
 
 ```text
 #max_wal_senders = 2
+hot_standby = off
 ```
