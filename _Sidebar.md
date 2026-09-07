@@ -174,17 +174,17 @@
 * <details>
   <summary>運用</summary>
 
-  * [バックアップ・リストア](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97%E3%83%BB%E3%83%AA%E3%82%B9%E3%83%88%E3%82%A2)
+  * [バックアップ・リストア](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%81%8B%E7%94%A8-%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97%E3%83%BB%E3%83%AA%E3%82%B9%E3%83%88%E3%82%A2)
 
-  * [主従同期](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-%E4%B8%BB%E5%BE%93%E5%90%8C%E6%9C%9F)
+  * [主従同期](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%81%8B%E7%94%A8-%E4%B8%BB%E5%BE%93%E5%90%8C%E6%9C%9F)
 
   <!-- ---------- ORCA / 運用 / 帳票：開始 ---------- -->
 
   * <details>
     <summary>帳票</summary>
 
-    * [カスタマイズ帳票（オンプレ）](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E5%B8%B3%E7%A5%A8-%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E5%B8%B3%E7%A5%A8%EF%BC%88%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%EF%BC%89)
-    * [領収書バーコード](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E5%B8%B3%E7%A5%A8-%E9%A0%98%E5%8F%8E%E6%9B%B8%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89)
+    * [カスタマイズ帳票（オンプレ）](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%81%8B%E7%94%A8-%E5%B8%B3%E7%A5%A8-%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E5%B8%B3%E7%A5%A8%EF%BC%88%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%EF%BC%89)
+    * [領収書バーコード](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%81%8B%E7%94%A8-%E5%B8%B3%E7%A5%A8-%E9%A0%98%E5%8F%8E%E6%9B%B8%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89)
 
     </details>
 
@@ -195,14 +195,14 @@
   * <details>
     <summary>連携</summary>
 
-    * [Claim（サーバー）](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%80%A3%E6%90%BA-Claim%EF%BC%88%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC-%EF%BC%89)
-    * [Claim（push‐exchanger）](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%80%A3%E6%90%BA-Claim%EF%BC%88push%E2%80%90exchanger%EF%BC%89)
+    * [Claim（サーバー）](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%81%8B%E7%94%A8-%E9%80%A3%E6%90%BA-Claim%EF%BC%88%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC-%EF%BC%89)
+    * [Claim（push‐exchanger）](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%81%8B%E7%94%A8-%E9%80%A3%E6%90%BA-Claim%EF%BC%88push%E2%80%90exchanger%EF%BC%89)
 
     </details>
 
   <!-- ---------- ORCA / 運用 / 連携：終了 ---------- -->
 
-  * [SSL](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-SSL)
+  * [SSL](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%81%8B%E7%94%A8-SSL)
 
   <br>
 
@@ -211,18 +211,18 @@
   * <details>
     <summary>移行</summary>
 
-    * [オンプレへ](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E7%A7%BB%E8%A1%8C-%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E3%81%B8)
-    * [クラウドへ](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E7%A7%BB%E8%A1%8C-%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%81%B8)
-    * [文字コード変換](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E7%A7%BB%E8%A1%8C-%E6%96%87%E5%AD%97%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%89%E6%8F%9B)
-    * [点数・セット・入力CD](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E7%A7%BB%E8%A1%8C-%E7%82%B9%E6%95%B0%E3%83%BB%E3%82%BB%E3%83%83%E3%83%88%E3%83%BB%E5%85%A5%E5%8A%9BCD)
+    * [オンプレへ](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%81%8B%E7%94%A8-%E7%A7%BB%E8%A1%8C-%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E3%81%B8)
+    * [クラウドへ](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%81%8B%E7%94%A8-%E7%A7%BB%E8%A1%8C-%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%81%B8)
+    * [文字コード変換](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%81%8B%E7%94%A8-%E7%A7%BB%E8%A1%8C-%E6%96%87%E5%AD%97%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%89%E6%8F%9B)
+    * [点数・セット・入力CD](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%81%8B%E7%94%A8-%E7%A7%BB%E8%A1%8C-%E7%82%B9%E6%95%B0%E3%83%BB%E3%82%BB%E3%83%83%E3%83%88%E3%83%BB%E5%85%A5%E5%8A%9BCD)
 
     </details>
 
   <!-- ---------- ORCA / 運用 / 移行：終了 ---------- -->
 
-  * [ログ](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-%E3%83%AD%E3%82%B0)
+  * [ログ](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%81%8B%E7%94%A8--%E3%83%AD%E3%82%B0)
 
-  * [etc...](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-etc...)
+  * [etc...](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%81%8B%E7%94%A8-etc...)
 
   </details>
 
