@@ -258,19 +258,37 @@ sudo mkdir -p /var/spool/lpd && sudo dpkg -i ~/ダウンロード/mfcl3780cdwpdr
 sudo reboot
 ```
 
+<br>A4
 ```text
 192.168.151.252
+```
+```text
 Brother MFCL3780CDW CUPS
+```
+```text
 Brother_MFC-L3780CDW_ORCA_A4
+```
+```text
 プロパティ → プリンターオプション → A4 Tray1 color → ジョブオプション → color
-
+```
+```text
 テスト印刷
+```
 
+<br>A5
+```text
 192.168.151.252
+```
+```text
 Brother MFCL3780CDW CUPS
+```
+```text
 Brother_MFC-L3780CDW_ORCA_A5
+```
+```text
 プロパティ → プリンターオプション → A5 MP Tray color → ジョブオプション → color
-
+```
+```text
 テスト印刷
 ```
 
