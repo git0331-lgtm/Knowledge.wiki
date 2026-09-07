@@ -19,9 +19,9 @@ PASSWD = "oqs1301!Medical"
 CONTENT_TYPE = "application/xml"
 
 req = Net::HTTP::Post.new("/api/orca12/patientmodv2?class=01")
+```
 
--------------------------------------------------------------------------------------------------------------
-
+```text
 ★顔認証結果ファイル
 
 OQSsiquc01res_face_0001xxxxxxxxxoxxxxxxxxxo_YYYYMMDDHHmmss.xml
