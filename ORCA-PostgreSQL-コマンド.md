@@ -38,6 +38,9 @@ SELECT定義による仮想テーブル
 ```text
 \dn+.<オブジェクト名>
 ```
+```text
+SHOW search_path;
+```
 
 <br>★テーブル
 ```text
@@ -115,11 +118,6 @@ m → マテリアライズドビュー
 i → インデックス
 S → シーケンス
 f → 外部テーブル
-```
-
-<br>★search_path
-```text
-SHOW search_path;
 ```
 
 <br>★ファイル出力<br>
