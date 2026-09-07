@@ -36,7 +36,7 @@ sudo systemctl restart jma-receipt-weborca && sudo systemctl status jma-receipt-
 sudo reboot
 ```
 
-<br>★カスタムバイナリダンプ形式<br>
+<br>カスタムバイナリダンプ形式<br>
 <br>バックアップ
 ```text
 pg_dump -Fc -O [DB名] > [XXX.dump]
@@ -51,7 +51,7 @@ pg_restore -e -d [DB名] < [XXX.dump]
 -O  所有者情報を含めない
 ```
 
-<br>★SQLダンプファイル形式<br>
+<br>SQLダンプファイル形式<br>
 <br>バックアップ
 ```text
 pg_dump -O [DB名] > [XXX.sql]
@@ -72,17 +72,17 @@ psql -e -d [DB名] < [XXX.back]
 -d DB指定
 ```
 
-<br>★テーブル
+<br>テーブル
 ```text
 pg_dump -O -t [テーブル名] [DB名] > [XXX.sql]
 ```
 
-<br>★スキーマ
+<br>スキーマ
 ```text
 pg_dump -O -t -s [テーブル名] [DB名] > [XXX.sql]
 ```
 
-<br>★除外
+<br>除外
 ```text
 pg_dump -O -T tbl_tensu orca > dump.sql
 pg_dump -O --exclude-table=tbl_tensu orca > dump.sql
