@@ -2,11 +2,11 @@
 ```text
 /usr/local/site-jma-receipt/
 ├─ cobol/
-│  ├─ A13001H01.CBL        帳票処理プログラムの例
+│  ├─ A13001H01.CBL        帳票処理プログラム
 │  └─ copy/
-│     └─ A13001H01.INC    COPY句の例
+│     └─ A13001H01.INC    COPY句
 ├─ form/
-│  └─ A13001H01.red       帳票フォームの例
+│  └─ A13001H01.red       帳票フォーム
 ├─ lddef/                 業務接続等の定義
 ├─ record/                必要なレコード定義
 ├─ data/                  使用するデータ・設定資材
