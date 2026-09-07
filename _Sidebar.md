@@ -179,7 +179,6 @@
   <summary>コマンド</summary>
 
   * [バックアップ・リストア](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97%E3%83%BB%E3%83%AA%E3%82%B9%E3%83%88%E3%82%A2)
-  * [Claim](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-Claim)
   * [etc...](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-etc...)
   * [旧ORCA（～Ubuntu20.04）](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-%E6%97%A7ORCA%EF%BC%88%EF%BD%9EUbuntu20.04%EF%BC%89)
   </details>
@@ -203,7 +202,8 @@
 * <details>
   <summary>連携</summary>
 
-  * [push‐exchanger Claim](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%80%A3%E6%90%BA-push%E2%80%90exchanger-Claim)
+  * [Claim（サーバー）](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%80%A3%E6%90%BA-Claim%EF%BC%88%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC-%EF%BC%89)
+  * [Claim（push‐exchanger）](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%80%A3%E6%90%BA-Claim%EF%BC%88push%E2%80%90exchanger%EF%BC%89)
 
   </details>
 
