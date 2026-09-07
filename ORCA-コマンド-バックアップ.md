@@ -1,4 +1,5 @@
-<br>★バックアップ
+<br>★公式手順<br>
+<br>バックアップ
 ```text
 mkdir ~/work
 ```
@@ -28,7 +29,8 @@ cp -pr ~/work /tmp
 gpg --no-symkey-cache -o /tmp/<復号後ファイル名> -d /tmp/work/<gpgファイル名>
 ```
 
-<br>★SQLダンプファイル形式
+<br>★SQLダンプファイル形式<br>
+<br>バックアップ
 ```text
 pg_dump -O [DB名] > [XXX.sql]
 ```
@@ -36,22 +38,45 @@ pg_dump -O [DB名] > [XXX.sql]
 pg_dump -O [DB名] > [XXX.back]
 ```
 
-<br>★カスタムバイナリダンプ形式
+<br>リストア
+```text
+psql -e -d [DB名] < [XXX.sql]
+```
+```text
+psql -e -d [DB名] < [XXX.back]
+```
+<br>オプション
+```text
+-e 実行内容を標準出力
+-d DB指定
+```
+
+<br>★カスタムバイナリダンプ形式<br>
+<br>バックアップ
 ```text
 pg_dump -Fc -O [DB名] > [XXX.dump]
 ```
+<br>リストア
+```text
+pg_restore -e -d [DB名] < [XXX.dump]
+```
+<br>オプション
+```text
+-Fc カスタムバイナリダンプ形式
+-O  所有者情報を含めない
+```
 
-<br>★指定テーブル
+<br>★テーブル
 ```text
 pg_dump -O -t [テーブル名] [DB名] > [XXX.sql]
 ```
 
-<br>★指定テーブル（スキーマのみ）
+<br>★スキーマ
 ```text
 pg_dump -O -t -s [テーブル名] [DB名] > [XXX.sql]
 ```
 
-<br>★指定テーブル除外
+<br>★除外
 ```text
 pg_dump -O -T tbl_tensu orca > dump.sql
 pg_dump -O --exclude-table=tbl_tensu orca > dump.sql
@@ -59,8 +84,6 @@ pg_dump -O --exclude-table=tbl_tensu orca > dump.sql
 
 <br>★オプション
 ```text
--Fc カスタムバイナリダンプ形式
--O  所有者情報を含めない
 -s  スキーマ(テーブル構造)のみ
 -t  テーブル指定
 -T  テーブル除外
