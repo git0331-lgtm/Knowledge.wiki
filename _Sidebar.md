@@ -180,8 +180,6 @@
 
   * [SSL](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E9%81%8B%E7%94%A8-SSL)
 
-    <br>
-
   <!-- ---------- ORCA / 運用 / 帳票：開始 ---------- -->
 
   * <details>
