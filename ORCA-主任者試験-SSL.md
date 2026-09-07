@@ -20,7 +20,7 @@ y
 
 <br>期限
 ```text
-~/.orca_catool/config.yml
+sudo vi ~/.orca_catool/config.yml
 ```
 ```text
 :server_cert_validity: 3650
