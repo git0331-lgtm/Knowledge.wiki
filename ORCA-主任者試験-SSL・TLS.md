@@ -1,4 +1,4 @@
-<br>ホスト名追加<br>
+ホスト名追加<br>
 ```text
 sudo vi /etc/hosts
 ```
