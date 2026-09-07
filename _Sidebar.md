@@ -181,8 +181,7 @@
 
   * [WebORCA](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-WebORCA)
   * [ORCA](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-ORCA)
-  * [バックアップ](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97%E3%83%BB%E3%83%AA%E3%82%B9%E3%83%88%E3%82%A2)
-  * [リストア](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-%E3%83%AA%E3%82%B9%E3%83%88%E3%82%A2)
+  * [バックアップ・リストア](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97%E3%83%BB%E3%83%AA%E3%82%B9%E3%83%88%E3%82%A2)
 
   </details>
 
