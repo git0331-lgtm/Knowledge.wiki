@@ -296,8 +296,7 @@ tar xvzf jma-receipt-dbscmchk.tgz && cd jma-receipt-dbscmchk
 ```text
 sudo bash jma-receipt-dbscmchk.sh
 ```
-
-<br>主従同期
+主従同期
 ```text
 /etc/jma-receipt/dbgroup.inc
 ```
