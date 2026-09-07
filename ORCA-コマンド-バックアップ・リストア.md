@@ -29,6 +29,21 @@ cp -pr ~/work /tmp
 gpg --no-symkey-cache -o /tmp/<復号後ファイル名> -d /tmp/work/<gpgファイル名>
 ```
 
+<br>★カスタムバイナリダンプ形式<br>
+<br>バックアップ
+```text
+pg_dump -Fc -O [DB名] > [XXX.dump]
+```
+<br>リストア
+```text
+pg_restore -e -d [DB名] < [XXX.dump]
+```
+<br>オプション
+```text
+-Fc カスタムバイナリダンプ形式
+-O  所有者情報を含めない
+```
+
 <br>★SQLダンプファイル形式<br>
 <br>バックアップ
 ```text
@@ -49,21 +64,6 @@ psql -e -d [DB名] < [XXX.back]
 ```text
 -e 実行内容を標準出力
 -d DB指定
-```
-
-<br>★カスタムバイナリダンプ形式<br>
-<br>バックアップ
-```text
-pg_dump -Fc -O [DB名] > [XXX.dump]
-```
-<br>リストア
-```text
-pg_restore -e -d [DB名] < [XXX.dump]
-```
-<br>オプション
-```text
--Fc カスタムバイナリダンプ形式
--O  所有者情報を含めない
 ```
 
 <br>★テーブル
