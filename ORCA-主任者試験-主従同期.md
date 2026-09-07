@@ -152,11 +152,3 @@ MONTSUQI版オンプレ：「従サーバに接続しています」
 ```text
 cd /tmp/ && sudo -u postgres /usr/lib/postgresql/14/bin/pg_ctl promote -D /var/lib/postgresql/14/main/
 ```
-```text
-pg_ctl
-管理コマンド
-
-promote
-スタンバイサーバをマスタサーバに昇格
--D ディレクトリ指定
-```
