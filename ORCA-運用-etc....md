@@ -1,11 +1,11 @@
-★サーバ基本情報
+サーバ基本情報
 ```text
 ubuntu2204
 orcauser
 oqs1301!Medical
 ```
 
-<br>★マウント
+<br>マウント
 ```text
 df && sudo mount -t cifs //192.168.151.30/share /mnt/share/ -o 'username=hiroumi' && df
 ```
@@ -13,7 +13,7 @@ df && sudo mount -t cifs //192.168.151.30/share /mnt/share/ -o 'username=hiroumi
 sudo umount /mnt/share && df
 ```
 
-<br>★空DB作成
+<br>空DB作成
 ```text
 sudo /opt/jma/weborca/app/bin/jma-setup
 ```
@@ -24,7 +24,7 @@ sudo systemctl restart jma-receipt-weborca && sudo systemctl status jma-receipt-
 sudo reboot
 ```
 
-<br>★ormasterパスワード設定
+<br>ormasterパスワード設定
 ```text
 sudo systemctl restart postgresql.service && sudo systemctl restart jma-receipt-weborca.service
 ```
@@ -35,7 +35,7 @@ sudo -u orca /opt/jma/weborca/app/bin/passwd_store.sh
 oqs1301!Medical
 ```
 
-<br>★autovacuum
+<br>autovacuum
 ```text
 sudo vi /etc/postgresql/バージョン番号/main/postgresql.conf
 ```
@@ -43,7 +43,7 @@ sudo vi /etc/postgresql/バージョン番号/main/postgresql.conf
 #autovacuum = on → autovacuum = off
 ```
 
-<br>★スクリーンショット（キーボード）
+<br>スクリーンショット（キーボード）
 ```text
 PrintScreenキー<br>
 ```
@@ -51,7 +51,7 @@ PrintScreenキー<br>
 保存先 : cd /home/orcauser/ピクチャ/スクリーンショット/
 ```
 
-<br>★スクリーンショット（コマンド）<br>
+<br>スクリーンショット（コマンド）<br>
 <br>インストール
 ```text
 sudo apt update
@@ -76,7 +76,7 @@ gnome-screenshot -w
 保存先 : cd /home/orcauser/ピクチャ/
 ```
 
-<br>★圧縮
+<br>圧縮
 ```text
 zip 圧縮ファイル名　対象ファイル
 -j ファイルのみ圧縮（パス不要）
@@ -86,7 +86,7 @@ zip 圧縮ファイル名　対象ファイル
 tar -zcf 圧縮ファイル名　対象ファイル
 ```
 
-<br>★解凍
+<br>解凍
 ```text
 unzip -l <.zipファイル>
 ```
@@ -97,7 +97,7 @@ gzip -dk <.gzファイル>
 tar -xvzf <.tgzファイル>
 ```
 
-<br>★Brother-MFC3780（lp2 A5横）
+<br>Brother-MFC3780（lp2 A5横）
 ```text
 sudo lpadmin -p lp2 -o PageSize=A5 -o orientation-requested-default=4
 ```
@@ -105,7 +105,7 @@ sudo lpadmin -p lp2 -o PageSize=A5 -o orientation-requested-default=4
 orientation-requested-default=4 → 横向き、90度回転
 ```
 
-<br>★Canon TS7630 series
+<br>Canon TS7630 series
 ```text
 https://canon.jp/support/software/os?pr=6207
 ```
@@ -143,7 +143,7 @@ Canon_TS7630_ORCA_A5
 lpstat -p && lpstat -v
 ```
 
-<br>★20auto-upgrades
+<br>20auto-upgrades
 ```text
 sudo vi /etc/apt/apt.conf.d/20auto-upgrades
 ```
@@ -154,7 +154,7 @@ APT::Periodic::AutocleanInterval "0";
 APT::Periodic::Unattended-Upgrade "0";
 ```
 
-<br>★Chromeショートカット
+<br>Chromeショートカット
 ```text
 cp /usr/share/applications/google-chrome.desktop ~/デスクトップ
 ```
@@ -162,12 +162,12 @@ cp /usr/share/applications/google-chrome.desktop ~/デスクトップ
 起動を許可する
 ```
 
-<br>★Ultra VNC
+<br>Ultra VNC
 ```text
 Options → Display → ☑を入れる（GNOME Remote Desttop QEMU） → Save
 ```
 
-<br>★フォルダ作成
+<br>フォルダ作成
 ```text
 sudo mkdir /mnt/onshi
 ```
@@ -198,7 +198,7 @@ sudo mkdir /mnt/onshi/almex
 sudo chown orca.orca /mnt/onshi/*
 ```
 
-<br>★旧ORCA（～Ubuntu20.04）
+<br>旧ORCA（～Ubuntu20.04）
 ORCA停止
 ```text
 sudo systemctl stop jma-receipt.service
