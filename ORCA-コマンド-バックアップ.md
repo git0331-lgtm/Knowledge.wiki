@@ -82,7 +82,7 @@ pg_dump -O -T tbl_tensu orca > dump.sql
 pg_dump -O --exclude-table=tbl_tensu orca > dump.sql
 ```
 
-<br>★オプション
+<br>オプション
 ```text
 -s  スキーマ(テーブル構造)のみ
 -t  テーブル指定
