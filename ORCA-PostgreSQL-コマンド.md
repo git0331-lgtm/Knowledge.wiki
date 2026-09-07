@@ -1,55 +1,32 @@
 ---
-ORCA  
----
-
-```text
-データベース
-orca
-
-スキーマ
-master
-標準マスタの実体テーブルが中心
-public
-患者・診療・会計等の業務テーブル・ユーザー管理テーブル・各種システムテーブル・masterの標準マスタを参照するVIEW
-
-テーブル
-データ本体を保持する実体
-
-ビュー
-SELECT定義による仮想テーブル
-通常はデータ本体を保持しない
-```
-
----
 スキーマ  
 ---
-
-スキーマ一覧
-```text
-\dn
-```
-
-詳細付き
-```text
-\dn+
-```
-
-システムスキーマを含めて詳細表示
-```text
-\dnS+
-```
-
-特定スキーマ
-```text
-\dn+ <スキーマ名>
-```
-
 検索パス
 ```text
 SHOW search_path;
 ```
 
-オブジェクト詳細
+一覧
+```text
+\dn
+```
+
+詳細
+```text
+\dn+
+```
+
+詳細（システムスキーマ含む）
+```text
+\dnS+
+```
+
+特定
+```text
+\dn+ <スキーマ名>
+```
+
+詳細（オブジェクト）
 ```text
 \d+ <スキーマ名>.<オブジェクト名>
 ```
@@ -63,23 +40,9 @@ SHOW search_path;
 \dt *.*
 ```
 
-master
+詳細（特定テーブル）
 ```text
-\dt master.*
-```
-
-public
-```text
-\dt public.*
-```
-
-テーブル詳細
-```text
-\d+ master.<テーブル名>
-```
-
-```text
-\d+ public.<テーブル名>
+\d+ <スキーマ名>.<テーブル名>
 ```
 
 ---
@@ -91,32 +54,14 @@ public
 \dv *.*
 ```
 
-master
+詳細（特定ビュー）
 ```text
-\dv master.*
+\d+ <スキーマ名>.<ビュー名>
 ```
 
-public
-```text
-\dv public.*
-```
-
-ビュー詳細
-```text
-\d+ public.<ビュー名>
-```
-
-VIEWのSELECT定義
+SELECT定義
 ```text
 SELECT pg_get_viewdef('public.tbl_tensu'::regclass, true);
-```
-
-```text
-master.tbl_tensu_master
-→ 標準点数マスタの実体テーブル
-
-public.tbl_tensu
-→ 点数マスタ参照用VIEW
 ```
 
 ---
@@ -183,37 +128,32 @@ c → 複合型
 ファイル出力  
 ---
 
-単発でファイル出力
+単発
 ```text
 SELECT pg_get_viewdef('public.tbl_tensu'::regclass, true) \g /tmp/ファイル名
 ```
 
-継続出力開始
+<br>継続
 ```text
 \o /tmp/ファイル名
 ```
-
-SQL実行
 ```text
 SELECT * FROM tbl_ptinf LIMIT 10;
 ```
-
 ```text
 SELECT * FROM tbl_sryact LIMIT 10;
 ```
-
-継続出力終了
 ```text
 \o
 ```
 
-CSV形式
+<br>CSV形式
 ```text
 \copy (SELECT * FROM tbl_ptinf LIMIT 10) TO '/tmp/ファイル名.csv' WITH CSV HEADER
 ```
 
 ---
-テーブルの推定データ数  
+推定データ件数  
 ---
 
 ```text
