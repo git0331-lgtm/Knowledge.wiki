@@ -132,7 +132,7 @@ apt -y install cifs-utils
 
 <br>fstab
 ```text
-vi /etc/fstab
+sudo vi /etc/fstab
 ```
 ```text
 #add
