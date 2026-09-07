@@ -128,13 +128,13 @@
       * <details>
         <summary>保険情報</summary>
 
-        * [ptn1](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E6%A7%8B%E7%AF%89-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D-%E6%A4%9C%E8%A8%BC-ptn1)
-        * [ptn2](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E6%A7%8B%E7%AF%89-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D-%E6%A4%9C%E8%A8%BC-ptn2)
-        * [ptn3](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E6%A7%8B%E7%AF%89-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D-%E6%A4%9C%E8%A8%BC-ptn3)
-        * [ptn4](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E6%A7%8B%E7%AF%89-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D-%E6%A4%9C%E8%A8%BC-ptn4)
-        * [ptn5](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E6%A7%8B%E7%AF%89-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D-%E6%A4%9C%E8%A8%BC-ptn5)
-        * [ptn6](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E6%A7%8B%E7%AF%89-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D-%E6%A4%9C%E8%A8%BC-ptn6)
-        * [ptn7](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E6%A7%8B%E7%AF%89-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D-%E6%A4%9C%E8%A8%BC-ptn7)
+        * [ptn1](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E6%A7%8B%E7%AF%89-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D-%E6%A4%9C%E8%A8%BC-%E4%BF%9D%E9%99%BA%E6%83%85%E5%A0%B1-ptn1)
+        * [ptn2](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E6%A7%8B%E7%AF%89-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D-%E6%A4%9C%E8%A8%BC-%E4%BF%9D%E9%99%BA%E6%83%85%E5%A0%B1-ptn2)
+        * [ptn3](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E6%A7%8B%E7%AF%89-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D-%E6%A4%9C%E8%A8%BC-%E4%BF%9D%E9%99%BA%E6%83%85%E5%A0%B1-ptn3)
+        * [ptn4](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E6%A7%8B%E7%AF%89-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D-%E6%A4%9C%E8%A8%BC-%E4%BF%9D%E9%99%BA%E6%83%85%E5%A0%B1-ptn4)
+        * [ptn5](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E6%A7%8B%E7%AF%89-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D-%E6%A4%9C%E8%A8%BC-%E4%BF%9D%E9%99%BA%E6%83%85%E5%A0%B1-ptn5)
+        * [ptn6](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E6%A7%8B%E7%AF%89-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D-%E6%A4%9C%E8%A8%BC-%E4%BF%9D%E9%99%BA%E6%83%85%E5%A0%B1-ptn6)
+        * [ptn7](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E6%A7%8B%E7%AF%89-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D-%E6%A4%9C%E8%A8%BC-%E4%BF%9D%E9%99%BA%E6%83%85%E5%A0%B1-ptn7)
 
         </details>
 
