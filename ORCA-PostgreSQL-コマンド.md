@@ -50,16 +50,6 @@ SHOW search_path;
 \dt public.*
 ```
 
-特定スキーマのテーブル（詳細）
-```text
-\d+ <スキーマ名>.<テーブル名>
-```
-
-例
-```text
-\d+ public.tbl_ptinf
-```
-
 ---
 ビュー  
 ---
@@ -83,16 +73,6 @@ SHOW search_path;
 \dv public.*
 ```
 
-特定スキーマのビュー（詳細）
-```text
-\d+ <スキーマ名>.<ビュー名>
-```
-
-例
-```text
-\d+ public.tbl_tensu
-```
-
 SELECT定義
 ```text
 SELECT pg_get_viewdef('<スキーマ名>.<ビュー名>'::regclass, true);
@@ -101,6 +81,40 @@ SELECT pg_get_viewdef('<スキーマ名>.<ビュー名>'::regclass, true);
 例
 ```text
 SELECT pg_get_viewdef('public.tbl_tensu'::regclass, true);
+```
+
+---
+オブジェクト詳細  
+---
+
+特定オブジェクト
+```text
+\d <スキーマ名>.<オブジェクト名>
+```
+
+特定オブジェクト（詳細）
+```text
+\d+ <スキーマ名>.<オブジェクト名>
+```
+
+例（テーブル）
+```text
+\d+ public.tbl_ptinf
+```
+
+例（ビュー）
+```text
+\d+ public.tbl_tensu
+```
+
+特定スキーマ配下のオブジェクト（詳細）
+```text
+\d+ <スキーマ名>.*
+```
+
+例
+```text
+\d+ public.*
 ```
 
 ---
@@ -135,7 +149,6 @@ SELECT pg_get_viewdef('public.tbl_tensu'::regclass, true);
 ```text
 \d+ *.*access_key*
 ```
-
 オブジェクト名をSQLで検索
 ```text
 SELECT n.nspname AS schema_name, c.relname AS object_name, c.relkind FROM pg_catalog.pg_class c JOIN pg_catalog.pg_namespace n ON n.oid = c.relnamespace WHERE c.relname ILIKE '%検索文字%' ORDER BY n.nspname, c.relname;
