@@ -7,24 +7,17 @@ ORCA
 orca
 
 スキーマ
-
 master
-→ 標準マスタの実体テーブルが中心
-→ 例：master.tbl_tensu_master
-
+標準マスタの実体テーブルが中心
 public
-→ 患者・診療・会計等の業務テーブル
-→ ユーザー管理テーブル
-→ 各種システムテーブル
-→ masterの標準マスタを参照するVIEW
-→ 例：public.tbl_tensu
+患者・診療・会計等の業務テーブル・ユーザー管理テーブル・各種システムテーブル・masterの標準マスタを参照するVIEW
 
 テーブル
-→ データ本体を保持する実体
+データ本体を保持する実体
 
 ビュー
-→ SELECT定義による仮想テーブル
-→ 通常はデータ本体を保持しない
+SELECT定義による仮想テーブル
+通常はデータ本体を保持しない
 ```
 
 ---
@@ -169,18 +162,6 @@ pg_catalog内の各システムテーブル・ビューの内容を横断検索
 DROP TABLE IF EXISTS pg_temp.catalog_search; CREATE TEMP TABLE catalog_search(catalog text, row_data jsonb); DO $$DECLARE r record; kw text := '検索文字'; BEGIN FOR r IN SELECT n.nspname,c.relname FROM pg_catalog.pg_class c JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace WHERE n.nspname='pg_catalog' AND c.relkind IN ('r','v','m','p','f') LOOP BEGIN EXECUTE format('INSERT INTO catalog_search SELECT %L, to_jsonb(t) FROM %I.%I t WHERE to_jsonb(t)::text ILIKE %L',r.nspname||'.'||r.relname,r.nspname,r.relname,'%'||kw||'%'); EXCEPTION WHEN OTHERS THEN NULL; END; END LOOP; END $$; SELECT catalog,row_data FROM catalog_search ORDER BY catalog;
 ```
 
-```text
-kw text := '検索文字'
-→ 検索したい文字を指定
-
-'%' || kw || '%'
-→ 前後部分一致検索
-
-catalog_search
-→ TEMP TABLE
-→ psqlセッション終了時に自動削除
-```
-
 ---
 relkind  
 ---
@@ -254,7 +235,7 @@ public,tbl_sryact,50000
 master,tbl_tensu_master,200000
 ```
 
-推定件数の合計
+推定データ件数
 ```text
 awk -F ',' '{sum += $3} END {print sum}' orca.txt
 ```
@@ -273,7 +254,7 @@ master.tbl_tensu_master : 200000
 ```
 
 ---
-正確なデータ数  
+正確データ件数 
 ---
 
 ```text
@@ -317,7 +298,7 @@ psql オプション
 ```
 
 ---
-awk  
+awk  オプション  
 ---
 
 ```text
