@@ -115,12 +115,12 @@
 <details>
 <summary>ORCA</summary>
 
-<!-- ---------- ORCA / 主任者試験：開始 ---------- -->
+<!-- ---------- ORCA / 構築：開始 ---------- -->
 
 * <details>
-  <summary>主任者試験</summary>
+  <summary>構築</summary>
 
-  * [構築（サーバ・クライアント）](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-%E6%A7%8B%E7%AF%89%EF%BC%88%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BB%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%EF%BC%89)
+  * [サーバ・クライアント](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-%E6%A7%8B%E7%AF%89%EF%BC%88%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BB%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%EF%BC%89)
   * [オンライン資格確認](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%B3%87%E6%A0%BC%E7%A2%BA%E8%AA%8D)
     * <details>
       <summary>検証</summary>
@@ -167,7 +167,7 @@
 
   </details>
 
-<!-- ---------- ORCA / 主任者試験：終了 ---------- -->
+<!-- ---------- ORCA / 構築：終了 ---------- -->
 
 <!-- ---------- ORCA / コマンド：開始 ---------- -->
 
