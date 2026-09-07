@@ -1,4 +1,4 @@
-★従サーバ<br>
+★スタンバイサーバ<br>
 
 ホスト名
 ```text
@@ -95,13 +95,12 @@ cat /var/lib/dbus/machine-id
 sudo reboot
 ```
 
-<br>★主サーバ
+<br>★マスタサーバ
 ```text
-cd /tmp/ && sudo -u postgres psql -c "CREATE USER replication WITH PASSWORD 'password' REPLICATION;"
+cd /tmp/ && sudo -u postgres psql -c "CREATE USER replication WITH PASSWORD 'password' REPLICATION;" && cd ~
 ```
-
 ```text
-sudo vi postgresql.conf
+sudo vi /etc/postgresql/14/main/postgresql.conf
 ```
 ```text
 listen_addresses = '*' ・・・ 接続を許可するIP
@@ -114,7 +113,7 @@ wal_level = replica    ・・・ レプリケーション用のWAL記録
 ```
 
 ```text
-sudo vi pg_hba.conf
+sudo vi /etc/postgresql/14/main/pg_hba.conf
 ```
 ```text
 host    replication     all             192.168.5.50/32       md5   ・・・ 192.168.5.50からのレプリケーション接続を許可
@@ -137,9 +136,9 @@ trust
 最下部の host all all trust は上部の設定が全て無視される
 ```
 
-<br>★従サーバ
+<br>★スタンバイサーバ
 ```text
-sudo vi postgresql.conf
+sudo vi /etc/postgresql/14/main/postgresql.conf
 ```
 ```text
 max_wal_senders = 2    ・・・ WAL送信プロセス数
@@ -147,8 +146,8 @@ hot_standby = on       ・・・ 読み取り専用
 ```
 ```text
 max_wal_senders
-実際は主サーバの設定に依存
-主サーバ設定を推測するための記述
+実際はマスタサーバの設定に依存
+マスタサーバ設定を推測するための記述
 ```
 
 ```text
@@ -166,6 +165,12 @@ sudo -u postgres pg_basebackup -R -h 192.168.5.45 -p 5432 -U replication -D /var
 -W パスワード入力要求（環境変数 PGPASSWORD を設定していない限り、パスワードなし接続を試みる）
 ```
 
+<br>★マスタサーバ・スタンバイサーバ
+sudo systemctl restart postgresql.service && sudo systemctl status .service
+sudo systemctl restart jma-receipt-weborca.service && sudo systemctl status jma-receipt-weborca.service
+
+
+<br>★スタンバイサーバ
 <br>最終適用されたWALトランザクションタイムスタンプ取得
 ```text
 sudo -u postgres psql -c "SELECT pg_last_xact_replay_timestamp();" 
@@ -176,7 +181,7 @@ sudo -u postgres psql -c "SELECT pg_last_xact_replay_timestamp();"
 sudo -u orca psql -Aqntc "SELECT pid from pg_stat_wal_receiver;"
 ```
 
-<br>同期後、従サーバ接続時の表示
+<br>同期後、スタンバイサーバ接続時の表示
 ```text
 WebORCAオンプレ版 ：「ログインに失敗しました」
 MONTSUQI版オンプレ：「従サーバに接続しています」
@@ -191,13 +196,13 @@ pg_ctl
 管理コマンド
 
 promote
-スタンバイサーバを主サーバに昇格
+スタンバイサーバをマスタサーバに昇格
 -D ディレクトリ指定
 ```
 
 <br>シングル運用に適した設定
 
-<br>主サーバ
+<br>マスタサーバ
 ```text
 listen_addresses = '*'
 max_wal_senders = 2
@@ -220,7 +225,7 @@ min_wal_size = 80MB
 #wal_level = replica
 ```
 
-<br>従サーバ
+<br>スタンバイサーバ
 ```text
 max_wal_senders = 2
 hot_standby = on
