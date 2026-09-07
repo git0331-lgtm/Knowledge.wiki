@@ -418,8 +418,6 @@ DBFile<br>
 選択ボタン → /home/orcauser/dbfile<br>
 接続テスト
 
-レセ電ビューア閉じる
-
 <br>★WebORCAクライアント<br>
 
 <br>Chrome起動<br>
