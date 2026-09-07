@@ -168,7 +168,6 @@
   * [主従同期](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-%E4%B8%BB%E5%BE%93%E5%90%8C%E6%9C%9F)
   * [SSL・TLS](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-SSL%E3%83%BBTLS)
   * [ログ](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-%E3%83%AD%E3%82%B0)
-  * [etc...](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-etc...)
 
   </details>
 
@@ -182,6 +181,7 @@
   * [Claim](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-Claim)
   * [バックアップ・リストア](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97%E3%83%BB%E3%83%AA%E3%82%B9%E3%83%88%E3%82%A2)
   * [旧ORCA（～Ubuntu20.04）](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89-%E6%97%A7ORCA%EF%BC%88%EF%BD%9EUbuntu20.04%EF%BC%89)
+  * [etc...](https://github.com/git0331-lgtm/Knowledge/wiki/ORCA-%E4%B8%BB%E4%BB%BB%E8%80%85%E8%A9%A6%E9%A8%93-etc...)
   </details>
 
 <!-- ---------- ORCA / コマンド：終了 ---------- -->
