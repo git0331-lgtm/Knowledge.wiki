@@ -1,5 +1,3 @@
-★ORCA
-
 データベース
 ```text
 orca
