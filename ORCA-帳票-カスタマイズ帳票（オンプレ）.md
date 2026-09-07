@@ -23,6 +23,51 @@
    └─ tools/
 ```
 
+<br>バックアップ
+```text
+mkdir ~/<バックアップフォルダ> 
+```
+```text
+cd /usr/local/site-jma-receipt/form
+ls -alt | grep <帳票名>
+cp -p ./<帳票名*> ~/<バックアップフォルダ>
+```
+```text
+cd /usr/local/site-jma-receipt/cobol
+ls -alt | grep <帳票名>
+cp -p ./<帳票名*> ~/<バックアップフォルダ>
+```
+```text
+cd /usr/local/site-jma-receipt/cobol/copy
+ls -alt | grep <帳票名>
+cp -p ./<帳票名*> ~/<バックアップフォルダ> 
+```
+
+<br>配置
+```text
+cd /usr/local/site-jma-receipt/form
+ls -alt | grep <帳票名>
+cp -p  ~/<バックアップフォルダ>/<*.red> ./
+ls -alt | grep <帳票名>
+```
+```text
+cd /usr/local/site-jma-receipt/cobol
+ls -alt | grep <帳票名>
+cp -p  ~/<バックアップフォルダ>/<*.CBL> ./
+ls -alt | grep <帳票名>
+```
+```text
+cd /usr/local/site-jma-receipt/cobol/copy
+ls -alt | grep <帳票名>
+cp -p  ~/<バックアップフォルダ>/<*.INC> ./
+ls -alt | grep <帳票名>
+```
+
+<br>リコンパイル
+```text
+sudo /usr/lib/jma-receipt/bin/scripts/allways/site-upgrade.sh
+```
+
 <br>パターン1：既存帳票の見た目だけを変更
 ```text
 参照元
