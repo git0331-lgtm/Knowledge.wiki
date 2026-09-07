@@ -1,91 +1,149 @@
+<br>ホスト名追加<br>
 ```text
-ホスト名追加
 sudo vi /etc/hosts
+```
+```text
 #add
 192.168.151.45 weborca-main
+```
 
-インストール
+<br>インストール
+```text
 sudo apt -y update && sudo apt-get -y install orca-catool
+```
+```text
 orca-catool
+```
+```text
 y
+```
 
-期限
+<br>期限
+```text
 ~/.orca_catool/config.yml
+```
+```text
 :server_cert_validity: 3650
 :client_cert_validity: 3650
+```
 
-サーバ証明書発行
+<br>サーバ証明書発行
+```text
 cd && orca-catool issue_server_cert -i 192.168.151.45
+```
+```text
 cd && orca-catool issue_server_cert -c weborca-main
+```
+```text
 cd && orca-catool issue_server_cert -i 192.168.151.45 -c weborca-main
+```
 
-配置
+<br>配置
+```text
 cd && cd certs/
+```
+```text
 unzip 000002__JP_orca_weborca-main.zip
+```
 
+```text
 cd 000002__JP_orca_weborca-main/
+```
+```text
 sudo cp 000002__JP_orca_weborca-main.crt /opt/jma/weborca/conf
+```
+```text
 sudo cp 000002__JP_orca_weborca-main.pem /opt/jma/weborca/conf
+```
+```text
 sudo cp ca.crt /opt/jma/weborca/conf
+```
 
+```text
 sudo chown orca:orca /opt/jma/weborca/conf/000002__JP_orca_weborca-main.crt
+```
+```text
 sudo chown orca:orca /opt/jma/weborca/conf/000002__JP_orca_weborca-main.pem
+```
+```text
 sudo chown orca:orca /opt/jma/weborca/conf/ca.crt
+```
 
+```text
 sudo chmod 400 /opt/jma/weborca/conf/000002__JP_orca_weborca-main.crt
+```
+```text
 sudo chmod 400 /opt/jma/weborca/conf/000002__JP_orca_weborca-main.pem
+```
+```text
 sudo chmod 400 /opt/jma/weborca/conf/ca.crt
+```
 
+```text
 cd /opt/jma/weborca/conf && ll
+```
 
-SSL有効化
+<br>SSL有効化
+```text
 sudo vi /opt/jma/weborca/conf/jma-receipt.conf
+```
+```text
 #add
 SERVER_CRT=/opt/jma/weborca/conf/000002__JP_orca_weborca-main.crt
 SERVER_PEM=/opt/jma/weborca/conf/000002__JP_orca_weborca-main.pem
 CA_CRT=/opt/jma/weborca/conf/ca.crt
+```
 
+```text
 sudo systemctl restart jma-receipt-weborca.service  
+```
 
-クライアント証明書発行
+<br>クライアント証明書発行
+```text
 cd && orca-catool issue_client_cert -c client1
+```
+```text
 cd && orca-catool issue_client_cert -c client2
+```
 
-インポート
+<br>インポート
+```text
 cp ./certs/000003__JP_orca_client1.zip ~/デスクトップ/
+```
+```text
 unzip ~/デスクトップ/000003__JP_orca_client1.zip -d ~/デスクトップ
+```
+```text
 cd ~/デスクトップ/000003__JP_orca_client1/ && cat 000003__JP_orca_client1.pass && cd
-
-chrome起動
-
+```
+```text
 chrome://certificate-manager/clientcerts
-ユーザの証明書 → Linuxからインポートした証明書を表示する → インポート → p12
+```
+```text
+ユーザの証明書 → Linuxからインポートした証明書を表示する → インポート → p12<br>
 ローカル証明書 → 自分でインストール → 信頼できる証明書 → インストール → ca.crt
-
+```
+```text
 https://192.168.151.45:8000/?scale_mode=percent
 ☆ → フォルダ その他のブックマーク → フォルダ ブックマークバー → WebORCA_SSL → 完了
+```
 
-オン資
+<br>オン資
+```text
 sudo mkdir -p /usr/local/share/onshi/certs
+```
+```text
 sudo cp -p -r ~/デスクトップ/000003__JP_orca_client1/ /usr/local/share/onshi/certs
+```
+```text
 cd /usr/local/share/onshi/certs && cat ./000003__JP_orca_client1/000003__JP_orca_client1.pass && cd
+```
 
-↓設定ファイル編集後 ↓
-===============================================================================================
-
-df && echo "---------------------------------------------" && sudo mount -a && df
-
-sudo systemctl restart push-exchanger && sudo systemctl start onshi-receiver
-sudo systemctl status push-exchanger && sudo systemctl status onshi-receiver
-
-sudo reboot
-
-===============================================================================================
-↑設定ファイル編集後 ↑
-
-
-設定ファイル
+<br>設定ファイル
+```text
 sudo vi /etc/push-exchanger/push-exchanger.yml
+```
+```text
 ---
 :ws_server:      wss://192.168.151.45:8000/ws
 :api_user:       ormaster
@@ -103,9 +161,11 @@ sudo vi /etc/push-exchanger/push-exchanger.yml
 :plugin_load_path:
   - /usr/lib/push-exchanger/plugin
   - /usr/local/lib/push-exchanger/plugin
-
-
+```
+```text
 sudo vi /etc/push-exchanger/claim.yml
+```
+```text
 ---
 #:xml_log_dir:   /var/tmp/claim_xml
 #:xml_log_limit: 100
@@ -115,9 +175,11 @@ sudo vi /etc/push-exchanger/claim.yml
 #    :port: 11111
 #    :encoding: UTF-8
 #    :event: [accept,account]
-
-
+```
+```text
 sudo vi /etc/onshi-shell/onshi-shell.yml
+```
+```text
 ---
 :api_user:        ormaster
 :api_key:         oqs1301!Medical
@@ -141,9 +203,11 @@ sudo vi /etc/onshi-shell/onshi-shell.yml
 
 #照会番号一括登録 → 自動（記述無し）
 #:ref_dir:
-
-
+```
+```text
 sudo vi /etc/onshi-receiver/onshi-receiver.yml
+```
+```text
 ---
 :api_user:       ormaster
 :api_key:        oqs1301!Medical
@@ -173,10 +237,24 @@ sudo vi /etc/onshi-receiver/onshi-receiver.yml
 :alm_dir:         
 ```
 
+<br>確認
 ```text
-README
-Ubuntu 22.04／現行WebORCA向け整理版
+df && echo "---------------------------------------------" && sudo mount -a && df
+```
+```text
+sudo systemctl restart push-exchanger && sudo systemctl start onshi-receiver
+```
+```text
+sudo systemctl status push-exchanger && sudo systemctl status onshi-receiver
+```
+```text
+sudo reboot
+```
 
+
+<br><br>README
+Ubuntu 22.04／現行WebORCA向け整理版
+```text
 ======================================================================
 0. このREADMEについて
 ======================================================================
