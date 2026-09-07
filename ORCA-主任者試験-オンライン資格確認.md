@@ -1,28 +1,19 @@
+インストール
 ```text
-コマンド
 sudo apt -y update && sudo apt -y upgrade && sudo apt -y install onshi-tools
+```
+```text
 state=$(systemctl is-enabled onshi-receiver.service); printf '現在の設定: %s\n' "$state"; [ "$state" = "disabled" ] && sudo systemctl enable onshi-receiver.service
+```
+```text
 sudo mkdir -p /mnt/onshi/{req,res,face,pdf,bak,ref,almex} && sudo chown orca:orca /mnt/onshi/{req,res,face,pdf,bak,ref,almex} && cd /mnt/onshi && ll
+```
 
-↓設定ファイル編集後 ↓
-===============================================================================================
-
-df && echo "---------------------------------------------" && sudo mount -a && df
-
-sudo systemctl restart push-exchanger && sudo systemctl start onshi-receiver
-sudo systemctl status push-exchanger && sudo systemctl status onshi-receiver
-
-91マスタ登録
-1051
-
-sudo reboot
-
-===============================================================================================
-↑設定ファイル編集後 ↑
-
-
-設定ファイル
+<br>設定ファイル
+```text
 sudo vi /etc/fstab
+```
+```text
 #add
 //192.168.151.30/share /mnt/share cifs iocharset=utf8,user=hiroumi,password=0000,uid=orca,gid=orca 0 0
 //192.168.151.30/req /mnt/onshi/req cifs iocharset=utf8,user=hiroumi,password=0000,uid=orca,gid=orca 0 0
@@ -31,9 +22,13 @@ sudo vi /etc/fstab
 //192.168.151.30/pdf /mnt/onshi/pdf cifs iocharset=utf8,user=hiroumi,password=0000,uid=orca,gid=orca 0 0
 //192.168.151.30/ref /mnt/onshi/ref cifs iocharset=utf8,user=hiroumi,password=0000,uid=orca,gid=orca 0 0
 #//192.168.151.30/almex /mnt/onshi/almex cifs iocharset=utf8,user=hiroumi,password=0000,uid=orca,gid=orca 0 0
+```
 
 
+```text
 sudo vi /etc/push-exchanger/push-exchanger.yml
+```
+```text
 ---
 :ws_server:      ws://192.168.151.45:8000/ws
 :api_user:       ormaster
@@ -51,9 +46,13 @@ sudo vi /etc/push-exchanger/push-exchanger.yml
 :plugin_load_path:
   - /usr/lib/push-exchanger/plugin
   - /usr/local/lib/push-exchanger/plugin
+```
 
 
+```text
 sudo vi /etc/push-exchanger/claim.yml
+```
+```text
 ---
 #:xml_log_dir:   /var/tmp/claim_xml
 #:xml_log_limit: 100
@@ -63,9 +62,13 @@ sudo vi /etc/push-exchanger/claim.yml
 #    :port: 11111
 #    :encoding: UTF-8
 #    :event: [accept,account]
+```
 
 
+```text
 sudo vi /etc/onshi-shell/onshi-shell.yml
+```
+```text
 ---
 :api_user:        ormaster
 :api_key:         oqs1301!Medical
@@ -89,9 +92,13 @@ sudo vi /etc/onshi-shell/onshi-shell.yml
 
 #照会番号一括登録 → 自動（記述無し）
 #:ref_dir:
+```
 
 
+```text
 sudo vi /etc/onshi-receiver/onshi-receiver.yml
+```
+```text
 ---
 :api_user:        ormaster
 :api_key:         oqs1301!Medical
@@ -119,4 +126,25 @@ sudo vi /etc/onshi-receiver/onshi-receiver.yml
 :use_weborca:     true
 :ruby:            /opt/onshi-tools/bin/ruby
 :alm_dir:         /mnt/onshi/almex
+```
+
+<br>設定ファイル編集後
+```text
+df && echo "---------------------------------------------" && sudo mount -a && df
+```
+```text
+sudo systemctl restart push-exchanger && sudo systemctl start onshi-receiver
+```
+```text
+sudo systemctl status push-exchanger && sudo systemctl status onshi-receiver
+```
+
+<br>91マスタ登録
+```text
+1051
+```
+
+<br>再起動
+```text
+sudo reboot
 ```
