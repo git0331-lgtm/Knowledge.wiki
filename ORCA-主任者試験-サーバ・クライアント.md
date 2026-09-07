@@ -206,18 +206,8 @@ sudo cp -p ./jma-receipt-dbscmchk.log /mnt/share
 sudo systemctl stop jma-receipt-weborca
 ```
 ```text
-mkdir /tmp/work
+/opt/jma/weborca/app/bin/onpre_db_import.sh /tmp/<dumpファイル名>
 ```
-
-<br>TeraTermコピー
-```text
-/tmp/work
-```
-
-```text
-/opt/jma/weborca/app/bin/onpre_db_import.sh /tmp/work/<dumpファイル名>
-```
-
 ```text
 sudo /opt/jma/weborca/app/bin/jma-setup
 ```
