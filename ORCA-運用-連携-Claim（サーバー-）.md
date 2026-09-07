@@ -16,5 +16,5 @@ sudo systemctl status claim.service
 ```
 /etc/jma-receipt/jma-receipt.env
 ```text
-CLAIM_PORT=XXX
+CLAIM_PORT=XXXX
 ```
