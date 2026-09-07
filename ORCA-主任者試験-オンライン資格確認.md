@@ -128,7 +128,7 @@ sudo vi /etc/onshi-receiver/onshi-receiver.yml
 :alm_dir:         /mnt/onshi/almex
 ```
 
-<br>設定ファイル編集後
+<br>確認
 ```text
 df && echo "---------------------------------------------" && sudo mount -a && df
 ```
