@@ -63,8 +63,8 @@ Ubuntuの新バージョンの通知　　　　　　なし
 sudo visudo
 ```
 ```text
-orcauser  ALL=(ALL) NOPASSWD: ALL
-orca  ALL=(ALL) NOPASSWD: ALL
+orcauser ALL=(ALL) NOPASSWD: ALL
+orca ALL=(ALL) NOPASSWD: ALL
 ```
 
 <br>端末起動時にホームディレクトリ
