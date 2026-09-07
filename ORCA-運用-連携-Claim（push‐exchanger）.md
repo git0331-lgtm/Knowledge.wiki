@@ -9,10 +9,9 @@ https://ftp.orca.med.or.jp/pub/data/weborca/weborca-pushexchangersettingsample-2
 ```
 
 ```text
-push-exchanger を起動し、"command":"subscribed" が表示されることを確認
 api_key: にはWebORCA APIキーを入力
-設定ファイルには日本語を含まない
 パスは " / " で区切る
+日本語を含まない
 ```
 
 <br>claim.yml<br>
