@@ -26,7 +26,7 @@
       └─ 設定ファイル     ソース側etc/からコピーするファイル
 ```
 
-実行
+<br>実行
 ```text
 /opt/jma/weborca/
 ├─ site-lib/
