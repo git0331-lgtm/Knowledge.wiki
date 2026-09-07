@@ -76,10 +76,13 @@ sudo vi /etc/postgresql/バージョン番号/main/postgresql.conf
 <br>★スクリーンショット（キーボード）
 ```text
 PrintScreenキー<br>
+```
+```text
 保存先 : cd /home/orcauser/ピクチャ/スクリーンショット/
 ```
 
-<br>★スクリーンショット（コマンド）
+<br>★スクリーンショット（コマンド）<br>
+<br>インストール
 ```text
 sudo apt update
 ```
@@ -91,20 +94,37 @@ sudo apt install gnome-screenshot
 ```text
 gnome-screenshot -d 5
 ```
+```text
 保存先 : cd /home/orcauser/ピクチャ/
+```
 
 <br>ウィンドウ（選択してTeraTerm実行）
 ```text
 gnome-screenshot -w
 ```
+```text
 保存先 : cd /home/orcauser/ピクチャ/
+```
+
+<br>★圧縮
+```text
+zip 圧縮ファイル名　対象ファイル
+-j ファイルのみ圧縮（パス不要）
+-r フォルダごと圧縮
+```
+```
+tar -zcf 圧縮ファイル名　対象ファイル
+```
 
 <br>★解凍
 ```text
-unzip <.zipファイル>
+unzip -l <.zipファイル>
 ```
 ```text
 gzip -dk <.gzファイル>
+```
+```text
+tar -xvzf <.tgzファイル>
 ```
 
 <br>★Brother-MFC3780（lp2 A5横）
