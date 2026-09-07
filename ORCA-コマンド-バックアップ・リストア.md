@@ -1,32 +1,40 @@
 <br>★公式手順<br>
 <br>バックアップ
 ```text
-mkdir ~/work
-```
-```text
 sudo systemctl stop jma-receipt-weborca
 ```
 ```text
-sudo -u orca pg_dump -Fc orca > XXXXX.dump
+sudo -u orca pg_dump -Fc orca > /tmp/<dumpファイル名>
 ```
 
 暗号化
 ```text
-mkdir ~/work
-```
-```text
-cp <dumpファイル名> ~/work
-```
-```text
-gpg --no-symkey-cache -c ~/work/<dumpファイル名>
+gpg --no-symkey-cache -c ~/tmp/<dumpファイル名>
 ```
 
 複合
 ```text
-cp -pr ~/work /tmp
+gpg --no-symkey-cache -o /tmp/<復号後ファイル名> -d /tmp/<gpgファイル名>
+```
+
+リストア
+```text
+sudo systemctl stop jma-receipt-weborca
 ```
 ```text
-gpg --no-symkey-cache -o /tmp/<復号後ファイル名> -d /tmp/work/<gpgファイル名>
+/opt/jma/weborca/app/bin/onpre_db_import.sh /tmp/<dumpファイル名>
+```
+```text
+sudo /opt/jma/weborca/app/bin/jma-setup
+```
+```text
+sudo systemctl restart postgresql.service && sudo systemctl status postgresql.service
+```
+```text
+sudo systemctl restart jma-receipt-weborca && sudo systemctl status jma-receipt-weborca
+```
+```text
+sudo reboot
 ```
 
 <br>★カスタムバイナリダンプ形式<br>
