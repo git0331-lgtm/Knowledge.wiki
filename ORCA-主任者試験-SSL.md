@@ -242,10 +242,10 @@ sudo vi /etc/onshi-receiver/onshi-receiver.yml
 df && echo "---------------------------------------------" && sudo mount -a && df
 ```
 ```text
-sudo systemctl restart push-exchanger && sudo systemctl start onshi-receiver
+sudo systemctl restart push-exchanger && sudo systemctl status push-exchanger
 ```
 ```text
-sudo systemctl status push-exchanger && sudo systemctl status onshi-receiver
+sudo systemctl restart onshi-receiver && sudo systemctl status onshi-receiver
 ```
 ```text
 sudo reboot
