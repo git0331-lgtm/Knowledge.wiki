@@ -35,36 +35,6 @@ sudo -u orca /opt/jma/weborca/app/bin/passwd_store.sh
 oqs1301!Medical
 ```
 
-<br>★バックアップ
-```text
-mkdir ~/work
-```
-```text
-sudo systemctl stop jma-receipt-weborca
-```
-```text
-sudo -u orca pg_dump -Fc orca > XXXXX.dump
-```
-
-暗号化
-```text
-mkdir ~/work
-```
-```text
-cp <dumpファイル名> ~/work
-```
-```text
-gpg --no-symkey-cache -c ~/work/<dumpファイル名>
-```
-
-複合
-```text
-cp -pr ~/work /tmp
-```
-```text
-gpg --no-symkey-cache -o /tmp/<復号後ファイル名> -d /tmp/work/<gpgファイル名>
-```
-
 <br>★autovacuum
 ```text
 sudo vi /etc/postgresql/バージョン番号/main/postgresql.conf
