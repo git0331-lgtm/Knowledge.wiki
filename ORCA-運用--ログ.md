@@ -1,10 +1,11 @@
 ログ一覧
 ---
 
-<details open>
+<details>
 <summary>WebORCA｜サービス・本体</summary>
 
-サービスの起動・停止・異常終了・終了コード。journalctlで確認
+サービスの起動・停止・異常終了・終了コード  
+journalctlで確認
 ```text
 jma-receipt-weborca.service
 ```
@@ -39,14 +40,15 @@ DBインポート・DBチェック時の確認先
 /tmp/jma-receipt_db_check.log
 ```
 
-/tmp配下のファイルは、調査後に必要なものを別の場所へ保存する。
+/tmp配下のファイルは、調査後に必要なものを別の場所へ保存する
 
 </details>
 
 <details>
 <summary>バージョン情報</summary>
 
-WebORCA・日レセのバージョン情報。エラー監視用ではなく、内容を確認するファイル
+WebORCA・日レセのバージョン情報  
+エラー監視用ではなく、内容を確認するファイル
 ```text
 /opt/jma/weborca/log/version-info.log
 ```
@@ -71,12 +73,14 @@ onshi-receiver：返却された資格確認結果ファイルの処理・WebORC
 /var/log/onshi-tools/onshi-receiver.log
 ```
 
-要求ファイルの退避先。ログファイルではなくディレクトリ
+要求ファイルの退避先  
+ログファイルではなくディレクトリ
 ```text
 /mnt/onshi/bak/req
 ```
 
-応答ファイルの退避先。ログファイルではなくディレクトリ
+応答ファイルの退避先  
+ログファイルではなくディレクトリ
 ```text
 /mnt/onshi/bak/res
 ```
@@ -96,9 +100,7 @@ CA・サーバ証明書・クライアント証明書等の作成・操作
 コマンド
 ---
 
-`<ログファイル>`・`<サービス名>`・`<ディレクトリ>` は、上の一覧の値に置き換える。`< >` は残さない。
-
-<details open>
+<details>
 <summary>閲覧・監視</summary>
 
 直近100行
@@ -126,7 +128,8 @@ sudo cat <ログファイル>
 sudo tail -f <ログファイル>
 ```
 
-監視の終了は Ctrl+C。lessの終了は q。
+監視の終了は Ctrl+C  
+lessの終了は q
 
 </details>
 
@@ -168,14 +171,15 @@ sudo stat -c '%n | size=%s bytes | mtime=%y | owner=%U:%G | mode=%a' <ログフ�
 sudo grep -HniE 'FATAL|ERROR|failed|exception' <ログファイル1> <ログファイル2>
 ```
 
-対象を増やす場合は、ファイルのパスを半角スペースで続ける。
+対象を増やす場合は、ファイルのパスを半角スペースで続ける
 
 </details>
 
 <details>
 <summary>ログの作成元・参照元を調べる</summary>
 
-`<ログファイル名>` は、パスを除いた名前に置き換える。例：orca-db-patch.log
+`<ログファイル名>` は、パスを除いた名前に置き換える  
+例：orca-db-patch.log
 
 プログラム・スクリプト内でログ名を検索
 ```text
@@ -187,7 +191,7 @@ sudo grep -RniF '<ログファイル名>' /opt/jma/weborca/app /opt/jma/weborca/
 <details>
 <summary>systemd｜状態・ログ</summary>
 
-WebORCAの場合、`<サービス名>` は `jma-receipt-weborca.service` に置き換える。
+WebORCAの場合、`<サービス名>` は `jma-receipt-weborca.service` に置き換える
 
 サービス状態
 ```text
@@ -214,7 +218,7 @@ sudo journalctl -u <サービス名> -f -l
 <details>
 <summary>バージョン・配置先の確認</summary>
 
-version-info.logの内容は「閲覧・監視」のcatで確認する。
+version-info.logの内容は「閲覧・監視」のcatで確認する
 
 WebORCAインストール情報
 ```text
@@ -236,7 +240,7 @@ readlink -f /opt/jma/weborca/mw
 <details>
 <summary>要求・応答ファイルの確認</summary>
 
-`<ディレクトリ>` は `/mnt/onshi/bak/req` または `/mnt/onshi/bak/res` に置き換える。
+`<ディレクトリ>` は `/mnt/onshi/bak/req` または `/mnt/onshi/bak/res` に置き換える
 
 更新日時の新しい順に表示
 ```text
@@ -253,7 +257,7 @@ ls -lht <ディレクトリ> | head -n 20
 watch -n 1 'ls -lht <ディレクトリ> | head -n 20'
 ```
 
-個別のXMLファイルは「閲覧・監視」のlessで確認する。
+個別のXMLファイルは「閲覧・監視」のlessで確認する
 
 </details>
 
