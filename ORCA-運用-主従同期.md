@@ -149,7 +149,7 @@ sudo reboot
 
 <br>マスタサーバ<br>
 ```text
-cd /tmp && sudo -u postgres psql -c "SELECT pg_last_xact_replay_timestamp();" && cd
+cd /tmp && sudo -u postgres psql -c "SELECT * FROM pg_stat_replication;" && cd
 ```
 
 <br>スタンバイサーバ<br>
