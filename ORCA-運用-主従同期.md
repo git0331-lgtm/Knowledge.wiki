@@ -114,6 +114,9 @@ trust
 上から順に評価され、最初に一致するルールが適用
 最下部の host all all trust は上部の設定が全て無視される
 ```
+```text
+sudo systemctl restart postgresql.service && sudo systemctl status postgresql.service
+```
 
 <br>スタンバイサーバ
 ```text
