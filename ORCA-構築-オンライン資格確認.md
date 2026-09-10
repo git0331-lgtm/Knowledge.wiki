@@ -133,7 +133,7 @@ sudo vi /etc/onshi-receiver/onshi-receiver.yml
 df && echo "---------------------------------------------" && sudo mount -a && df
 ```
 ```text
-sudo systemctl restart push-exchanger && sudo systemctl start onshi-receiver
+sudo systemctl restart push-exchanger && sudo systemctl restart onshi-receiver
 ```
 ```text
 sudo systemctl status push-exchanger && sudo systemctl status onshi-receiver
