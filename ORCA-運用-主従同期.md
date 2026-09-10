@@ -156,10 +156,10 @@ sudo -u postgres pg_basebackup -R -h 192.168.151.45 -p 5432 -U replication -D /v
 
 <br>マスタサーバ・スタンバイサーバ
 ```text
-sudo systemctl restart postgresql.service && sudo systemctl status .service
+sudo systemctl restart postgresql.service && sudo systemctl status postgresql.service
 ```
 ```text
-sudo systemctl restart jma-receipt-weborca.service && sudo systemctl status jma-receipt-weborca.service
+sudo systemctl restart jma-receipt-weborca && sudo systemctl status jma-receipt-weborca
 ```
 ```text
 sudo reboot
