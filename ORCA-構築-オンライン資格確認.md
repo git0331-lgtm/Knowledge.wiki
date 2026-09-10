@@ -87,10 +87,12 @@ sudo vi /etc/onshi-shell/onshi-shell.yml
 
 :use_weborca:     true
 
-#照会番号一括登録　→　手動（記述あり）
+#照会番号一括登録
+
+#手動（記述あり）
 :ref_dir:         /mnt/onshi/ref 
 
-#照会番号一括登録　→　自動（記述無し）
+#自動（記述無し）
 #:ref_dir:
 ```
 
