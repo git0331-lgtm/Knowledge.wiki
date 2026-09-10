@@ -167,6 +167,11 @@ sudo systemctl restart jma-receipt-weborca && sudo systemctl status jma-receipt-
 sudo reboot
 ```
 
+<br>マスタサーバ<br>
+```text
+sudo -u postgres psql -c "SELECT pg_last_xact_replay_timestamp();" 
+```
+
 <br>スタンバイサーバ<br>
 ```text
 sudo -u postgres psql -c "SELECT pg_last_xact_replay_timestamp();" 
