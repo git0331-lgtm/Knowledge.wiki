@@ -123,6 +123,13 @@ sudo systemctl restart postgresql.service && sudo systemctl status postgresql.se
 sudo vi /etc/postgresql/14/main/postgresql.conf
 ```
 ```text
+#max_wal_senders = 10           # max number of walsender processes
+max_wal_senders = 2             # max number of walsender processes
+
+#hot_standby = on                       # "off" disallows queries during recovery
+hot_standby = on                        # "off" disallows queries during recovery
+```
+```text
 max_wal_senders = 2    ・・・ WAL送信プロセス数
 hot_standby = on       ・・・ 読み取り専用
 ```
