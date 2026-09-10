@@ -184,7 +184,7 @@ WebORCAオンプレ版 ：「ログインに失敗しました」
 MONTSUQI版オンプレ：「従サーバに接続しています」
 ```
 
-<br>マスタサーバ昇格
+<br>スタンバイサーバ（マスタサーバへ昇格）
 ```text
 cd /tmp/ && sudo -u postgres /usr/lib/postgresql/14/bin/pg_ctl promote -D /var/lib/postgresql/14/main/
 ```
