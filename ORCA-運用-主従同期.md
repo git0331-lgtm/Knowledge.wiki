@@ -36,10 +36,6 @@ sudo sh -c 'rm -f /var/lib/dbus/machine-id && truncate -s 0 /etc/machine-id && l
 cat /etc/hosts /etc/hostname /etc/machine-id /var/lib/dbus/machine-id
 ```
 
-```text
-sudo sh -c 'rm -f /var/lib/dbus/machine-id && truncate -s 0 /etc/machine-id && ln -s /etc/machine-id /var/lib/dbus/machine-id && reboot'
-```
-
 <br>マスタサーバ
 ```text
 cd /tmp/ && sudo -u postgres psql -c "CREATE USER replication WITH PASSWORD 'password' REPLICATION;" && cd ~
