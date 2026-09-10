@@ -149,15 +149,15 @@ sudo reboot
 
 <br>マスタサーバ<br>
 ```text
-sudo -u postgres psql -c "SELECT pg_last_xact_replay_timestamp();" 
+cd /tmp && sudo -u postgres psql -c "SELECT pg_last_xact_replay_timestamp();" && cd
 ```
 
 <br>スタンバイサーバ<br>
 ```text
-sudo -u postgres psql -c "SELECT pg_last_xact_replay_timestamp();" 
+cd /tmp && sudo -u postgres psql -c "SELECT pg_last_xact_replay_timestamp();" && cd
 ```
 ```text
-sudo -u orca psql -Aqntc "SELECT pid from pg_stat_wal_receiver;"
+cd /tmp && sudo -u orca psql -Aqntc "SELECT pid from pg_stat_wal_receiver;" && cd
 ```
 ```text
 WebORCAオンプレ版 ：「ログインに失敗しました」
