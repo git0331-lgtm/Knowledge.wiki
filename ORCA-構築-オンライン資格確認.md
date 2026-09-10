@@ -87,10 +87,10 @@ sudo vi /etc/onshi-shell/onshi-shell.yml
 
 :use_weborca:     true
 
-#照会番号一括登録 → 手動
+#照会番号一括登録　→　手動（記述あり）
 :ref_dir:         /mnt/onshi/ref 
 
-#照会番号一括登録 → 自動（記述無し）
+#照会番号一括登録　→　自動（記述無し）
 #:ref_dir:
 ```
 
@@ -133,7 +133,7 @@ sudo vi /etc/onshi-receiver/onshi-receiver.yml
 df && echo "---------------------------------------------" && sudo mount -a && df
 ```
 ```text
-sudo systemctl restart push-exchanger.service &&sudo systemctl status push-exchanger.service
+sudo systemctl restart push-exchanger.service && sudo systemctl status push-exchanger.service
 ```
 ```text
 sudo systemctl restart onshi-receiver.service && sudo systemctl status onshi-receiver.service
