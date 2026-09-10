@@ -79,8 +79,8 @@ sudo vi /etc/default/grub
 
 ```text
 #add
-GRUB_CMDLINE_LINUX_DEFAULT=""
 GRUB_CMDLINE_LINUX="ipv6.disable=1"
+GRUB_CMDLINE_LINUX_DEFAULT=""
 ```
 
 ```text
