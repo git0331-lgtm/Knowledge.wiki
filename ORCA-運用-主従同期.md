@@ -92,10 +92,10 @@ wal_level = replica    ・・・ レプリケーション用のWAL記録
 sudo vi /etc/postgresql/14/main/pg_hba.conf
 ```
 ```test
-host    replication     all             192.168.151.45/32         md5
+host    replication     all             192.168.151.45/32       md5
 ```
 ```text
-host    replication     all             192.168.151.45/32         md5   ・・・ 192.168.151.45からのレプリケーション接続を許可
+host    replication     all             192.168.151.45/32       md5   ・・・ 192.168.151.45からのレプリケーション接続を許可
 host    all             all             all                     trust ・・・ 全ての接続を許可
 ```
 
