@@ -5,6 +5,9 @@ cat /etc/machine-id
 ```text
 nmcli -f GENERAL.DEVICE,GENERAL.HWADDR device show eth0
 ```
+```text
+Get-VMNetworkAdapter -VMName * | Format-Table VMName,Name,MacAddress,DynamicMacAddressEnabled,SwitchName -AutoSize
+```
 
 <br>スタンバイサーバ
 ```text
