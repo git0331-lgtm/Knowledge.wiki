@@ -6,7 +6,7 @@ cat /etc/machine-id
 nmcli -f GENERAL.DEVICE,GENERAL.HWADDR device show eth0
 ```
 
-スタンバイサーバ
+<br>スタンバイサーバ
 ```text
 sudo hostnamectl set-hostname ubuntu2204-standby
 ```
