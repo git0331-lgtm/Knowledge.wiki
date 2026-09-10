@@ -1,6 +1,7 @@
 マスタサーバ
 ```text
-cat /etc/machine-id```
+cat /etc/machine-id
+```
 ```text
 nmcli -f GENERAL.DEVICE,GENERAL.HWADDR device show eth0
 ```
