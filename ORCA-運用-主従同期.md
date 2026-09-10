@@ -138,7 +138,9 @@ max_wal_senders
 実際はマスタサーバの設定に依存
 マスタサーバ設定を推測するための記述
 ```
-
+```text
+sudo systemctl stop postgresql 
+```
 ```text
 cd /tmp/ && sudo rm -rf /var/lib/postgresql/14/main
 ```
