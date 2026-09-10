@@ -27,41 +27,16 @@ sudo vi /etc/hosts
 cat /etc/hosts
 ```
 ```text
-sudo nmcli connection modify "TEST" ipv4.method manual ipv4.addresses "192.168.151.50/23" ipv4.gateway "192.168.150.1" ipv4.dns "192.168.150.1"
-```
-```text
-nmcli -f connection.id,connection.interface-name,802-3-ethernet.mac-address,802-3-ethernet.cloned-mac-address connection show "TEST"
-```
-```text
-sudo nmcli connection modify "TEST" 802-3-ethernet.mac-address "" 802-3-ethernet.cloned-mac-address preserve
-nmcli -f connection.id,connection.interface-name,802-3-ethernet.mac-address,802-3-ethernet.cloned-mac-address connection show "TEST"
-```
-```text
-sudo rm -f /var/lib/NetworkManager/secret_key
-```
-```text
 cat /etc/machine-id
 ```
 ```text
-sudo rm -f /etc/machine-id
+nmcli -f GENERAL.DEVICE,GENERAL.HWADDR device show eth0
 ```
 ```text
-sudo cp -p /etc/machine-id /root/machine-id.before-clone
+Get-VMNetworkAdapter -VMName * | Format-Table VMName,Name,MacAddress,DynamicMacAddressEnabled,SwitchName -AutoSize
 ```
 ```text
 sudo sh -c 'rm -f /var/lib/dbus/machine-id && truncate -s 0 /etc/machine-id && ln -s /etc/machine-id /var/lib/dbus/machine-id && reboot'
-```
-```text
-cat /etc/machine-id
-```
-```text
-cat /var/lib/dbus/machine-id
-```
-```text
-readlink -f /var/lib/dbus/machine-id
-```
-```text
-sudo reboot
 ```
 
 <br>マスタサーバ
