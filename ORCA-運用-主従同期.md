@@ -11,10 +11,16 @@ Get-VMNetworkAdapter -VMName * | Format-Table VMName,Name,MacAddress,DynamicMacA
 
 <br>スタンバイサーバ
 ```text
-sudo hostnamectl set-hostname ubuntu2204-standby
+cat /etc/machine-id
 ```
 ```text
-cat /etc/hostname
+nmcli -f GENERAL.DEVICE,GENERAL.HWADDR device show eth0
+```
+```text
+Get-VMNetworkAdapter -VMName * | Format-Table VMName,Name,MacAddress,DynamicMacAddressEnabled,SwitchName -AutoSize
+```
+```text
+sudo hostnamectl set-hostname ubuntu2204-standby
 ```
 ```text
 sudo vi /etc/hosts
@@ -24,17 +30,12 @@ sudo vi /etc/hosts
 127.0.1.1 ubuntu2204-standby
 ```
 ```text
-cat /etc/hosts
+sudo sh -c 'rm -f /var/lib/dbus/machine-id && truncate -s 0 /etc/machine-id && ln -s /etc/machine-id /var/lib/dbus/machine-id && reboot'
 ```
 ```text
-cat /etc/machine-id
+cat /etc/hosts /etc/hostname /etc/machine-id /var/lib/dbus/machine-id
 ```
-```text
-nmcli -f GENERAL.DEVICE,GENERAL.HWADDR device show eth0
-```
-```text
-Get-VMNetworkAdapter -VMName * | Format-Table VMName,Name,MacAddress,DynamicMacAddressEnabled,SwitchName -AutoSize
-```
+
 ```text
 sudo sh -c 'rm -f /var/lib/dbus/machine-id && truncate -s 0 /etc/machine-id && ln -s /etc/machine-id /var/lib/dbus/machine-id && reboot'
 ```
