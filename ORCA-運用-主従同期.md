@@ -63,6 +63,21 @@ cd /tmp/ && sudo -u postgres psql -c "CREATE USER replication WITH PASSWORD 'pas
 sudo vi /etc/postgresql/14/main/postgresql.conf
 ```
 ```text
+#listen_addresses = 'localhost'         # what IP address(es) to listen on;
+listen_addresses = '*'                  # what IP address(es) to listen on;
+
+#max_wal_senders = 10           # max number of walsender processes
+max_wal_senders = 2             # max number of walsender processes
+
+#wal_keep_size = 0              # in megabytes; 0 disables
+wal_keep_size = 512             # in megabytes; 0 disables
+
+max_wal_size = 1GB
+min_wal_size = 80MB
+
+#wal_level = replica                    # minimal, replica, or logical
+wal_level = replica                     # minimal, replica, or logical
+
 listen_addresses = '*' ・・・ 接続を許可するIP
 max_wal_senders = 2    ・・・ WAL送信プロセス数
 wal_keep_segments = 32 ・・・ レプリケーション維持のため、保持するWALセグメント数 (PostgreSQL 12まで)
