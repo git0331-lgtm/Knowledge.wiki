@@ -77,7 +77,8 @@ min_wal_size = 80MB
 
 #wal_level = replica                    # minimal, replica, or logical
 wal_level = replica                     # minimal, replica, or logical
-
+```
+```text
 listen_addresses = '*' ・・・ 接続を許可するIP
 max_wal_senders = 2    ・・・ WAL送信プロセス数
 wal_keep_segments = 32 ・・・ レプリケーション維持のため、保持するWALセグメント数 (PostgreSQL 12まで)
@@ -90,9 +91,12 @@ wal_level = replica    ・・・ レプリケーション用のWAL記録
 ```text
 sudo vi /etc/postgresql/14/main/pg_hba.conf
 ```
+```test
+host    replication     all             192.168.5.50/32         md5
+```
 ```text
-host    replication     all             192.168.5.50/32       md5   ・・・ 192.168.5.50からのレプリケーション接続を許可
-host    all             all             all                   trust ・・・ 全ての接続を許可
+host    replication     all             192.168.5.50/32         md5   ・・・ 192.168.5.50からのレプリケーション接続を許可
+host    all             all             all                     trust ・・・ 全ての接続を許可
 ```
 
 ```text
