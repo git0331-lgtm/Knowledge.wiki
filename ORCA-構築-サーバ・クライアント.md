@@ -344,6 +344,10 @@ python3 -c 'import ast,subprocess; s="org.gnome.shell"; k="favorite-apps"; a="We
 ```
 
 ```text
+D="$(xdg-user-dir DESKTOP)"; A="$HOME/.local/share/applications/WebORCA-elepre.desktop"; mkdir -p "$HOME/.local/share/applications" "$D" && printf '%s\n' '[Desktop Entry]' 'Version=1.0' 'Name=処方入力画面' 'Comment=WebORCA 処方入力画面' 'Exec=env GTK_IM_MODULE=fcitx /usr/bin/google-chrome-stable --ozone-platform=x11 --new-window "http://192.168.151.45:8000/elepre/?scale_mode=percent"' 'Terminal=false' 'Type=Application' 'Icon=google-chrome' 'Categories=Network;WebBrowser;' 'StartupNotify=true' > "$A" && cp "$A" "$D/WebORCA-elepre.desktop" && chmod +x "$A" "$D/WebORCA-elepre.desktop" && { gio set "$D/WebORCA-elepre.desktop" metadata::trusted true 2>/dev/null || true; } && python3 -c 'import ast,subprocess; s="org.gnome.shell"; k="favorite-apps"; a="WebORCA-elepre.desktop"; x=ast.literal_eval(subprocess.check_output(["gsettings","get",s,k],text=True).removeprefix("@as ")); x=x if a in x else x+[a]; subprocess.run(["gsettings","set",s,k,str(x)],check=True)'
+```
+
+```text
 grep '^Exec=' "$HOME/.local/share/applications/google-chrome-x11.desktop" "$HOME/.local/share/applications/WebORCA.desktop"
 ```
 
@@ -423,6 +427,9 @@ ormaster
 ```
 ```text
 oqs1301!Medical
+```
+'''text
+chrome://password-manager/checkup
 ```
 
 <br>91マスタ登録
