@@ -21,7 +21,7 @@ sudo vi /etc/fstab
 //192.168.151.30/face /mnt/onshi/face cifs iocharset=utf8,user=hiroumi,password=0000,uid=orca,gid=orca 0 0
 //192.168.151.30/pdf /mnt/onshi/pdf cifs iocharset=utf8,user=hiroumi,password=0000,uid=orca,gid=orca 0 0
 //192.168.151.30/ref /mnt/onshi/ref cifs iocharset=utf8,user=hiroumi,password=0000,uid=orca,gid=orca 0 0
-#//192.168.151.30/almex /mnt/onshi/almex cifs iocharset=utf8,user=hiroumi,password=0000,uid=orca,gid=orca 0 0
+//192.168.151.30/almex /mnt/onshi/almex cifs iocharset=utf8,user=hiroumi,password=0000,uid=orca,gid=orca 0 0
 ```
 
 
