@@ -196,7 +196,7 @@ c → 複合型
 
 単発
 ```text
-SELECT pg_get_viewdef('public.tbl_tensu'::regclass, true) \g /tmp/ファイル名
+SELECT hospnum, access_key_1 FROM public.tbl_access_key ORDER BY hospnum \g /tmp/ファイル名
 ```
 
 <br>継続
