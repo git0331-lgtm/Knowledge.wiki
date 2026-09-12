@@ -63,6 +63,9 @@ Ubuntuの新バージョンの通知　　　　　　なし
 sudo visudo
 ```
 ```text
+oqs1301!Medical
+```
+```text
 orcauser ALL=(ALL) NOPASSWD: ALL
 orca ALL=(ALL) NOPASSWD: ALL
 ```
@@ -201,6 +204,9 @@ sudo cp -p ./jma-receipt-dbscmchk.log /mnt/share
 <br>既存dumpリストア
 ```text
 sudo systemctl stop jma-receipt-weborca
+```
+```text
+/tmp
 ```
 ```text
 /opt/jma/weborca/app/bin/onpre_db_import.sh /tmp/<dumpファイル名>
