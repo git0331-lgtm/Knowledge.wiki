@@ -21,6 +21,9 @@ gpg --no-symkey-cache -o /tmp/<復号後ファイル名> -d /tmp/<gpgファイ�
 sudo systemctl stop jma-receipt-weborca
 ```
 ```text
+/tmp
+```
+```text
 /opt/jma/weborca/app/bin/onpre_db_import.sh /tmp/<dumpファイル名>
 ```
 ```text
