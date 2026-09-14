@@ -395,11 +395,13 @@ chrome://settings/fonts
 ```text
 Takaoゴシック
 ```
+<br>chrome閉じるbr>
+<br>chrome起動<br>
 
 ```text
-歯車マーク<br>
-→ lp1 A4 → lp2 A5 <br>
-→ デバックログ表示 オン<br>
+歯車マーク
+→ lp1 A4 → lp2 A5
+→ デバックログ表示 オン
 → オンプレ オン（192.168.151.45）→ 完了 → 許可する
 ```
 
