@@ -395,8 +395,8 @@ chrome://settings/fonts
 ```text
 Takaoゴシック
 ```
-<br>chrome閉じるbr>
-<br>chrome起動<br>
+<br>chrome閉じる<br>
+<br>chrome起動<br><br>
 
 ```text
 歯車マーク
