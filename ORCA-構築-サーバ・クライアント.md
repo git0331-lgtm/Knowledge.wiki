@@ -427,8 +427,6 @@ DBFile
 接続テスト
 ```
 
-<br>chrome起動<br>
-
 <br>ログイン<br>
 ```text
 ormaster
